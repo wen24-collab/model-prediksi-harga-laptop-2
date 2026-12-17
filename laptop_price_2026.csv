@@ -1,0 +1,1304 @@
+laptop_ID,Company,Product,TypeName,Inches,ScreenResolution,Cpu,Ram,Memory,Gpu,OpSys,Weight,Price_rupiah
+1,Apple,MacBook Pro,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,256GB SSD,Apple M5 10-core GPU,macOS,1.37kg,27945000
+2,Apple,Macbook Air,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,256GB SSD,Apple M5 10-core GPU,macOS,1.34kg,18751000
+3,HP,250 G6,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,No OS,1.86kg,13523000
+4,Apple,MacBook Pro,Ultrabook,15.4,Liquid Retina XDR Display 3456x2234,Apple M5 Pro,24GB,1TB SSD,Apple M5 Pro 20-core GPU,macOS,1.83kg,52929000
+5,Apple,MacBook Pro,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,512GB SSD,Apple M5 10-core GPU,macOS,1.37kg,37621000
+6,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,2.1kg,9407000
+7,Apple,MacBook Pro,Ultrabook,15.4,Liquid Retina XDR Display 3456x2234,Apple M5 Pro,24GB,512GB SSD,Apple M5 Pro 20-core GPU,macOS,2.04kg,44638000
+8,Apple,Macbook Air,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,512GB SSD,Apple M5 10-core GPU,macOS,1.34kg,24169000
+9,Asus,ZenBook UX430UN,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.3kg,36917000
+10,Acer,Swift 3,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.6kg,18108000
+11,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,1.86kg,9264000
+12,HP,250 G6,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,1.86kg,8113000
+13,Apple,MacBook Pro,Ultrabook,15.4,Liquid Retina XDR Display 3456x2234,Apple M5 Pro,24GB,512GB SSD,Apple M5 Pro 20-core GPU,macOS,1.83kg,50895000
+14,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,12320000
+15,Apple,"MacBook 12""",Ultrabook,12,Liquid Retina Display 2560x1664,Apple M5,16GB,512GB SSD,Apple M5 10-core GPU,macOS,0.92kg,26332000
+16,Apple,MacBook Pro,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,512GB SSD,Apple M5 10-core GPU,macOS,1.37kg,31675000
+17,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,18397000
+18,Apple,MacBook Pro,Ultrabook,15.4,Liquid Retina XDR Display 3456x2234,Apple M5 Max,36GB,1TB SSD,Apple M5 Max GPU,macOS,1.83kg,59615000
+19,Lenovo,IdeaPad 320-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,12322000
+20,Dell,XPS 13,Ultrabook,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,256GB SSD,Intel Arc Graphics,Windows 11,1.22kg,23024000
+21,Asus,Vivobook E200HA,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,0.98kg,4513000
+22,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core 5 210H,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,24669000
+23,HP,255 G6,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,No OS,1.86kg,6068000
+24,Dell,Inspiron 5379,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.62kg,19261000
+25,HP,15-BS101nv,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.91kg,15498000
+26,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,9845000
+27,Apple,MacBook Air,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,256GB SSD,Apple M5 10-core GPU,macOS,1.35kg,22924000
+28,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,19755000
+29,Dell,Latitude 5590,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.88kg,30526000
+30,HP,ProBook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,22125000
+31,Chuwi,"LapBook 15.6""",Notebook,15.6,Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.89kg,5762000
+32,Asus,E402WA-GA010T,Notebook,14,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,128GB SSD,AMD Radeon 610M,Windows 11,1.65kg,4680000
+33,HP,17-ak001nv,Notebook,17.3,Full HD+ 1920x1200,AMD Ryzen 5 7535HS,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.71kg,10840000
+34,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.2kg,43954000
+35,Apple,MacBook Air,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,512GB SSD,Apple M5 10-core GPU,macOS,1.35kg,20817000
+36,Lenovo,IdeaPad 120S-14IAP,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.44kg,5856000
+37,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Linux,2.1kg,8631000
+38,Dell,Inspiron 5770,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.8kg,24175000
+39,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.86kg,11493000
+40,HP,ProBook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.1kg,21705000
+41,Asus,X540UA-DM186,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Linux,2kg,9148000
+42,Dell,Inspiron 7577,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.65kg,37015000
+43,Asus,X542UQ-GO005,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.3kg,12914000
+44,Acer,Aspire A515-51G,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,16039000
+45,Dell,Inspiron 7773,2 in 1 Convertible,17.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),24GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.77kg,24669000
+46,Apple,MacBook Pro,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,512GB SSD,Apple M5 10-core GPU,macOS,1.37kg,29599000
+47,Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,256GB SSD,Intel Iris Xe Graphics,No OS,2.2kg,8678000
+48,Asus,Rog Strix,Gaming,17.3,Quad HD+ 2560x1600,AMD Ryzen 7 8845HS,16GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.2kg,32077000
+49,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.3kg,15779000
+50,Asus,X751NV-TY001T,Notebook,17.3,Full HD 1920x1080,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.8kg,11507000
+51,Lenovo,Yoga Book,2 in 1 Convertible,10.1,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,0.69kg,7502000
+52,Acer,Aspire A515-51G,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,20767000
+53,HP,255 G6,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,1.86kg,9371000
+54,HP,ProBook 430,Notebook,13.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.49kg,25940000
+55,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.4kg,9031000
+56,Dell,Inspiron 3576,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.13kg,18960000
+57,HP,15-bs002nv,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.91kg,10324000
+58,Asus,VivoBook Max,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2kg,13786000
+59,MSI,GS73VR 7RG,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  2TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.43kg,60474000
+60,Asus,X541UA-DM1897,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Linux,2kg,9760000
+61,Dell,Inspiron 5770,Notebook,17.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.8kg,32077000
+62,Dell,Vostro 5471,Ultrabook,14,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.7kg,20672000
+63,Lenovo,IdeaPad 520S-14IKB,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,No OS,1.7kg,14087000
+64,Asus,UX410UA-GV350T,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.4kg,22130000
+66,HP,250 G6,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.86kg,16227000
+67,Asus,ZenBook Pro,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core Ultra X7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,1.8kg,48967000
+68,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Core 5 210H,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.86kg,10833000
+69,HP,Stream 14-AX040wm,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.44kg,5386000
+70,Lenovo,V310-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.9kg,12911000
+71,Asus,FX753VE-GC093,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,24GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,3kg,23434000
+72,Microsoft,Surface Laptop,Ultrabook,13.5,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 5 (Series 3),8GB,256GB SSD,Intel Arc Graphics,Windows 11,1.252kg,25611000
+73,Dell,Inspiron 5370,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.4kg,23582000
+74,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,21483000
+75,MSI,GL72M 7RDX,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.7kg,27039000
+76,Acer,Aspire E5-475,Notebook,14,Full HD 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,9148000
+77,Asus,FX503VD-E4022T,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,23434000
+78,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,2TB SSD,Intel Iris Xe Graphics,No OS,2.2kg,12206000
+79,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.02kg,20107000
+80,Acer,Aspire A515-51G-32MX,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,13087000
+81,HP,ProBook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,24125000
+82,Dell,Latitude 5590,Ultrabook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.88kg,25779000
+83,Apple,"MacBook 12""",Ultrabook,12,Liquid Retina Display 2560x1664,Apple M5,16GB,1TB SSD,Apple M5 10-core GPU,macOS,0.92kg,31497000
+84,HP,ProBook 440,Notebook,14,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.63kg,20225000
+85,Lenovo,IdeaPad 320-15AST,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 3 7320U,8GB,256GB SSD,AMD Radeon 610M,Windows 11,2.2kg,9383000
+86,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,1TB SSD,AMD Radeon 610M,Windows 11,2.1kg,9289000
+87,Dell,Inspiron 7577,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.65kg,33311000
+88,HP,Pavilion 15-CK000nv,Ultrabook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.83kg,17261000
+89,HP,250 G6,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.96kg,14087000
+90,Asus,FX503VM-E4007T,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.2kg,35781000
+91,Dell,XPS 13,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.21kg,38780000
+92,Asus,FX550IK-DM018T,Gaming,15.6,Quad HD+ 2560x1600,AMD Ryzen AI 5 (400 Series),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.45kg,17261000
+93,Acer,Aspire 5,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,17014000
+94,HP,Probook 430,Notebook,13.3,Full HD+ 1920x1200,Intel Core 7 150U,32GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.49kg,28150000
+95,Dell,Inspiron 7577,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.65kg,29509000
+96,Asus,Zenbook UX430UA,Ultrabook,14,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.25kg,24670000
+97,Acer,Spin 5,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.5kg,19919000
+98,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.2kg,14814000
+99,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Linux,2.2kg,11976000
+100,Asus,X541UV-DM1439T,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2kg,14248000
+102,HP,Omen 15-ce007nv,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,24GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.62kg,30842000
+103,HP,15-bs017nv,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.91kg,17755000
+104,HP,15-bw000nv,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,2.1kg,8208000
+105,Dell,Inspiron 3576,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.2kg,15977000
+106,HP,Envy 13-ad009n,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.38kg,27632000
+107,Microsoft,Surface Laptop,Ultrabook,13.5,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.252kg,31513000
+108,HP,Pavilion 14-BK001nv,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.58kg,16273000
+109,Lenovo,Ideapad 310-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.85kg,9757000
+110,Asus,UX430UQ-GV209R,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.3kg,29459000
+111,MSI,GP62M 7REX,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.2kg,32077000
+112,Lenovo,Thinkpad T470,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.58kg,34806000
+113,Asus,VivoBook S15,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.5kg,31163000
+114,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.23kg,32431000
+115,Lenovo,ThinkPad Yoga,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.37kg,32901000
+116,HP,Probook 440,Notebook,14,IPS Panel Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.63kg,16980000
+117,Dell,XPS 13,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.21kg,38310000
+118,HP,Spectre x360,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,32901000
+119,HP,Probook 440,Notebook,14,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.63kg,25493000
+120,Dell,Inspiron 7570,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.16kg,27912000
+121,Asus,X705UV-BX074T,Notebook,17.3,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2kg,13927000
+122,Asus,VivoBook S15,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.7kg,27607000
+123,Acer,Spin 3,Notebook,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,11265000
+124,MSI,GS63VR 7RG,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  2TB SSD,NVIDIA GeForce RTX 5070,Windows 11,1.8kg,55350000
+125,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,15532000
+126,HP,Probook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,31385000
+127,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,2.1kg,10606000
+128,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,No OS,1.86kg,6091000
+129,HP,Probook 440,Notebook,14,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.63kg,19096000
+130,Asus,E402WA-GA007T,Notebook,14,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,128GB SSD,AMD Radeon 610M,Windows 11,1.65kg,6538000
+131,Dell,Inspiron 5770,Notebook,17.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.8kg,34472000
+132,HP,ProBook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.5kg,21824000
+133,Dell,Inspiron 5567,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.36kg,15779000
+134,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,11087000
+135,Acer,Swift 3,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.6kg,20789000
+136,Acer,Aspire A515-51G-37JS,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,14125000
+137,HP,15-BS078nr,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.05kg,14063000
+138,HP,Probook 440,Notebook,14,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.63kg,23235000
+139,Lenovo,V110-15IAP,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,1TB SSD,Intel UHD Graphics,No OS,1.9kg,5935000
+140,Asus,FX753VD-GC086T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,3kg,23162000
+141,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,12322000
+142,HP,Envy 13-AD007nv,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.32kg,16439000
+143,Acer,Aspire 5,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,3kg,16174000
+144,Lenovo,ThinkPad E480,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.75kg,27558000
+145,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,512GB SSD,NVIDIA GeForce RTX 5050,No OS,2.4kg,21459000
+146,Toshiba,Satellite Pro,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,14158000
+147,HP,255 G6,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,1.86kg,8678000
+148,Asus,ZenBook UX430UA,Ultrabook,14,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.25kg,25846000
+149,HP,EliteBook Folio,Ultrabook,12.5,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,0.97kg,47364000
+150,Asus,X541NA,Notebook,15.6,Full HD+ 1920x1200,Intel Processor N355,8GB,1TB SSD,Intel UHD Graphics,Windows 11,2kg,8090000
+151,MSI,GE72MVR 7RG,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.9kg,50103000
+152,Acer,Aspire A315-51,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,10512000
+153,Dell,Inspiron 5577,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.56kg,30848000
+154,Dell,Inspiron 7567,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.62kg,22199000
+155,Lenovo,V110-15IKB,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.9kg,11712000
+156,MSI,GE73VR 7RE,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.8kg,46670000
+157,HP,EliteBook 840,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.48kg,25446000
+158,HP,15-BS103nv,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.91kg,15285000
+159,Lenovo,Yoga 520-14IKB,2 in 1 Convertible,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.74kg,14793000
+160,Asus,ZenBook Flip,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.1kg,30926000
+161,Dell,Inspiron 5579,2 in 1 Convertible,15.6,Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.56kg,24670000
+163,Toshiba,Satellite Pro,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,10512000
+164,Asus,X555BP-XX180T,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 5 7535HS,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.03kg,9951000
+165,Acer,Aspire A517-51G,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,3kg,19878000
+166,Dell,Inspiron 3576,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.13kg,17977000
+167,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,26644000
+168,Acer,Aspire A315-31,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,1TB SSD,Intel UHD Graphics,Windows 11,2.1kg,8184000
+169,MSI,GE63VR 7RE,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.4kg,44423000
+170,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,1TB SSD,Intel UHD Graphics,Windows 11,2.1kg,8549000
+171,Dell,Inspiron 5577,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.56kg,26187000
+172,Acer,Aspire A517-51G,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,3kg,21088000
+173,HP,ProBook 430,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.49kg,17732000
+174,Huawei,MateBook X,Ultrabook,13,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.05kg,31725000
+175,HP,17-bs001nv,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,2TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.71kg,17261000
+176,Lenovo,IdeaPad 320-15AST,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,No OS,2.2kg,7267000
+177,Toshiba,Satellite Pro,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2kg,11500000
+178,HP,ProBook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,22792000
+179,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,10795000
+180,Acer,Aspire A315-51,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,10559000
+181,MSI,GT80S 6QF-074US,Gaming,18.4,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5080,Windows 11,4.4kg,69117000
+182,Lenovo,V310-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.90kg,20076000
+183,HP,Spectre x360,2 in 1 Convertible,13.3,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.29kg,35253000
+184,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,32GB,2TB SSD,NVIDIA GeForce RTX 5050,Linux,2.02kg,25903000
+185,Dell,XPS 13,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.23kg,32901000
+186,Lenovo,Yoga 920-13IKB,2 in 1 Convertible,13.9,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.4kg,43484000
+187,Toshiba,Satellite Pro,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.0kg,18649000
+188,Xiaomi,Mi Notebook,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,No OS,1.95kg,29607000
+189,Dell,Inspiron 7773,Notebook,17.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.77kg,38250000
+190,Dell,XPS 15,Notebook,15.6,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra X7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.06kg,59190000
+191,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core 5 210H,16GB,512GB SSD,NVIDIA GeForce RTX 5050,No OS,2.4kg,19236000
+192,Acer,Swift 7,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.12kg,23259000
+193,Dell,Inspiron 5770,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.8kg,26792000
+194,Lenovo,Thinkpad Yoga,2 in 1 Convertible,14,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,Intel Arc Graphics,Windows 11,1.42kg,66413000
+195,Vero,K147,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.3kg,6115000
+196,Xiaomi,Mi Notebook,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,No OS,1.3kg,24691000
+197,Lenovo,IdeaPad 320-17IKBR,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,No OS,2.8kg,17236000
+198,Dell,Inspiron 5379,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.62kg,19731000
+199,HP,ProBook 470,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,22570000
+200,Razer,Blade Pro,Gaming,17.3,4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 9 275HX,64GB,2TB SSD,NVIDIA GeForce RTX 5090,Windows 11,3.49kg,150605000
+201,HP,ProBook 430,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.49kg,22553000
+202,HP,Omen 17-W295,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.35kg,34052000
+203,HP,Probook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,25805000
+204,Dell,Inspiron 7577,Gaming,15.6,IPS Panel 4K Ultra HD 3840x2160,Intel Core Ultra 9 275HX,32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.65kg,45559000
+205,Lenovo,V110-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,11594000
+206,Acer,Aspire E5-576G,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.23kg,18322000
+207,Lenovo,Legion Y720-15IKB,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.2kg,43189000
+208,Dell,Precision 7520,Workstation,15.6,4K Ultra HD 3840x2160,Intel Core Ultra 9 285H,32GB,512GB SSD +  1TB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,2.8kg,75438000
+209,Lenovo,Legion Y520-15IKBN,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,1TB SSD,NVIDIA GeForce RTX 5060,No OS,2.4kg,34521000
+210,Dell,Inspiron 3567,Notebook,15.6,Full HD / Touchscreen 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,10324000
+211,Dell,XPS 13,Ultrabook,13.3,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.21kg,45836000
+212,Dell,XPS 13,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,34077000
+213,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,14040000
+215,Acer,Aspire 7,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.4kg,19236000
+216,Asus,ROG GL703VD-GC028T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.9kg,34744000
+217,HP,15-bs018nq,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,2.1kg,8208000
+218,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,No OS,2.2kg,12911000
+219,Huawei,MateBook X,Ultrabook,13,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.05kg,35253000
+220,Dell,Inspiron 5370,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.4kg,23011000
+221,Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,No OS,2.8kg,14544000
+222,HP,Probook 440,Notebook,14,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.63kg,25459000
+223,Dell,Latitude 5490,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.6kg,27022000
+224,Dell,Inspiron 5379,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,32GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.62kg,30079000
+225,Dell,Inspiron 3576,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Linux,2.2kg,16726000
+226,Lenovo,Yoga 520-14IKB,2 in 1 Convertible,14,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.74kg,21142000
+227,Toshiba,Portege Z30-C-16L,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,32054000
+228,HP,ProBook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,18673000
+229,Dell,Alienware 17,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.42kg,60655000
+230,Acer,Aspire E5-576G,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,20545000
+231,Dell,Inspiron 5567,Notebook,15.6,Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.3kg,21212000
+232,Asus,Vivobook X541UV-DM1217T,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2kg,18989000
+233,Asus,K756UX-T4340T,Notebook,17.3,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.69kg,22002000
+234,HP,ZBook 15u,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,1.9kg,31336000
+235,Asus,Pro P2540UA-XO0198T,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.37kg,9383000
+236,HP,15-rb013nv,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,2.1kg,7761000
+237,Lenovo,Legion Y720-15IKB,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.2kg,37015000
+238,Dell,Vostro 5468,Notebook,14,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.6kg,20202000
+239,Acer,Aspire R7,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.6kg,16204000
+240,Dell,Inspiron 5567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,32GB,512GB SSD,NVIDIA GeForce RTX 5050,Linux,2.36kg,22199000
+241,Acer,Aspire A315-51,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Linux,2.1kg,9172000
+242,Asus,X555QG-DM242T,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,14199000
+243,Asus,ROG G703VI-E5062T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5090,Windows 11,4.7kg,96057000
+244,Acer,Nitro AN515-51,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core 5 210H,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,20891000
+245,Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,13852000
+246,Asus,VivoBook Pro,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.1kg,28274000
+247,Asus,F756UX-T4201D,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,No OS,2.69kg,21952000
+248,Dell,Inspiron 5577,Gaming,15.6,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.56kg,21705000
+249,Lenovo,Yoga 910-13IKB,2 in 1 Convertible,13.9,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.38kg,25375000
+250,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,24323000
+251,HP,15-bs015dx,Notebook,15.6,Full HD / Touchscreen 1920x1080,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,13146000
+252,Asus,Rog G701VIK-BA060T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD,NVIDIA GeForce RTX 5090,Windows 11,3.6kg,74055000
+253,HP,ProBook 430,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.49kg,15874000
+254,Apple,MacBook Pro,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,1TB SSD,Apple M5 10-core GPU,macOS,1.37kg,42552000
+255,Dell,Inspiron 5579,2 in 1 Convertible,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.08kg,19261000
+256,Asus,ROG G752VSK-GC493T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.3kg,44423000
+257,Asus,X505BP-BR019T,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 5 7535HS,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.68kg,11581000
+258,Lenovo,Yoga 920-13IKB,2 in 1 Convertible,13.9,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.37kg,43484000
+259,Acer,Aspire 5,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,3kg,17335000
+260,Dell,Vostro 5370,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.41kg,22318000
+261,HP,15-BW094nd,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,16GB,256GB SSD,AMD Radeon 610M,Windows 11,1.91kg,10486000
+262,HP,Envy 17-U275cl,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.9kg,26150000
+263,MSI,GT73EVR 7RE,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.14kg,61709000
+264,Lenovo,Yoga 720-15IKB,2 in 1 Convertible,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2kg,41954000
+265,Dell,Inspiron 5770,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.8kg,28200000
+266,Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,2.2kg,10442000
+267,HP,ProBook 450,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,16980000
+268,Dell,Vostro 3568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.18kg,15451000
+269,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.24kg,13952000
+270,Dell,Inspiron 5579,2 in 1 Convertible,15.6,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.67kg,18790000
+271,Asus,ZenBook Flip,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.1kg,35253000
+272,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,No OS,2.2kg,10983000
+273,HP,Probook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,25138000
+274,Lenovo,V330-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.05kg,20695000
+275,Apple,MacBook Pro,Ultrabook,13.3,Liquid Retina Display 2560x1664,Apple M5,16GB,1TB SSD,Apple M5 10-core GPU,macOS,1.37kg,40861000
+276,Asus,Rog Strix,Gaming,17.3,Quad HD+ 2560x1600,AMD Ryzen 7 8845HS,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.2kg,38250000
+277,Dell,Inspiron 3576,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Linux,2.14kg,18151000
+278,Lenovo,ThinkPad X1,2 in 1 Convertible,14,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.36kg,58770000
+279,Toshiba,Satellite Pro,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,20051000
+280,Dell,Inspiron 5567,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,24GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,16770000
+281,Dell,Inspiron 5770,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.8kg,27138000
+282,Acer,Aspire A515-51G,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,18397000
+283,Lenovo,IdeaPad 320-17ISK,Notebook,17.3,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.8kg,11500000
+284,Lenovo,IdeaPad 320-17IKBR,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,2TB SSD,NVIDIA GeForce RTX 5050,No OS,2.8kg,20965000
+285,Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.8kg,21212000
+286,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.25kg,10569000
+287,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core 5 210H,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,20471000
+288,Lenovo,Ideapad 320-15IKBN,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,13617000
+289,Acer,Aspire A517-51G,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,3kg,23483000
+290,Acer,SP315-51,Notebook,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,24GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.15kg,15498000
+291,Lenovo,Thinkpad T570,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.95kg,25799000
+292,Asus,VivoBook S15,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.7kg,24125000
+293,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.5kg,29113000
+294,Lenovo,IdeaPad 320-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,16273000
+295,Acer,Chromebook C910-C2ST,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,128GB SSD,Intel Iris Xe Graphics,Chrome OS,2.19kg,4680000
+296,Asus,FX753VD-GC071T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3kg,29311000
+297,HP,17-BS037cl,Notebook,17.3,Full HD 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.54kg,11500000
+298,Dell,XPS 15,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2kg,45164000
+299,Lenovo,V330-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.05kg,17379000
+300,Lenovo,Legion Y720-15IKB,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.2kg,32077000
+301,Acer,Aspire A715-71G,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Linux,2.5kg,24175000
+302,Dell,Precision 7720,Workstation,17.3,Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),32GB,512GB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,3.42kg,71237000
+303,Lenovo,IdeaPad 310-15ABR,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.4kg,12322000
+304,Asus,ZenBook UX530UQ-PRO,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.63kg,36250000
+305,Asus,VivoBook S14,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.3kg,11970000
+306,Asus,Rog GL702VS-GC095T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.9kg,52399000
+307,Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.8kg,16026000
+308,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,2TB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,13557000
+309,Asus,GL553VE-FY082T,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.5kg,31237000
+310,Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,1TB SSD,Intel UHD Graphics,No OS,2.2kg,8466000
+311,HP,EliteBook x360,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,Intel Arc Graphics,Windows 11,1.28kg,46447000
+312,Toshiba,Satellite Pro,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,25755000
+313,Lenovo,IdeaPad 320-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.3kg,20224000
+314,HP,250 G6,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.86kg,11030000
+315,Lenovo,IdeaPad 720S-13IKB,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.1kg,23494000
+316,Dell,XPS 13,Ultrabook,13.3,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,Intel Arc Graphics,Windows 11,1.21kg,58770000
+317,MSI,GE63VR 7RF,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.8kg,51831000
+318,Acer,ES1-523-84K7,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7520U,16GB,512GB SSD,AMD Radeon 610M,Windows 11,2.23kg,11030000
+319,Asus,VivoBook Flip,2 in 1 Convertible,11.6,Full HD / Touchscreen 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.1kg,6467000
+320,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.33kg,20841000
+321,HP,Spectre x360,2 in 1 Convertible,13.3,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,Intel Arc Graphics,Windows 11,1.29kg,57594000
+322,Lenovo,ThinkPad 13,Notebook,13.3,Full HD 1920x1080,Intel Core 5 120U,8GB,128GB SSD,Intel Iris Xe Graphics,Chrome OS,1.45kg,10816000
+323,HP,ProBook 640,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.95kg,23047000
+324,Acer,TravelMate B,Notebook,11.6,Full HD 1920x1080,Intel Processor N355,8GB,256GB SSD,Intel UHD Graphics,Windows 11,1.4kg,11406000
+325,HP,Elitebook 840,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.48kg,30385000
+326,Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.79kg,14544000
+327,Asus,ZenBook UX410UA-GV183T,Notebook,14,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2kg,25728000
+329,HP,ProBook 450,Notebook,15.6,IPS Panel Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,21213000
+330,Acer,Aspire 5,Notebook,15.6,Full HD 1920x1080,AMD Ryzen AI 5 (400 Series),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,16273000
+331,Lenovo,IdeaPad 120S-14IAP,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.44kg,6867000
+332,Acer,Aspire E5-575,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.23kg,12911000
+333,Asus,VivoBook S15,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.7kg,25926000
+334,HP,Elitebook 820,Ultrabook,12.5,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,31396000
+335,Dell,XPS 15,Notebook,15.6,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra X7 (Series 3),64GB,2TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.06kg,65166000
+336,MSI,GL72M 7REX,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,29607000
+337,Toshiba,Satellite Pro,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.0kg,22177000
+338,Asus,UX510UX-CN269T,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,2kg,31372000
+339,Lenovo,V310-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.85kg,10559000
+340,Asus,FX553VD-FY647T,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,24669000
+341,HP,EliteBook 840,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.48kg,29820000
+342,Dell,Inspiron 7570,Ultrabook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.9kg,25903000
+343,HP,Elitebook 850,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.84kg,26904000
+344,Asus,X541NA,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,1TB SSD,Intel UHD Graphics,Linux,2kg,6467000
+345,Dell,Inspiron 7570,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2kg,28218000
+346,Dell,Inspiron 3552,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,Linux,2.2kg,6465000
+347,Lenovo,IdeaPad 320-15ABR,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen AI 5 (400 Series),24GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,22199000
+348,HP,ProBook 450,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.1kg,17680000
+349,Lenovo,Yoga 920-13IKB,2 in 1 Convertible,13.9,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.4kg,49363000
+350,Dell,XPS 13,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,37134000
+351,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.4kg,27879000
+352,HP,Stream 14-AX001nv,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.44kg,6561000
+353,Dell,Latitude 5590,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.88kg,37815000
+354,Asus,VivoBook Flip,2 in 1 Convertible,11.6,Full HD / Touchscreen 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.5kg,8819000
+355,Dell,Inspiron 5570,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.9kg,16372000
+356,Dell,XPS 15,Notebook,15.6,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra X7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.06kg,50064000
+357,HP,Elitebook 850,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.84kg,30667000
+358,MSI,GP72MVR 7RFX,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,34793000
+359,HP,Zbook 15,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,2.6kg,42924000
+360,Toshiba,Tecra A50-C-21G,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.4kg,34645000
+361,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.02kg,23975000
+362,Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,1TB SSD,Intel UHD Graphics,No OS,2.2kg,7572000
+363,Dell,Inspiron 7577,Gaming,15.6,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.65kg,24669000
+364,Dell,Inspiron 3567,Notebook,15.6,Full HD / Touchscreen 1920x1080,Intel Core 5 120U,16GB,2TB SSD,Intel Iris Xe Graphics,Windows 11,2.36kg,13108000
+365,Dell,Latitude 7480,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,33559000
+366,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.86kg,10324000
+367,Asus,Zenbook UX410UA-GV027T,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2kg,22224000
+368,Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.8kg,17755000
+369,HP,250 G6,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.86kg,15028000
+370,Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,12322000
+371,HP,15-AY023na,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,16GB,2TB SSD,Intel UHD Graphics,Windows 11,2.04kg,9148000
+372,Dell,Inspiron 5770,Notebook,17.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.8kg,26792000
+373,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core 5 210H,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,No OS,2.4kg,19977000
+374,Dell,Inspiron 5567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.33kg,22199000
+375,HP,Elitebook 1040,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,41156000
+376,Asus,ZenBook Flip,2 in 1 Convertible,15.6,Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,24GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.26kg,27138000
+377,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,256GB SSD,AMD Radeon 610M,Windows 11,2.1kg,10018000
+378,Asus,Rog Strix,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,AMD Ryzen 9 8945HS,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,3.25kg,54301000
+379,Lenovo,IdeaPad 110-17ACL,Notebook,17.3,Full HD 1920x1080,AMD Ryzen 5 7520U,8GB,256GB SSD,AMD Radeon 610M,Windows 11,2.6kg,11500000
+380,Dell,Inspiron 5379,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.62kg,20437000
+381,HP,15-bw003nv,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7520U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,1.91kg,11500000
+382,Lenovo,Yoga 11e,Netbook,11.6,IPS Panel Full HD 1920x1080,Intel Processor N355,8GB,256GB SSD,Intel UHD Graphics,Windows 11,1.59kg,13005000
+383,Dell,Inspiron 3552,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,Windows 11,1.8kg,7267000
+384,Asus,VivoBook E403NA,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.5kg,6726000
+385,Acer,Aspire 7,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.4kg,20891000
+386,HP,Omen 17-w212nv,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.35kg,29410000
+387,Lenovo,V310-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,256GB SSD,Intel Iris Xe Graphics,No OS,1.85kg,9489000
+388,Asus,ROG Strix,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.3kg,40868000
+389,Lenovo,IdeaPad 720S-14IKB,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.5kg,27138000
+390,Asus,Zenbook Flip,Ultrabook,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.1kg,41130000
+391,Lenovo,Thinkpad X1,Ultrabook,14,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.13kg,53667000
+392,Lenovo,Ideapad 510S-13IKB,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.5kg,12911000
+393,Dell,Precision 3510,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 2000 Blackwell,Windows 11,2.23kg,33805000
+394,Dell,Precision 5520,Workstation,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,2kg,52720000
+395,Lenovo,ThinkPad X1,2 in 1 Convertible,14,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.42kg,59005000
+396,Asus,Rog GL753VD-GC042T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,3kg,25656000
+397,Asus,Rog GL753VE-GC070T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3kg,39287000
+399,Acer,Aspire 5,Notebook,15.6,IPS Panel Full HD 1920x1080,Intel Core 5 120U,24GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,17137000
+400,MSI,Leopard GP72M,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,33311000
+401,Dell,Inspiron 5567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Linux,2.33kg,19233000
+402,HP,15-BW004nv,Ultrabook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535HS,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.91kg,12322000
+403,Lenovo,ThinkPad E580,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.1kg,30362000
+404,Lenovo,ThinkPad L470,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.9kg,22059000
+405,Dell,Precision M5520,Workstation,15.6,4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra X7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,1.78kg,66968000
+406,Lenovo,Thinkpad X1,Ultrabook,14,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,Intel Arc Graphics,Windows 11,1.13kg,61733000
+407,Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,1TB SSD,Intel UHD Graphics,Windows 11,2.2kg,7196000
+408,Asus,FX753VD-GC461T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.9kg,37756000
+409,Lenovo,ThinkPad E580,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.1kg,28262000
+410,Acer,Aspire 7,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Linux,2.5kg,21705000
+411,MSI,GE73VR 7RF,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.8kg,55535000
+412,Asus,Zenbook 3,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.10kg,44048000
+413,Toshiba,Portege Z30-C-16P,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.2kg,41085000
+414,Dell,Latitude 7480,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.36kg,39509000
+415,Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,9619000
+416,Lenovo,Lenovo IdeaPad,Notebook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.15kg,7160000
+417,Lenovo,ThinkPad P51,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,1TB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,2.67kg,47535000
+418,Lenovo,Thinkpad T470p,Ultrabook,14,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.7kg,47979000
+419,HP,15-BS028nv,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.1kg,11581000
+420,Acer,Aspire R7,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.6kg,18556000
+421,Asus,ZenBook Flip,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.27kg,21824000
+422,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Linux,2.3kg,14789000
+423,Dell,Latitude 3380,Notebook,13.3,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.65kg,16204000
+424,HP,EliteBook 1040,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.43kg,35276000
+425,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.14kg,12698000
+426,Lenovo,ThinkPad E480,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,1.75kg,30012000
+427,Lenovo,Yoga 720-15IKB,2 in 1 Convertible,15.6,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2kg,46893000
+428,Chuwi,LapBook 12.3,Notebook,12.3,IPS Panel Quad HD+ 2560x1600,Intel Processor N355,16GB,128GB SSD,Intel UHD Graphics,Windows 11,1.4kg,10559000
+429,HP,ProBook 650,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.31kg,33559000
+430,Asus,X542UQ-DM117,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.3kg,14742000
+431,Dell,Alienware 17,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.42kg,69117000
+432,Dell,Inspiron 7577,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.62kg,28620000
+433,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.02kg,28210000
+434,Dell,Latitude 5480,Ultrabook,14,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Linux,1.6kg,25846000
+435,HP,Omen 17-w207nv,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,24GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,3.35kg,49362000
+436,Mediacom,FlexBook Edge,2 in 1 Convertible,11.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.16kg,7032000
+437,Samsung,Chromebook 3,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.15kg,6326000
+438,Lenovo,Thinkpad 13,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.4kg,23753000
+439,Lenovo,IdeaPad 320s-14IKB,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.7kg,14087000
+440,Lenovo,Thinkpad T570,Workstation,15.6,IPS Panel 4K Ultra HD 3840x2160,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.3kg,60375000
+441,Lenovo,Thinkpad P51,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra X7 (Series 3),32GB,1TB SSD,NVIDIA RTX PRO 3000 Blackwell,Windows 11,2.5kg,60474000
+442,Asus,Rog Strix,Gaming,17.3,Quad HD+ 2560x1600,AMD Ryzen 9 8945HS,16GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.2kg,41855000
+443,HP,15-ra044nv,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.1kg,8161000
+444,Google,Pixelbook (Core,Ultrabook,12.3,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 5 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Chrome OS,1.1kg,51715000
+445,Lenovo,ThinkPad T470s,Ultrabook,14,Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),48GB,1TB SSD,Intel Arc Graphics,Windows 11,1.32kg,56019000
+446,Asus,VivoBook Max,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Linux,2kg,13146000
+447,Lenovo,IdeaPad 320-15AST,Notebook,17.3,Full HD 1920x1080,AMD Ryzen 3 7320U,16GB,1TB SSD,AMD Radeon 610M,Windows 11,2.8kg,12206000
+448,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,18495000
+449,Lenovo,ThinkPad X270,Ultrabook,12.5,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,33607000
+450,Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Full HD+ 1920x1200,Intel Processor N355,8GB,256GB SSD,Intel UHD Graphics,Windows 11,2.2kg,8208000
+451,HP,Omen 15-AX205na,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,27138000
+452,Dell,Latitude 5480,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.64kg,29113000
+453,Acer,Aspire ES1-572,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Linux,2.4kg,10390000
+454,Dell,Precision 3520,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 285H,16GB,128GB SSD +  1TB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,2.23kg,49214000
+455,MSI,GV62 7RD-1686NL,Gaming,15.6,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,25378000
+456,Microsoft,Surface Laptop,Ultrabook,13.5,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.25kg,60887000
+457,HP,15-bs024nv,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.91kg,13852000
+458,Dell,Precision 3520,Workstation,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),32GB,512GB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,2.17kg,48769000
+459,HP,ProBook 650,Workstation,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,2.31kg,36076000
+460,Lenovo,ThinkPad T470,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.65kg,31631000
+461,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.36kg,24175000
+462,Dell,Inspiron 3168,2 in 1 Convertible,11.6,Full HD / Touchscreen 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,1.47kg,11265000
+463,Dell,Alienware 17,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra X7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.42kg,50523000
+464,Microsoft,Surface Laptop,Ultrabook,13.5,Quad HD+ / Touchscreen 2560x1600,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.252kg,23259000
+465,Microsoft,Surface Laptop,Ultrabook,13.5,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.25kg,42308000
+466,HP,17-BS092ND,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.5kg,15049000
+467,Acer,Aspire E5-576G,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.23kg,13433000
+468,Acer,TravelMate B,Netbook,11.6,Full HD 1920x1080,Intel Processor N355,8GB,256GB SSD,Intel UHD Graphics,Windows 11,1.4kg,10230000
+469,Asus,Pro P2540UA-AB51,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.37kg,17615000
+470,Lenovo,IdeaPad 510s-14IKB,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,No OS,1.5kg,19730000
+471,Lenovo,Thinkpad P51,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra X7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 2000 Blackwell,Windows 11,2.67kg,51609000
+472,Asus,X541NA-PD1003Y,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2kg,7149000
+473,Acer,Aspire 5,Notebook,15.6,Full HD 1920x1080,Intel Core 5 210H,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,11581000
+474,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,2TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.02kg,18742000
+475,HP,Omen 17-an006nv,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,24GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.78kg,41954000
+476,Lenovo,Thinkpad T460s,Ultrabook,14,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),24GB,512GB SSD,Intel Arc Graphics,Windows 11,1.4kg,43696000
+477,HP,Spectre x360,2 in 1 Convertible,13.3,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.29kg,47011000
+478,HP,ZBook 15u,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,1.9kg,28496000
+479,Google,Pixelbook (Core,Ultrabook,12.3,Quad HD+ / Touchscreen 2560x1600,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Chrome OS,1.1kg,29985000
+480,Dell,Latitude 7390,Ultrabook,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.42kg,43316000
+481,Asus,ZenBook Pro,Notebook,15.6,OLED Panel 4K Ultra HD 3840x2160,Intel Core Ultra 7 (Series 3),24GB,1TB SSD,Intel Arc Graphics,Windows 11,2.06kg,30549000
+482,Dell,Latitude E5470,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.79kg,17403000
+483,Dell,Precision M5520,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,1.78kg,59462000
+484,Lenovo,Thinkpad T470,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.7kg,32078000
+485,Dell,Inspiron 3576,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,16668000
+486,Toshiba,Portege X30-D-10J,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.05kg,39321000
+487,Dell,Inspiron 7570,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.16kg,31163000
+488,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.18kg,13795000
+489,HP,ProBook 430,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.49kg,17074000
+490,Chuwi,"Lapbook 15,6",Notebook,15.6,Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.89kg,5854000
+491,Lenovo,ThinkPad E570,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,13287000
+492,Lenovo,ThinkPad E480,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.75kg,24670000
+493,Dell,Precision 3520,Workstation,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),32GB,1TB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,2.17kg,57733000
+494,Dell,XPS 15,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.06kg,46893000
+495,Lenovo,Thinkpad X270,Ultrabook,12.5,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.36kg,42284000
+496,Asus,Zenbook UX390UA,Ultrabook,12.5,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,0.91kg,45859000
+497,Lenovo,Thinkpad E570,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.3kg,24989000
+498,Toshiba,Portege X30-D-10L,Ultrabook,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),64GB,1TB SSD,Intel Arc Graphics,Windows 11,1.05kg,65825000
+499,Asus,VivoBook Pro,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,1.99kg,33336000
+500,Acer,Aspire 5,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 5 7535U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,14297000
+501,Asus,Rog G752VL-UH71T,Gaming,17.3,IPS Panel Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 255HX,48GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,4.33kg,31336000
+502,Lenovo,Thinkpad X260,Ultrabook,12.5,IPS Panel Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.3kg,25846000
+503,Lenovo,Ideapad 520-15IKBR,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.17kg,21140000
+504,HP,EliteBook 840,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,2TB SSD,Intel Arc Graphics,Windows 11,1.48kg,41132000
+505,Lenovo,ThinkPad 13,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.4kg,22318000
+506,Lenovo,ThinkPad L570,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,21424000
+507,Asus,VivoBook E201NA,Netbook,11.6,Full HD 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.2kg,7996000
+508,HP,15-BS026nv,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.91kg,15285000
+509,Lenovo,Yoga 920-13IKB,2 in 1 Convertible,13.9,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.4kg,37604000
+510,Lenovo,IdeaPad 320-14IAP,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.1kg,7032000
+511,Lenovo,Chromebook N23,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.25kg,6232000
+512,Lenovo,ThinkPad 13,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.44kg,22318000
+513,Asus,ZenBook UX510UX-CN211T,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2kg,28785000
+514,Acer,Aspire A515-51G-59QF,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,15137000
+515,HP,Envy 13-AB002nv,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.34kg,31114000
+516,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,No OS,2.4kg,28373000
+517,Dell,XPS 13,Ultrabook,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.29kg,21142000
+518,Acer,Aspire A515-51G,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,15779000
+519,Dell,Vostro 5568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.18kg,19661000
+520,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,32GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,30107000
+521,Xiaomi,Mi Notebook,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,NVIDIA GeForce RTX 5050,No OS,1.95kg,34569000
+522,Asus,VivoBook E12,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.1kg,5762000
+523,HP,15-bs190od,Notebook,15.6,Full HD / Touchscreen 1920x1080,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,12264000
+524,Asus,ROG Zephyrus,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,48GB,1TB SSD,NVIDIA GeForce RTX 5080,Windows 11,2.24kg,73290000
+525,HP,Probook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.04kg,21952000
+526,Asus,FX753VE-GC155T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3kg,37139000
+527,Lenovo,Legion Y720-15IKB,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.2kg,34546000
+528,HP,Spectre X360,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.32kg,32901000
+529,Dell,Latitude 5480,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.64kg,30096000
+530,HP,ProBook 440,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.63kg,16204000
+531,Dell,Inspiron 5770,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.8kg,21952000
+532,Lenovo,ThinkPad L470,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.02kg,31513000
+533,Lenovo,IdeaPad 320-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,8GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,19730000
+534,Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 5 210H,16GB,2TB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,11334000
+535,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.3kg,14446000
+536,Dell,Latitude 5580,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.9kg,32384000
+537,Dell,Alienware 17,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.42kg,74395000
+538,Toshiba,Satellite Pro,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.0kg,20225000
+539,Asus,Zenbook UX510UW-FI095T,Notebook,15.6,OLED Panel 4K Ultra HD 3840x2160,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2kg,32077000
+540,Mediacom,SmartBook Edge,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.2kg,8678000
+541,Asus,ROG Strix,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.3kg,40719000
+542,Dell,Latitude 5580,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.93kg,33805000
+543,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,19691000
+544,HP,250 G6,Notebook,15.6,Full HD+ 1920x1200,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,1.86kg,9383000
+545,HP,Omen 15-ce006nv,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,24GB,1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.62kg,44423000
+546,Lenovo,Thinkpad E470,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.87kg,21212000
+547,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,32901000
+548,Dell,Vostro 5468,Notebook,14,Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.6kg,17306000
+549,HP,Envy 13-AB020nr,Ultrabook,13.3,OLED Panel 2.8K 2880x1800,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.34kg,26928000
+550,Acer,Aspire 7,Gaming,15.6,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.4kg,19705000
+551,Asus,VivoBook X540YA-XX519T,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,2kg,8208000
+552,HP,ProBook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,16592000
+553,Lenovo,ThinkPad E470,Notebook,14,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.87kg,18461000
+554,Lenovo,V310-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,No OS,2.15kg,10873000
+555,HP,250 G6,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.86kg,9336000
+556,Lenovo,ThinkPad T570,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.99kg,40662000
+557,Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,11735000
+558,Dell,Latitude 5580,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.9kg,26269000
+559,Dell,Alienware 17,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.42kg,66647000
+560,HP,17-X047na,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.65kg,12797000
+561,HP,ProBook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.63kg,31608000
+562,Asus,A541NA-GO342,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,Linux,2kg,5268000
+563,Mediacom,SmartBook 130,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.35kg,5997000
+564,Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.8kg,23434000
+565,HP,15-bw007nv,Notebook,15.6,IPS Panel Full HD+ 1920x1200,AMD Ryzen 5 7535U,16GB,256GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.91kg,14048000
+566,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.18kg,15258000
+567,Acer,Spin SP111-31,2 in 1 Convertible,11.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.25kg,8208000
+568,Lenovo,V330-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.05kg,14816000
+569,HP,EliteBook 1030,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 5 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.16kg,46212000
+570,Lenovo,Thinkpad P71,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra X7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,3.4kg,74055000
+571,Asus,FX553VD-DM627T,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,20718000
+572,Dell,XPS 13,Ultrabook,13.3,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 5 (Series 3),16GB,256GB SSD,Intel Arc Graphics,Windows 11,1.21kg,37604000
+573,Dell,Latitude 5580,Notebook,15.6,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.93kg,22553000
+574,Fujitsu,Lifebook A557,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,17379000
+575,Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Full HD+ 1920x1200,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.2kg,8090000
+576,Lenovo,ThinkPad L470,Notebook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,2.02kg,23282000
+577,HP,ZBook 17,Workstation,17.3,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,3.14kg,45954000
+578,HP,14-am079na,Notebook,14,Full HD 1920x1080,Intel Processor N355,16GB,2TB SSD,Intel UHD Graphics,Windows 11,1.94kg,9148000
+579,HP,15-cd005nv,Notebook,15.6,IPS Panel Full HD+ 1920x1200,AMD Ryzen 5 7535HS,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.95kg,16026000
+580,Lenovo,Thinkpad E570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,19520000
+581,Lenovo,V330-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.05kg,16109000
+582,Mediacom,SmartBook 141,Notebook,14,Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.4kg,5856000
+583,Toshiba,Tecra X40-D-10H,Ultrabook,14,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.24kg,43860000
+584,Lenovo,IdeaPad Y910-17ISK,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.6kg,65758000
+585,MSI,GT73VR Titan,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.14kg,67388000
+586,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Linux,2.2kg,18496000
+587,Mediacom,SmartBook Edge,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.45kg,9148000
+588,Dell,Latitude 5580,Notebook,15.6,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.9kg,23718000
+589,HP,ProBook 430,Notebook,13.3,Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.49kg,16909000
+590,Dell,Latitude 5580,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.93kg,37963000
+591,Dell,Chromebook 11,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.26kg,6938000
+592,MSI,GT80S 6QE,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.5kg,58005000
+593,HP,Omen 17-AN010nv,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.78kg,36991000
+594,Lenovo,Thinkpad T460s,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),24GB,512GB SSD,Intel Arc Graphics,Windows 11,1.4kg,39345000
+595,Lenovo,Ideapad 320-15IKBR,Notebook,15.6,Full HD / Touchscreen 1920x1080,Intel Core 7 150U,24GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,14322000
+596,Asus,ROG Strix,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.73kg,43707000
+597,Asus,TP501UA-CJ131T,2 in 1 Convertible,15.6,Full HD / Touchscreen 1920x1080,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,17379000
+598,Lenovo,IdeaPad 320-15ABR,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen AI 5 (400 Series),24GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,23434000
+599,Dell,Inspiron 3179,2 in 1 Convertible,11.6,Full HD / Touchscreen 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.39kg,14181000
+600,Samsung,Notebook Odyssey,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.5kg,41954000
+601,Lenovo,V320-17ISK,Notebook,17.3,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,2.8kg,12441000
+602,Lenovo,IdeaPad 110-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.29kg,10795000
+603,Lenovo,ThinkPad Yoga,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.37kg,47623000
+604,Lenovo,Thinkpad T470p,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.7kg,34665000
+605,Dell,Latitude 5289,2 in 1 Convertible,12.5,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.34kg,39274000
+606,Dell,Precision 3520,Workstation,15.6,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,2.06kg,43534000
+607,HP,EliteBook 850,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.84kg,28668000
+608,HP,ProBook 450,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,15721000
+609,Acer,Aspire 1,Notebook,14,Full HD+ 1920x1200,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.6kg,7737000
+610,MSI,Laptop MSI,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.14kg,54301000
+611,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.18kg,11482000
+612,MSI,GS63VR 7RF,Gaming,15.6,4K Ultra HD 3840x2160,Intel Core Ultra 9 275HX,32GB,512GB SSD +  2TB SSD,NVIDIA GeForce RTX 5070,Windows 11,1.8kg,56770000
+613,Toshiba,Tecra Z50-C-144,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.2kg,32901000
+614,Lenovo,IdeaPad 310-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.4kg,13264000
+615,Lenovo,Yoga 720-15IKB,2 in 1 Convertible,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2kg,30549000
+616,Acer,Swift SF114-31-P5HY,Notebook,14,Full HD 1920x1080,Intel Processor N355,8GB,256GB SSD,Intel UHD Graphics,Windows 11,1.6kg,8208000
+617,Lenovo,Thinkpad P51,Notebook,15.6,OLED Panel 4K Ultra HD 3840x2160,Intel Core Ultra 9 285H,64GB,2TB SSD,NVIDIA RTX PRO 3000 Blackwell,Windows 11,2.5kg,120973000
+618,Dell,Inspiron 7559,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.59kg,21706000
+619,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Linux,2.18kg,10439000
+620,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Linux,2.25kg,8443000
+621,Dell,Latitude 5580,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Linux,1.93kg,20437000
+622,Asus,FX753VD-GC007T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3kg,28842000
+623,Dell,Vostro 3568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,NVIDIA GeForce RTX 3050,Linux,2.18kg,14051000
+624,HP,EliteBook 850,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.84kg,32666000
+625,MSI,GT62VR 7RE,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.94kg,56001000
+626,Acer,CB5-132T-C9KK,2 in 1 Convertible,11.6,IPS Panel Full HD / Touchscreen 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.25kg,8913000
+627,HP,ProBook 650,Notebook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.31kg,26434000
+628,Lenovo,ThinkPad T470,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.65kg,34453000
+629,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,19162000
+630,Fujitsu,LifeBook A557,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,18790000
+631,HP,EliteBook 850,Notebook,15.6,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.88kg,21918000
+632,Lenovo,IdeaPad 320-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,22199000
+633,Mediacom,SmartBook 140,Notebook,14,Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.4kg,5621000
+634,Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,No OS,2.2kg,11006000
+635,Asus,Q304UA-BHI5T11,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.5kg,15028000
+636,Dell,XPS 15,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2kg,44942000
+637,Asus,ZenBook 3,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.1kg,44683000
+639,Dell,Inspiron 7567,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.62kg,36522000
+640,Lenovo,V330-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.8kg,19496000
+641,Lenovo,Ideapad 320-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,14297000
+642,Asus,X541NA-GO414T,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,16GB,1TB SSD,Intel UHD Graphics,Windows 11,2kg,9383000
+643,Asus,VivoBook Pro,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.99kg,22388000
+644,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.23kg,43954000
+645,Lenovo,IdeaPad 100S-14IBR,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.42kg,5856000
+646,Lenovo,Thinkpad Yoga,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.37kg,41330000
+647,Dell,XPS 15,Notebook,15.6,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra X7 (Series 3),32GB,2TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.06kg,59239000
+648,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,27385000
+649,HP,17-AK091ND,Notebook,17,Full HD 1920x1080,AMD Ryzen 5 7520U,16GB,1TB SSD,AMD Radeon 610M,Windows 11,2.6kg,12250000
+650,Lenovo,ThinkPad X1,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.14kg,57618000
+651,Asus,ROG GL553VE-FY022,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5060,No OS,2.5kg,28867000
+652,Acer,Extensa EX2540,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.4kg,10583000
+653,Lenovo,IdeaPad 100S-14IBR,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.43kg,6444000
+654,Acer,Swift 3,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.8kg,21613000
+655,Razer,Blade Pro,Gaming,14,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD,NVIDIA GeForce RTX 5070,Windows 11,1.95kg,64178000
+656,Toshiba,Portege Z30-C-16J,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,28527000
+657,Lenovo,Thinkpad X270,Ultrabook,12.5,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,37252000
+658,Asus,ROG G701VI,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,1TB SSD,NVIDIA GeForce RTX 5080,Windows 11,3.8kg,69117000
+659,Acer,A715-71G-59DH,Gaming,15.6,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.4kg,17508000
+660,Dell,XPS 13,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,34098000
+661,MSI,GL62M 7REX,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.2kg,29430000
+662,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,1.86kg,8582000
+663,Toshiba,Tecra A50-D-11M,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.0kg,25023000
+664,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,22693000
+665,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,32GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,28027000
+666,Lenovo,IdeaPad Y700-15ISK,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.31kg,29533000
+667,Dell,Alienware 17,Gaming,17.3,IPS Panel 4K Ultra HD 3840x2160,Intel Core Ultra 9 275HX,64GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.42kg,77719000
+668,Dell,Latitude E7470,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.56kg,28903000
+669,Lenovo,Ideapad 320-15IAP,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.2kg,9854000
+670,Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,12582000
+671,HP,15-ay047nv,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.04kg,13310000
+672,MSI,GP72VR Leopard,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,36713000
+673,Toshiba,Satellite Pro,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,11712000
+674,Dell,Latitude 3580,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,2.06kg,22459000
+675,HP,15-bs012nv,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.1kg,18397000
+676,Toshiba,Tecra Z50-D-10E,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.0kg,29585000
+677,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,256GB SSD,Intel Iris Xe Graphics,Linux,2.1kg,9689000
+678,Microsoft,Surface Laptop,Ultrabook,13.5,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.252kg,43927000
+679,Lenovo,V310-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.90kg,20198000
+680,Lenovo,Yoga 720-13IKB,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.3kg,24317000
+681,Lenovo,IdeaPad 320-15AST,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,256GB SSD,AMD Radeon 610M,Windows 11,2.2kg,8208000
+682,HP,Pavilion X360,2 in 1 Convertible,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,8GB,256GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.63kg,17261000
+683,MSI,GP62 7RDX,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.4kg,31953000
+684,Asus,Zenbook 3,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.1kg,26692000
+685,HP,Chromebook X360,2 in 1 Convertible,11.6,Full HD / Touchscreen 1920x1080,Intel Processor N355,16GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.4kg,11641000
+686,LG,Gram 15Z975,Ultrabook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.09kg,54067000
+687,Acer,Aspire VX5-591G,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),32GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.5kg,32077000
+688,MSI,GV62M 7RD,Gaming,15.6,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,24642000
+689,Asus,L502NA-GO052T,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,256GB SSD,Intel UHD Graphics,Windows 11,1.86kg,9854000
+690,Dell,Alienware 15,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,3.21kg,50646000
+691,HP,17-bs000nv I3,Notebook,17.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.5kg,16439000
+692,Lenovo,Yoga 730,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.19kg,35253000
+693,Dell,Alienware 15,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,3.49kg,69481000
+694,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.86kg,15127000
+695,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,13474000
+696,HP,17-Y002nv,Notebook,17.3,IPS Panel Full HD+ 1920x1200,AMD Ryzen 5 7535U,16GB,2TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.65kg,14051000
+697,Lenovo,V110-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,7479000
+698,Acer,Chromebook 14,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,8GB,128GB SSD,Intel Iris Xe Graphics,Chrome OS,1.45kg,8819000
+699,Lenovo,IdeaPad 520s-14IKB,Notebook,14,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.7kg,16439000
+700,HP,ZBook 17,Workstation,17.3,Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,3.14kg,47115000
+701,Lenovo,ThinkPad X1,2 in 1 Convertible,14,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.42kg,60910000
+702,Toshiba,Satellite Pro,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.5kg,22883000
+703,Acer,TravelMate B117-M,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.4kg,6326000
+704,Lenovo,Yoga 910-13IKB,2 in 1 Convertible,14,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.38kg,41132000
+705,Asus,Chromebook Flip,2 in 1 Convertible,12.5,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,8GB,128GB SSD,Intel Iris Xe Graphics,Chrome OS,1.2kg,15733000
+706,Toshiba,Portege Z30T-C-133,Ultrabook,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.36kg,44142000
+707,HP,15-bs011nv,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.1kg,17014000
+708,Dell,Inspiron 5577,Gaming,15.6,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.56kg,20224000
+709,Lenovo,IdeaPad 320-15AST,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535HS,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,9853000
+710,Lenovo,IdeaPad 320-15ABR,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 5 7535U,16GB,1TB SSD,AMD Radeon 660M,Windows 11,2.2kg,10089000
+711,Lenovo,V310-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,14615000
+712,Lenovo,V310-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,1.90kg,10583000
+713,Dell,Vostro 5568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.18kg,18696000
+714,Acer,Spin 5,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.6kg,23494000
+715,Lenovo,ThinkPad P51s,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,2.18kg,45806000
+716,Lenovo,Thinkpad T460p,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.8kg,28009000
+717,HP,17-ak002nv,Notebook,17.3,IPS Panel Full HD+ 1920x1200,AMD Ryzen AI 5 (400 Series),16GB,2TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.71kg,16174000
+718,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.5kg,30842000
+719,Dell,Latitude 5480,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Linux,1.64kg,26891000
+720,Dell,Vostro 5568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Linux,1.98kg,17074000
+721,Asus,VivoBook E403NA,Notebook,14,Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.5kg,7008000
+722,Dell,Latitude 5580,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.93kg,33551000
+723,Lenovo,Thinkpad E470,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.87kg,21164000
+724,Dell,Latitude 5580,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.9kg,27727000
+725,Lenovo,110-15ACL,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,2.19kg,7008000
+726,Mediacom,Smartbook 142,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.4kg,6232000
+727,HP,ProBook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.63kg,29632000
+728,Lenovo,ThinkPad X1,Ultrabook,14,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.17kg,39666000
+729,HP,Pavilion X360,2 in 1 Convertible,13.3,IPS Panel Full HD / Touchscreen 1920x1080,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.58kg,19675000
+730,Lenovo,ThinkPad T470s,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.32kg,35253000
+731,Dell,Alienware 17,Gaming,17.3,4K Ultra HD 3840x2160,Intel Core Ultra 9 275HX,64GB,2TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.36kg,90363000
+732,MSI,GL72M 7REX,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,33299000
+733,Lenovo,V310-15IKB,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,No OS,1.9kg,11521000
+734,Dell,Inspiron 5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,17755000
+735,Dell,Inspiron 5378,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.71kg,15263000
+736,Dell,Inspiron 5567,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.32kg,14557000
+737,HP,15-BW037na,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535HS,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.1kg,12075000
+738,Acer,Predator 17,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.2kg,47782000
+739,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,24GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.25kg,15263000
+740,HP,15-BW091ND,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535HS,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.1kg,16051000
+741,Acer,Extensa EX2540-58KR,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.4kg,13146000
+742,Lenovo,ThinkPad 13,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.44kg,22577000
+743,Lenovo,V310-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.85kg,18320000
+744,HP,ZBook 15,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),32GB,512GB SSD,NVIDIA RTX PRO 2000 Blackwell,Windows 11,2.6kg,59733000
+745,Dell,Inspiron 5379,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.55kg,15498000
+746,MSI,GS63VR 7RF,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,1.8kg,51720000
+747,Acer,Aspire ES1-572,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.4kg,9661000
+748,Dell,Inspiron 7560,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.0kg,29805000
+749,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2kg,15639000
+750,Toshiba,Tecra X40-D-10G,Notebook,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.25kg,36099000
+751,Lenovo,Flex 5,2 in 1 Convertible,14,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.7kg,23494000
+752,Lenovo,Thinkpad P51s,Workstation,15.6,IPS Panel 4K Ultra HD 3840x2160,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,2.5kg,81463000
+753,Acer,Chromebook 14,Notebook,14,Full HD 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.68kg,7761000
+754,Samsung,Notebook 9,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,Intel Arc Graphics,Windows 11,0.81kg,38780000
+755,HP,250 G6,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.86kg,12676000
+757,Dell,Latitude 5480,Notebook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.6kg,26497000
+758,HP,Zbook 17,Workstation,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 285H,32GB,512GB SSD,NVIDIA RTX PRO 3000 Blackwell,Windows 11,3kg,108379000
+759,Lenovo,N23,Netbook,11.6,Full HD / Touchscreen 1920x1080,Intel Processor N355,8GB,256GB SSD,Intel UHD Graphics,Windows 11,1.4kg,11171000
+760,HP,EliteBook 850,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.84kg,44683000
+761,Asus,X550VX-XX015D,Notebook,15.6,Full HD 1920x1080,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 5050,No OS,2.45kg,14297000
+762,Lenovo,Thinkpad T460,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.7kg,25775000
+763,Asus,Pro P2540UA-XO0192R,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.37kg,19988000
+764,Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.3kg,28197000
+765,HP,15-cb003na,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,27138000
+766,HP,ZBook 15,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,2.59kg,38546000
+767,Dell,Alienware 17,Gaming,15.6,IPS Panel 4K Ultra HD 3840x2160,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.42kg,70845000
+768,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,14087000
+769,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,25879000
+770,Dell,Latitude 7280,Ultrabook,12.5,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,Intel Arc Graphics,Windows 11,1.18kg,43719000
+771,Google,Pixelbook (Core,Ultrabook,12.3,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Chrome OS,1.1kg,36664000
+772,Asus,Zenbook UX330UA-AH5Q,Ultrabook,13.3,OLED Panel 2.8K 2880x1800,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,26551000
+773,Dell,Latitude 3380,Notebook,13.3,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.65kg,19966000
+774,Acer,TravelMate P238-M,Notebook,13.3,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.6kg,15404000
+775,Asus,X751NV-TY001,Notebook,17.3,Full HD 1920x1080,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.8kg,11614000
+776,Dell,Inspiron 7559,Gaming,15.6,IPS Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 255HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.72kg,27138000
+777,Samsung,Notebook 9,Ultrabook,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.31kg,37604000
+778,Acer,Aspire A315-31,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,1TB SSD,Intel UHD Graphics,Linux,2.1kg,7008000
+779,Dell,Inspiron 5567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,32GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.3kg,29170000
+780,Samsung,Notebook 9,2 in 1 Convertible,15,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.71kg,44423000
+781,Toshiba,Tecra A40-C-1E5,Notebook,14,IPS Panel Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,256GB SSD,Intel Arc Graphics,Windows 11,1.75kg,23988000
+782,Dell,Inspiron 7567,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.62kg,27138000
+783,HP,EliteBook 820,Ultrabook,12.5,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,29256000
+784,Asus,Q524UQ-BHI7T15,2 in 1 Convertible,15.6,Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,24GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.3kg,20718000
+785,Lenovo,Thinkpad P50,Notebook,15.6,OLED Panel 4K Ultra HD 3840x2160,Intel Core Ultra X7 (Series 3),32GB,1TB SSD,NVIDIA RTX PRO 2000 Blackwell,Windows 11,2.5kg,58523000
+786,Acer,Swift 3,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.8kg,14957000
+787,Razer,Blade Pro,Gaming,14,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,1.95kg,71586000
+788,Asus,Vivobook Max,Notebook,15.6,Full HD+ 1920x1200,Intel Processor N355,16GB,256GB SSD,Intel UHD Graphics,Windows 11,2kg,13685000
+789,Dell,Alienware 17,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,2TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.42kg,88620000
+790,Asus,Rog G752VS-BA171T,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.3kg,58029000
+791,Toshiba,Tecra Z40-C-161,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.47kg,43559000
+792,Lenovo,IdeaPad 110-15IBR,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,16GB,1TB SSD,Intel UHD Graphics,No OS,2.2kg,7737000
+793,Lenovo,ThinkPad T470s,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.7kg,54067000
+794,MSI,GS43VR 7RE,Gaming,14,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,1.6kg,46695000
+795,MSI,GL62M,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,26891000
+796,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,8GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.4kg,24669000
+797,Acer,Predator G9-793,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.2kg,56770000
+798,Dell,Inspiron 7567,Gaming,15.6,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.62kg,24323000
+799,Asus,FX502VM-DM560T,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.24kg,33064000
+800,Vero,K146,Notebook,14,Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.22kg,4772000
+801,Lenovo,ThinkPad Yoga,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.37kg,46329000
+802,Lenovo,Yoga 510-15IKB,2 in 1 Convertible,15.6,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.08kg,23681000
+803,Apple,"MacBook 12""",Ultrabook,12,Liquid Retina Display 2560x1664,Apple M5,16GB,1TB SSD,Apple M5 10-core GPU,macOS,0.920kg,24301000
+804,Lenovo,ThinkPad X1,2 in 1 Convertible,14,IPS Panel Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.42kg,54796000
+805,Asus,R417NA-RS01,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.63kg,7032000
+806,Dell,Latitude 3580,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.95kg,19049000
+807,Lenovo,Yoga 910-13IKB,2 in 1 Convertible,13.9,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.38kg,31725000
+808,Dell,Vostro 5568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2kg,18248000
+809,HP,ZBook 17,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 2000 Blackwell,Windows 11,3.14kg,50989000
+810,Asus,Pro P2540UA-XS51,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.37kg,25846000
+811,Dell,XPS 13,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.29kg,35253000
+812,Dell,XPS 15,Notebook,15.6,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.06kg,43189000
+813,Dell,Latitude 3180,Netbook,11.6,Full HD 1920x1080,Intel Processor N355,8GB,256GB SSD,Intel UHD Graphics,Windows 11,1.63kg,17497000
+814,HP,EliteBook 820,Netbook,12.5,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,32666000
+815,Toshiba,Satellite Pro,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,18344000
+816,HP,15-ba043na,Notebook,15.6,Full HD 1920x1080,AMD Ryzen AI 5 (400 Series),16GB,2TB SSD,AMD Radeon Graphics,Windows 11,2.04kg,14793000
+817,Dell,Inspiron 7567,Gaming,15.6,4K Ultra HD 3840x2160,Intel Core Ultra 9 275HX,32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.62kg,41460000
+818,Lenovo,IdeaPad 310-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.4kg,15038000
+819,HP,Omen 17-an012dx,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,24GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.74kg,43189000
+820,MSI,GE72MVR 7RG,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.9kg,59635000
+821,Samsung,Notebook 9,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,0.81kg,35253000
+822,Dell,Vostro 5568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.98kg,23730000
+823,Dell,Vostro 3568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.18kg,19503000
+824,Lenovo,Thinkpad T470s,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.32kg,43719000
+825,Razer,Blade Stealth,Ultrabook,12.5,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.29kg,42308000
+826,HP,Chromebook 11,Netbook,11.6,Full HD 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.23kg,9054000
+827,Dell,Alienware 17,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.36kg,61857000
+828,Dell,Latitude 3480,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.76kg,17756000
+829,Lenovo,V110-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,11521000
+830,Toshiba,Tecra X40-D-10Z,Ultrabook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,256GB SSD,Intel Arc Graphics,Windows 11,1.25kg,25634000
+831,Lenovo,Thinkpad X1,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.13kg,58770000
+832,MSI,GL62M 7RD,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.4kg,29607000
+833,Lenovo,ThinkPad X1,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.13kg,44095000
+834,Toshiba,Satellite Pro,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.75kg,11735000
+835,Asus,ZenBook Flip,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.1kg,31937000
+836,Dell,Latitude 3480,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.76kg,13758000
+837,Acer,Chromebook 11,Netbook,11.6,IPS Panel Full HD 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.35kg,8349000
+838,Acer,Swift 3,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.5kg,14557000
+839,Razer,Blade Pro,Gaming,17.3,4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 9 275HX,64GB,1TB SSD,NVIDIA GeForce RTX 5090,Windows 11,3.49kg,135789000
+840,Lenovo,Thinkpad X1,Ultrabook,14,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.1kg,49363000
+841,Asus,VivoBook Max,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.1kg,12816000
+842,Lenovo,Thinkpad T460,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.7kg,27892000
+843,Lenovo,ThinkPad T470s,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.32kg,38804000
+844,Dell,Alienware 15,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,3.21kg,68515000
+845,Asus,Rog GL702VS-BA023T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.9kg,59733000
+846,Toshiba,Satellite Pro,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.0kg,15733000
+847,Lenovo,N42-20 Chromebook,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.5kg,7643000
+848,Asus,R558UA-DM966T,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,13875000
+849,Asus,Rog GL702VM-GC017T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.73kg,44423000
+851,Dell,Alienware 17,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.42kg,75880000
+852,HP,ProBook 470,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.63kg,22471000
+853,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.18kg,16791000
+854,HP,EliteBook 840,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.54kg,43978000
+855,Dell,Vostro 3568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.18kg,18248000
+856,HP,Chromebook X360,2 in 1 Convertible,11.6,Full HD / Touchscreen 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.4kg,14463000
+857,Asus,ZenBook UX310UQ-GL026T,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.45kg,25335000
+858,HP,EliteBook x360,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.28kg,53549000
+859,HP,EliteBook 840,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.54kg,34524000
+860,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,256GB SSD,Intel UHD Graphics,No OS,1.86kg,7032000
+862,Asus,Rog GL502VM-DS74,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.1kg,46893000
+863,Dell,Inspiron 5767,Notebook,17.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.83kg,21360000
+864,Lenovo,ThinkPad T470p,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.96kg,46991000
+865,Asus,K556UR-DM621T,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.3kg,19434000
+866,Dell,Latitude 5580,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,256GB SSD,Intel Arc Graphics,Windows 11,1.9kg,22224000
+867,Asus,X541NA,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,1TB SSD,Intel UHD Graphics,Windows 11,2kg,10559000
+868,HP,EliteBook x360,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.28kg,60181000
+869,Dell,Inspiron 5368,Notebook,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.62kg,15263000
+870,Lenovo,IdeaPad 110-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,No OS,2.2kg,11030000
+871,Lenovo,ThinkPad E570,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,20005000
+872,HP,EliteBook 850,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.84kg,33311000
+873,Toshiba,Portege X30-D-10X,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,256GB SSD,Intel Arc Graphics,Windows 11,1.05kg,30220000
+874,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,No OS,2.5kg,25113000
+875,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.29kg,52679000
+876,HP,Probook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.07kg,21401000
+877,Toshiba,Portégé Z30-C-188,Ultrabook,13.3,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,25752000
+878,Lenovo,ThinkPad Yoga,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.37kg,45859000
+879,Acer,TMX349-G2-M-50FS,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.56kg,21213000
+880,Dell,Precision 3520,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,2.23kg,43905000
+881,Lenovo,ThinkPad L570,Notebook,15.6,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,2.38kg,24811000
+882,Lenovo,IdeaPad 110-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,11828000
+883,Toshiba,Tecra A50-D-11D,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.0kg,32642000
+884,Lenovo,Thinkpad 13,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.44kg,17285000
+885,Samsung,Notebook 9,Ultrabook,15,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.23kg,45658000
+886,Dell,Latitude 7280,Ultrabook,12.5,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.6kg,39745000
+887,Asus,X541NA-GO121,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,1TB SSD,Intel UHD Graphics,Linux,2kg,9383000
+888,Xiaomi,Mi Notebook,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.28kg,23088000
+889,Dell,Vostro 5568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.18kg,22533000
+890,HP,ProBook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,19731000
+891,HP,EliteBook x360,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.28kg,39980000
+892,HP,Pavilion x360,2 in 1 Convertible,15.6,Full HD / Touchscreen 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,16105000
+893,Asus,VivoBook L402NA,Notebook,14.1,Full HD 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.65kg,8184000
+894,Lenovo,IdeaPad 510-15ISK,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,16520000
+895,Dell,Inspiron 3552,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.2kg,8678000
+896,HP,EliteBook x360,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.28kg,42308000
+897,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.18kg,11253000
+898,Asus,Rog GL753VD-GC082T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),24GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.2kg,33827000
+899,Acer,Chromebook C731-C78G,Netbook,11.6,IPS Panel Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.25kg,6985000
+900,Lenovo,IdeaPad 110-17ACL,Notebook,17.3,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,2.8kg,8913000
+901,HP,Probook 640,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,256GB SSD,Intel Arc Graphics,Windows 11,1.95kg,29750000
+902,HP,Envy x360,2 in 1 Convertible,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,Intel Arc Graphics,Windows 11,1.42kg,32901000
+903,Samsung,Notebook 9,Ultrabook,15,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.17kg,39956000
+904,Lenovo,ThinkPad T470s,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.32kg,42308000
+905,MSI,GS73VR Stealth,Gaming,17.3,IPS Panel 4K Ultra HD 3840x2160,Intel Core Ultra 9 275HX,32GB,1TB SSD +  2TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.43kg,65413000
+906,Toshiba,Portege X30-D-10V,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.05kg,34688000
+908,Dell,Inspiron 7567,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.62kg,22940000
+909,HP,ProBook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.04kg,22224000
+910,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.18kg,15162000
+911,Dell,Latitude 5580,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.9kg,21989000
+912,Dell,XPS 13,2 in 1 Convertible,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.24kg,47343000
+913,Asus,G701VO-IH74K,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,512GB SSD +  512GB SSD,NVIDIA GeForce RTX 5070,Windows 11,3.58kg,31583000
+914,Dell,XPS 13,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),32GB,512GB SSD,Intel Arc Graphics,Windows 11,1.22kg,38780000
+915,Lenovo,ThinkPad X1,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.13kg,48187000
+916,Lenovo,ThinkPad T570,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.95kg,46165000
+917,LG,Gram 15Z970,Ultrabook,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.08kg,49363000
+918,HP,Elitebook 820,Netbook,12.5,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.26kg,34876000
+919,Acer,Chromebook CB5-571-C1DZ,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,128GB SSD,Intel Iris Xe Graphics,Chrome OS,2.20kg,8443000
+920,Lenovo,IdeaPad Y700-15ISK,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.6kg,19483000
+922,LG,Gram 14Z970,Ultrabook,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,0.98kg,44660000
+923,Dell,Latitude 5480,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.6kg,28339000
+924,HP,Elitebook Folio,Ultrabook,12.5,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.09kg,72904000
+925,Lenovo,IdeaPad 510-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,19483000
+926,HP,ProBook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.04kg,25162000
+927,Acer,Aspire E5-575,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.4kg,11735000
+928,Lenovo,ThinkPad 13,Notebook,13.3,Full HD+ 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.44kg,20719000
+930,HP,Probook 430,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.49kg,22577000
+931,MSI,GE72VR 6RF,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,39485000
+932,Dell,Inspiron 7567,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.6kg,33311000
+933,MSI,GL62M 7RD,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,27654000
+934,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.18kg,16915000
+935,HP,EliteBook 850,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.84kg,32027000
+936,HP,Envy 13-AB077cl,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.39kg,27022000
+937,Toshiba,Tecra Z50-C-140,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.4kg,48769000
+938,Lenovo,ThinkPad Yoga,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.37kg,42919000
+939,Dell,Latitude 3580,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.95kg,17165000
+940,Lenovo,Thinkpad X270,Ultrabook,12.5,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,38804000
+941,HP,Probook 650,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.31kg,27398000
+942,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.18kg,16652000
+943,HP,ProBook 640,Notebook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.95kg,27022000
+944,Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,1TB SSD,Intel UHD Graphics,Windows 11,2.2kg,7267000
+945,HP,EliteBook 820,Ultrabook,12.5,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,37134000
+946,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,1TB SSD,Intel UHD Graphics,No OS,1.86kg,6794000
+947,Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,Intel Arc Graphics,Windows 11,1.3kg,42308000
+948,Toshiba,Tecra Z40-C-12X,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,256GB SSD,Intel Arc Graphics,Windows 11,1.47kg,25987000
+949,HP,EliteBook 820,Netbook,12.5,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,39251000
+950,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.18kg,13137000
+951,MSI,GP62M Leopard,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.2kg,29607000
+952,Dell,Latitude 7480,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,38545000
+953,Dell,Alienware 17,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5080,Windows 11,4.36kg,68104000
+954,HP,Omen 17-W006na,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.75kg,34546000
+955,Asus,X751SV-TY001T,Notebook,17.3,Full HD 1920x1080,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.8kg,13087000
+956,Acer,TravelMate P259-G2,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.23kg,14557000
+957,Toshiba,Tecra A50-C-1ZV,Notebook,15.6,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.2kg,26316000
+958,Lenovo,Yoga 700-11ISK,2 in 1 Convertible,11.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.1kg,30549000
+959,Lenovo,IdeaPad Y700-15ACZ,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,AMD Ryzen AI 5 (400 Series),32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,24669000
+960,Dell,Latitude 7280,Ultrabook,12.5,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,34622000
+961,Lenovo,IdeaPad 310-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,16915000
+962,Dell,Insprion 5767,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.36kg,16273000
+963,Acer,Chromebook 14,Notebook,14,Full HD 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.68kg,8208000
+964,HP,ZBook Studio,Workstation,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,128GB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,2.0kg,55535000
+965,Dell,Latitude 7480,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,41744000
+966,Toshiba,Portege Z30-C-1CW,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,34336000
+967,Asus,Chromebook Flip,2 in 1 Convertible,12.5,Full HD+ 1920x1200,Intel Core 5 120U,16GB,128GB SSD,Intel Iris Xe Graphics,Chrome OS,1.2kg,27257000
+968,Lenovo,Thinkpad T460,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.7kg,35017000
+969,Dell,Alienware 17,Gaming,17.3,IPS Panel 4K Ultra HD 3840x2160,Intel Core Ultra 9 275HX,32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.36kg,77883000
+970,Dell,XPS 13,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.24kg,44660000
+971,HP,ProBook x360,2 in 1 Convertible,11.6,Full HD / Touchscreen 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,1.45kg,18226000
+972,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K 2880x1800,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.3kg,29820000
+973,Acer,Chromebook C738T-C2EJ,2 in 1 Convertible,11.6,IPS Panel Full HD / Touchscreen 1920x1080,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.25kg,9148000
+974,Toshiba,Portege Z30-C-16Z,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,36099000
+975,Lenovo,ThinkPad X270,Ultrabook,12.5,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,41391000
+976,Acer,Aspire F5-573G-510L,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),24GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.4kg,24916000
+977,Toshiba,Portege X20W-D-10V,Ultrabook,12.5,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.1kg,42096000
+978,HP,ProBook 450,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.04kg,20903000
+979,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Linux,2.25kg,11498000
+980,Dell,Latitude 5580,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.9kg,19402000
+981,HP,ProBook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,16109000
+982,Dell,Alienware 17,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.42kg,77759000
+983,Lenovo,IdeaPad 310-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.4kg,17162000
+984,Dell,XPS 13,2 in 1 Convertible,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 5 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.22kg,44660000
+985,Dell,Latitude E7470,Ultrabook,14,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.5kg,46164000
+986,Dell,Alienware 17,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.42kg,69141000
+987,Toshiba,Tecra A40-C-1DF,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.95kg,27751000
+988,Asus,Rog Strix,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.73kg,50619000
+989,HP,Probook 450,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.04kg,24175000
+990,Lenovo,ThinkPad T460,Notebook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.70kg,23565000
+991,Asus,Q534UX-BHI7T19,2 in 1 Convertible,15.6,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.3kg,44423000
+992,HP,15-bs053od,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,13617000
+993,Asus,Rog GL753VE-DS74,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.99kg,43189000
+994,Dell,Inspiron 7579,2 in 1 Convertible,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),24GB,1TB SSD,Intel Arc Graphics,Windows 11,2.19kg,30549000
+995,Toshiba,Portege Z30-C-1CV,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,256GB SSD,Intel Arc Graphics,Windows 11,1.2kg,28103000
+996,Lenovo,IdeaPad 320-15ABR,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,13557000
+997,Fujitsu,LifeBook A556,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,15263000
+998,Toshiba,Tecra A40-C-1KF,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.75kg,21519000
+999,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.25kg,14791000
+1000,HP,Probook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,18955000
+1001,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.5kg,29360000
+1002,Dell,Inspiron 5567,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.36kg,18495000
+1003,Dell,Latitude 5480,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,256GB SSD,Intel Arc Graphics,Windows 11,1.6kg,26316000
+1004,HP,EliteBook Folio,Netbook,12.5,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,0.97kg,44871000
+1005,HP,15-bs005nv,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.1kg,12322000
+1006,Lenovo,V110-15IAP,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,256GB SSD,Intel UHD Graphics,No OS,1.9kg,6364000
+1007,Lenovo,ThinkPad T560,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.3kg,31725000
+1008,Dell,Inspiron 5378,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.68kg,20907000
+1009,Asus,ZenBook UX310UA-FB485T,Notebook,13.3,OLED Panel 2.8K 2880x1800,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.4kg,27045000
+1010,HP,Spectre 13-V111dx,Ultrabook,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.11kg,31725000
+1011,Acer,Aspire ES1-533,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.4kg,8937000
+1012,Asus,Rog GL553VE-DS74,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.5kg,44423000
+1013,HP,EliteBook 840,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.48kg,49128000
+1014,Acer,Nitro 5,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,31114000
+1015,HP,ENVY -,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.34kg,27962000
+1016,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.18kg,12864000
+1017,HP,Probook 440,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.64kg,18320000
+1018,Toshiba,Portege Z30-C-16H,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,256GB SSD,Intel Arc Graphics,Windows 11,1.2kg,28103000
+1019,HP,EliteBook 840,Notebook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.48kg,25869000
+1020,HP,ProBook 640,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.95kg,28339000
+1021,HP,EliteBook 1040,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.43kg,34077000
+1022,HP,ProBook 440,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.64kg,25910000
+1023,HP,Probook 440,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.64kg,16086000
+1024,Dell,Inspiron 7567,Gaming,15.6,Quad HD+ 2560x1600,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.65kg,23434000
+1025,HP,EliteBook 820,Ultrabook,12.5,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,36193000
+1026,HP,Elitebook 840,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.48kg,37393000
+1027,HP,EliteBook 840,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.54kg,44382000
+1028,HP,Probook 430,Notebook,13.3,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.49kg,18814000
+1029,Toshiba,Portege A30-C-1CZ,Notebook,13.3,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.5kg,28456000
+1030,HP,ProBook 450,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,18108000
+1031,Lenovo,ThinkPad P70,Notebook,17.3,OLED Panel 4K Ultra HD 3840x2160,Intel Core Ultra X7 (Series 3),32GB,1TB SSD,NVIDIA RTX PRO 3000 Blackwell,Windows 11,2.4kg,73290000
+1032,Toshiba,Tecra Z40-C-12Z,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.47kg,35041000
+1033,HP,EliteBook 1040,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.43kg,52421000
+1034,Dell,Inspiron 5568,2 in 1 Convertible,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.08kg,18720000
+1035,Toshiba,Portégé Z30-C-16K,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.2kg,37393000
+1036,HP,Spectre 13-V100nv,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.11kg,27022000
+1037,HP,ProBook 440,Notebook,14,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.64kg,29272000
+1038,Dell,Latitude E5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.09kg,24610000
+1039,HP,Elitebook 820,Ultrabook,12.5,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,36664000
+1040,HP,ProBook 650,Notebook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,2.31kg,27962000
+1041,HP,ProBook 640,Notebook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.95kg,24929000
+1042,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.29kg,38192000
+1043,HP,Probook 470,Notebook,17.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.63kg,26669000
+1044,HP,ProBook 440,Notebook,14,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.64kg,22883000
+1045,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,16GB,1TB SSD,AMD Radeon 610M,Windows 11,2.1kg,9619000
+1046,MSI,GL72M 7RDX,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,29430000
+1047,HP,Probook 640,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.95kg,28103000
+1048,HP,EliteBook 850,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.84kg,28903000
+1049,HP,EliteBook 820,Ultrabook,12.5,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,31725000
+1050,HP,ProBook 450,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,17450000
+1051,Toshiba,Tecra Z40-C-136,Ultrabook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.47kg,40568000
+1052,Dell,Latitude E5570,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.09kg,24998000
+1053,HP,ProBook 440,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.64kg,23765000
+1054,Lenovo,Yoga 500-15ISK,2 in 1 Convertible,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.8kg,19919000
+1055,Vero,V142,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.45kg,4957000
+1056,Toshiba,Tecra A50-C-218,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.4kg,35188000
+1057,Lenovo,Thinkpad L560,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.3kg,24684000
+1058,HP,EliteBook 840,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.54kg,23518000
+1059,HP,EliteBook 850,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.84kg,49465000
+1060,HP,EliteBook 1040,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.43kg,34547000
+1061,MSI,GT72S Dominator,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,3.78kg,38167000
+1062,Lenovo,IdeaPad Y900-17ISK,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.6kg,56548000
+1063,Asus,Chromebook C202SA,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,1.2kg,6771000
+1064,Lenovo,ThinkPad X1,Notebook,14,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),32GB,512GB SSD,Intel Arc Graphics,Windows 11,1.1kg,61616000
+1065,HP,Noteb Pav,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.91kg,24175000
+1066,Dell,Inspiron 5578,2 in 1 Convertible,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.3kg,25728000
+1067,HP,ProBook 450,Notebook,15.6,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,2.04kg,23024000
+1068,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),32GB,2TB SSD,Intel Arc Graphics,Windows 11,1.2kg,53008000
+1069,HP,ProBook 650,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.31kg,16583000
+1070,HP,250 G5,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,1.96kg,11735000
+1071,Acer,Aspire ES1-523,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,16GB,1TB SSD,AMD Radeon 610M,Windows 11,2.4kg,10559000
+1072,Dell,Inspiron 7378,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),24GB,512GB SSD,Intel Arc Graphics,Windows 11,1.6kg,30549000
+1073,MSI,GT62VR 6RD,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.94kg,44917000
+1074,HP,ProBook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,25164000
+1075,Asus,Rog G752VL-GC088D,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,1TB SSD,NVIDIA GeForce RTX 5050,No OS,4kg,24644000
+1076,Dell,Inspiron 3567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.25kg,13146000
+1077,Dell,Inspiron 5567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,32GB,2TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.32kg,24446000
+1079,MSI,GS63VR 6RF,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,1.8kg,47634000
+1080,Dell,XPS 13,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.29kg,34289000
+1081,Asus,ROG G701VO,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,96GB,2TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,3.58kg,98156000
+1082,Dell,Inspiron 5368,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.62kg,18767000
+1083,Dell,Alienware 15,Gaming,15.6,4K Ultra HD 3840x2160,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.21kg,32817000
+1084,Apple,"MacBook 12""",Ultrabook,12,Liquid Retina Display 2560x1664,Apple M5,16GB,512GB SSD,Apple M5 10-core GPU,macOS,0.920kg,27117000
+1085,Dell,Latitude 3570,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.06kg,11335000
+1086,HP,ProBook 650,Notebook,15.6,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,2.31kg,28197000
+1087,HP,EliteBook 820,Ultrabook,12.5,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,28197000
+1088,HP,ProBook 430,Notebook,13.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.49kg,25634000
+1089,Lenovo,ThinkPad Yoga,Ultrabook,12.5,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.3kg,40297000
+1090,Lenovo,IdeaPad 300-17ISK,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,3.0kg,16273000
+1091,Lenovo,Ideapad 700-15ISK,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.3kg,24125000
+1092,MSI,GT72VR Dominator,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,3.78kg,61709000
+1093,Lenovo,V110-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,12699000
+1094,HP,Probook 650,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,2.31kg,22106000
+1095,Lenovo,Yoga 900S-12ISK,Ultrabook,12.5,IPS Panel Quad HD+ / Touchscreen 2560x1600,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,0.99kg,32901000
+1096,Lenovo,IdeaPad Y900-17ISK,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,64GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.6kg,80007000
+1097,Lenovo,Yoga Book,2 in 1 Convertible,10.1,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Windows 11,0.69kg,15199000
+1098,HP,Spectre x360,Ultrabook,13.3,OLED Panel 4K Ultra HD 3840x2160,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.3kg,48187000
+1099,Dell,Vostro 3568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.18kg,17638000
+1100,HP,EliteBook 840,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.54kg,24246000
+1101,HP,ZBook 15u,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,1.9kg,36917000
+1102,Lenovo,ThinkPad T460,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.7kg,28197000
+1103,HP,Chromebook 13,Notebook,13.3,OLED Panel 2.8K 2880x1800,Intel Core 5 120U,8GB,128GB SSD,Intel Iris Xe Graphics,Chrome OS,1.29kg,14463000
+1104,Acer,Aspire ES1-523,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,2.4kg,9101000
+1105,Dell,Inspiron 3552,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Linux,2.2kg,9254000
+1106,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,No OS,1.86kg,8137000
+1107,Asus,Rog GL702VM-GC354T,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,16GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,39485000
+1108,Dell,Inspiron 5370,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.4kg,20208000
+1109,HP,Elitebook 820,Netbook,12.5,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),8GB,256GB SSD,Intel Arc Graphics,Windows 11,2.4kg,37604000
+1110,Acer,Aspire F5-573G,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.4kg,19730000
+1111,Dell,Inspiron 5567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.36kg,15774000
+1112,MSI,GS70 Stealth,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.6kg,39485000
+1113,HP,250 G5,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,1TB SSD,Intel UHD Graphics,Windows 11,1.96kg,11759000
+1114,Asus,G752VY-GC162T,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.3kg,56770000
+1115,Dell,Latitude E5270,Ultrabook,12.5,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.5kg,26696000
+1116,Dell,Latitude E5270,Ultrabook,12.5,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.5kg,27444000
+1117,Acer,Chromebook 15,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,128GB SSD,Intel Iris Xe Graphics,Chrome OS,2.20kg,4915000
+1118,HP,ZBook 17,Workstation,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,1TB SSD,NVIDIA RTX PRO 3000 Blackwell,Windows 11,3.0kg,71586000
+1119,Lenovo,Legion Y520-15IKBN,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.4kg,29607000
+1120,Dell,Latitude E5270,Ultrabook,12.5,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.5kg,33233000
+1121,MSI,GE72 Apache,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.9kg,37316000
+1122,Lenovo,Yoga 500-15ISK,2 in 1 Convertible,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,20390000
+1123,HP,15-bw011nv,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 3 7320U,8GB,1TB SSD,AMD Radeon 610M,Windows 11,2.1kg,9360000
+1124,Asus,Rog GL552VW-CN470T,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.59kg,33064000
+1125,HP,EliteBook 1030,Notebook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.16kg,39956000
+1126,Dell,Vostro 3559,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.24kg,18993000
+1127,Lenovo,V110-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,10089000
+1128,HP,Spectre Pro,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.16kg,46306000
+1129,Lenovo,Yoga Book,2 in 1 Convertible,10.1,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Chrome OS,0.69kg,12911000
+1130,Dell,XPS 13,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.23kg,32431000
+1131,Lenovo,IdeaPad Y900-17ISK,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.6kg,67907000
+1132,Razer,Blade Stealth,Ultrabook,12.5,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.25kg,24200000
+1133,Toshiba,Portege X30-D-10K,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.05kg,52350000
+1134,Asus,Rog GL752VW-T4308T,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.52kg,32410000
+1135,Vero,V131,Notebook,13.3,Full HD+ 1920x1200,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.35kg,4609000
+1136,HP,Spectre Pro,Notebook,13.3,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.16kg,39745000
+1137,HP,EliteBook 1040,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.43kg,35582000
+1138,Dell,Latitude E5570,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Linux,2.09kg,12314000
+1139,Asus,VivoBook Max,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2kg,10230000
+1140,Lenovo,ThinkPad Yoga,2 in 1 Convertible,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.8kg,39251000
+1141,Lenovo,Yoga Book,2 in 1 Convertible,10.1,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Processor N355,8GB,128GB SSD,Intel UHD Graphics,Windows 11,0.69kg,11265000
+1142,HP,EliteBook 820,Ultrabook,12.5,Full HD 1920x1080,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,44566000
+1143,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core 5 210H,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,No OS,2.4kg,24422000
+1144,HP,Omen -,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 5 (Series 3),16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.35kg,27879000
+1145,HP,15-bs078cl,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,2TB SSD,Intel Iris Xe Graphics,Windows 11,2.04kg,14793000
+1146,Lenovo,ThinkPad P40,2 in 1 Convertible,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,1.8kg,50631000
+1147,Asus,L403NA-GA013TS,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.5kg,6538000
+1148,HP,250 G6,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.84kg,17685000
+1149,Acer,Aspire E5-576G,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.23kg,15211000
+1150,Lenovo,IdeaPad 500-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,27138000
+1151,HP,ZBook 17,Workstation,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 3000 Blackwell,Windows 11,3kg,97524000
+1153,Dell,Inspiron 5567,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,19360000
+1154,MSI,GT72S Dominator,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,3.78kg,59239000
+1155,HP,EliteBook 850,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.88kg,51073000
+1156,Lenovo,ThinkPad X1,2 in 1 Convertible,14,IPS Panel Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,2.8kg,57383000
+1157,MSI,GP62M 7RDX,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.4kg,28220000
+1160,HP,Spectre Pro,2 in 1 Convertible,13.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.48kg,38310000
+1161,HP,ZBook 15,Workstation,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra X7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 1000 Blackwell,Windows 11,2.59kg,55042000
+1162,HP,Spectre Pro,2 in 1 Convertible,13.3,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.48kg,42308000
+1163,HP,ZBook Studio,Workstation,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,NVIDIA RTX PRO 500 Blackwell,Windows 11,2.0kg,46893000
+1164,HP,EliteBook 820,Ultrabook,12.5,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,54019000
+1165,Dell,Vostro 5568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.18kg,24938000
+1166,HP,EliteBook 850,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.88kg,37134000
+1167,Lenovo,ThinkPad X1,2 in 1 Convertible,14,IPS Panel Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.27kg,55007000
+1168,Lenovo,V110-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,No OS,1.9kg,7972000
+1169,HP,15-BA015wm,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,1.86kg,6985000
+1170,Lenovo,B51-80,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,No OS,2.32kg,14791000
+1171,Dell,Inspiron 7567,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.62kg,29607000
+1172,Dell,XPS 15,Notebook,15.6,OLED Panel 4K Ultra HD / Touchscreen 3840x2160,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.04kg,55577000
+1173,HP,15-bw002nv,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535HS,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,1.91kg,11825000
+1174,MSI,GP72M 7REX,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,36862000
+1175,Lenovo,ThinkPad T460s,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),24GB,1TB SSD,Intel Arc Graphics,Windows 11,1.4kg,54067000
+1176,Lenovo,B51-80,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.5kg,19470000
+1177,HP,Spectre Pro,2 in 1 Convertible,13.3,Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,Intel Arc Graphics,Windows 11,1.48kg,47999000
+1178,Lenovo,ThinkPad T460,Ultrabook,14,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.7kg,35253000
+1179,MSI,GS40 Phantom,Gaming,14,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,1.7kg,43683000
+1180,HP,Pavilion 15-cb003nv,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.62kg,22199000
+1181,Lenovo,IdeaPad 310-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.2kg,10795000
+1182,HP,250 G4,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,2.1kg,11218000
+1183,Dell,Inspiron 7567,Gaming,15.6,4K Ultra HD 3840x2160,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.62kg,36991000
+1184,Lenovo,ThinkPad T570,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.95kg,32689000
+1185,Lenovo,320-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,11556000
+1186,HP,Stream 14-AX000nv,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.44kg,5856000
+1187,MSI,PL60 7RD,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,20718000
+1188,HP,250 G5,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.96kg,15968000
+1189,HP,ProBook 450,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,32GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,27257000
+1190,Asus,X553SA-XX021T,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.2kg,8678000
+1191,Lenovo,V110-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,No OS,2.1kg,9360000
+1192,Lenovo,IdeaPad 510-15IKB,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,17508000
+1193,Asus,UX410UA-GV097T,Notebook,14,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2kg,18085000
+1194,Lenovo,B51-80,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.32kg,19402000
+1195,Lenovo,IdeaPad Y700-15ISK,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,3.31kg,32225000
+1196,MSI,GS60 Ghost,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,1.91kg,53174000
+1197,HP,ProBook 450,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.07kg,15286000
+1198,Lenovo,ThinkPad X1,2 in 1 Convertible,14,IPS Panel Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.36kg,38498000
+1199,Lenovo,IdeaPad 310-15IKB,Ultrabook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,1.54kg,20520000
+1200,Dell,Vostro 5568,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Linux,1.98kg,22101000
+1201,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.1kg,7831000
+1202,HP,Pavilion 15-BC000nv,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.18kg,19730000
+1203,Asus,Rog GL552VW-DM201T,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.591kg,22446000
+1204,Dell,Inspiron 5578,2 in 1 Convertible,15.6,Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,32GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.09kg,27727000
+1205,Acer,Aspire E5-576G,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.23kg,17063000
+1206,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Linux,1.23kg,25846000
+1207,Acer,Predator G9-793,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070 Ti,Windows 11,4.2kg,64178000
+1208,Lenovo,Legion Y520-15IKBN,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core 5 210H,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.4kg,20224000
+1209,Samsung,Chromebook Plus,2 in 1 Convertible,12.3,IPS Panel Quad HD+ / Touchscreen 2560x1600,MediaTek Kompanio Ultra 910,8GB,128GB SSD,ARM Immortalis-G715,Chrome OS,1.15kg,15498000
+1210,HP,250 G6,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.86kg,11406000
+1211,Apple,"MacBook 12""",Ultrabook,12,Liquid Retina Display 2560x1664,Apple M5,16GB,512GB SSD,Apple M5 10-core GPU,macOS,0.920kg,24259000
+1212,Dell,Inspiron 7378,2 in 1 Convertible,13.3,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.6kg,28197000
+1213,HP,Pavilion Power,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),24GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.21kg,32768000
+1214,Lenovo,V110-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 5 210H,8GB,1TB SSD,NVIDIA GeForce RTX 3050,No OS,1.9kg,9087000
+1215,Asus,Rog G752VY-GC229T,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,1TB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.3kg,53091000
+1216,Acer,Aspire 3,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,1TB SSD,Intel UHD Graphics,Linux,2.1kg,6397000
+1217,MSI,GS73VR 7RF,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.43kg,50594000
+1218,Dell,Inspiron 5567,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,256GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.3kg,12322000
+1219,Lenovo,IdeaPad 310-15ISK,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,512GB SSD,NVIDIA GeForce RTX 3050,No OS,2.2kg,15532000
+1220,Dell,Inspiron 5579,2 in 1 Convertible,15.6,Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,32GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2kg,30220000
+1221,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.2kg,63027000
+1222,Asus,FX502VM-DM105T,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.2kg,28867000
+1223,Dell,Inspiron 5567,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.36kg,21952000
+1224,HP,15-bs025nv,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.91kg,13617000
+1225,Lenovo,IdeaPad 320-15AST,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,2.2kg,7032000
+1226,Acer,Aspire E5-774G,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,3.3kg,15532000
+1227,Asus,Rog Strix,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.2kg,60474000
+1228,Apple,"MacBook 12""",Ultrabook,12,Liquid Retina Display 2560x1664,Apple M5,16GB,1TB SSD,Apple M5 10-core GPU,macOS,0.920kg,26679000
+1229,Asus,FX502VM-AS73,Notebook,15.6,Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.2kg,43189000
+1230,MSI,GS73VR Stealth,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.43kg,48127000
+1231,Dell,Inspiron 7579,2 in 1 Convertible,15.6,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.191kg,23494000
+1232,Asus,ROG Strix,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.9kg,48127000
+1233,Acer,C740-C9QX,Netbook,11.6,Full HD 1920x1080,Intel Core 3 100U,8GB,128GB SSD,Intel Iris Xe Graphics,Chrome OS,1.3kg,4092000
+1234,Acer,E5 774G,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,3.3kg,14767000
+1235,Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Full HD 1920x1080,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,No OS,2.8kg,12676000
+1236,Lenovo,IdeaPad Y700-15ISK,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.6kg,31410000
+1237,Acer,SP714-51,2 in 1 Convertible,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.2kg,27022000
+1238,Lenovo,Thinkpad T560,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,2.3kg,35958000
+1239,MSI,GP62MVR 6RF,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.2kg,36450000
+1240,HP,15-bw009nv,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.1kg,13063000
+1241,Dell,Latitude E7270,Ultrabook,12.5,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.26kg,40294000
+1242,Dell,Inspiron 5578,2 in 1 Convertible,15,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.08kg,11970000
+1243,Asus,X540SA-RBPDN09,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,1TB SSD,Intel UHD Graphics,Windows 11,2.65kg,7267000
+1244,Dell,XPS 13,Ultrabook,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.29kg,34735000
+1245,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,1TB SSD,Intel Iris Xe Graphics,Linux,2.18kg,12273000
+1246,Lenovo,IdeaPad Y700-15ISK,Gaming,15.6,IPS Panel Quad HD+ / Touchscreen 2560x1600,Intel Core Ultra 7 255HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.6kg,25409000
+1247,MSI,GL62M 7RDX,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.2kg,28373000
+1248,Lenovo,ThinkPad Yoga,Netbook,12.5,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.3kg,38804000
+1249,Razer,Blade Pro,Gaming,14,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,2TB SSD,NVIDIA GeForce RTX 5070,Windows 11,1.95kg,86402000
+1250,Dell,Inspiron 3567,Notebook,15.6,Full HD / Touchscreen 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,11030000
+1251,MSI,GE72VR Apache,Gaming,17.3,Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.7kg,39460000
+1252,Apple,MacBook Air,Ultrabook,11.6,Liquid Retina Display 2560x1664,Apple M5,16GB,512GB SSD,Apple M5 10-core GPU,macOS,1.08kg,20004000
+1253,HP,15-bs023nv,Notebook,15.6,Full HD+ 1920x1200,Intel Core 3 100U,8GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.1kg,11241000
+1254,HP,EliteBook 840,Ultrabook,14,Quad HD+ 2560x1600,Intel Core Ultra 7 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.54kg,51696000
+1255,Dell,Vostro 3559,Notebook,15.6,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.24kg,17332000
+1256,MSI,GL62 6QF,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.3kg,28867000
+1257,Lenovo,ThinkPad 13,Notebook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.4kg,35253000
+1258,Lenovo,IdeaPad 320-15ABR,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen AI 5 (400 Series),16GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,14756000
+1259,Asus,ZenBook UX310UA-WB71,Ultrabook,13.3,Full HD+ 1920x1200,Intel Core 7 150U,16GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.45kg,30102000
+1260,Acer,Aspire ES1-572,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Linux,2.4kg,8509000
+1261,Dell,Inspiron 7779,2 in 1 Convertible,17.3,Full HD+ / Touchscreen 1920x1200,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.77kg,44423000
+1262,HP,EliteBook 840,Notebook,14,Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),8GB,512GB SSD,Intel Arc Graphics,Windows 11,1.54kg,25869000
+1263,Asus,Rog GL553VE-FY052T,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.5kg,39509000
+1264,Dell,Latitude 5480,Notebook,14,Full HD 1920x1080,Intel Core 5 120U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,1.6kg,20578000
+1265,Asus,Rog GL502VS,Gaming,15.6,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,512GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,2.34kg,57412000
+1266,Lenovo,V510-15IKB,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,512GB SSD,Intel Iris Xe Graphics,No OS,2.3kg,13476000
+1267,Dell,XPS 13,2 in 1 Convertible,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.24kg,42637000
+1268,Dell,Inspiron 3552,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,Linux,2.2kg,7620000
+1269,HP,255 G6,Notebook,15.6,Full HD 1920x1080,AMD Ryzen 3 7320U,8GB,512GB SSD,AMD Radeon 610M,Windows 11,1.86kg,9383000
+1270,Lenovo,IdeaPad 310-15ISK,Notebook,15.6,Full HD+ 1920x1200,Intel Core 5 120U,16GB,256GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.4kg,14051000
+1271,Lenovo,ThinkPad L460,Notebook,14,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 5 (Series 3),16GB,512GB SSD,Intel Arc Graphics,Windows 11,1.9kg,25211000
+1272,Dell,Inspiron 3552,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.2kg,10442000
+1273,Asus,X541NA-GO020T,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,1TB SSD,Intel UHD Graphics,Windows 11,2kg,7972000
+1274,Asus,Rog G752VT-GC073T,Gaming,17.3,IPS Panel Quad HD+ 2560x1600,Intel Core Ultra 9 275HX,32GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5070,Windows 11,4.0kg,46917000
+1275,Dell,Vostro 3568,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,8GB,512GB SSD,Intel Iris Xe Graphics,Windows 11,2.29kg,11524000
+1276,Lenovo,B51-80,Notebook,15.6,Full HD+ 1920x1200,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.32kg,22101000
+1277,MSI,GE62 Apache,Gaming,15.6,Quad HD+ 2560x1600,Intel Core Ultra 7 255HX,16GB,256GB SSD +  1TB SSD,NVIDIA GeForce RTX 5060,Windows 11,2.4kg,30348000
+1278,Lenovo,Yoga 500-14IBD,2 in 1 Convertible,14,Full HD+ / Touchscreen 1920x1200,Intel Core 5 120U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.8kg,19590000
+1279,Asus,ZenBook UX305CA-UBM1,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.2kg,17144000
+1280,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,10795000
+1281,Acer,Aspire ES1-531,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,Linux,2.4kg,6797000
+1282,Dell,Inspiron 3552,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.20kg,8913000
+1283,Lenovo,IdeaPad Y700-15ISK,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.6kg,22199000
+1284,HP,Pavilion 15-AW003nv,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535HS,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.04kg,13581000
+1285,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.3kg,19903000
+1286,HP,Stream 11-Y000na,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.17kg,4915000
+1287,Asus,X556UJ-XO044T,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,17787000
+1288,Lenovo,Yoga 500-14ISK,2 in 1 Convertible,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.8kg,15004000
+1289,Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.3kg,35253000
+1290,Lenovo,IdeaPad 100S-14IBR,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.5kg,5386000
+1291,HP,15-AC110nv,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.19kg,18866000
+1292,Asus,X553SA-XX031T,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.2kg,8678000
+1293,Asus,ZenBook UX305CA-UBM1,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.2kg,17144000
+1294,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,10795000
+1295,Acer,Aspire ES1-531,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,Linux,2.4kg,6797000
+1296,Dell,Inspiron 3552,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.20kg,8913000
+1297,Lenovo,IdeaPad Y700-15ISK,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.6kg,22199000
+1298,HP,Pavilion 15-AW003nv,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535HS,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.04kg,13581000
+1299,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.3kg,19903000
+1300,HP,Stream 11-Y000na,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.17kg,4915000
+1301,Asus,X556UJ-XO044T,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,17787000
+1302,Lenovo,Yoga 500-14ISK,2 in 1 Convertible,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.8kg,15004000
+1303,Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.3kg,35253000
+1304,Lenovo,IdeaPad 100S-14IBR,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.5kg,5386000
+1305,HP,15-AC110nv,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.19kg,18866000
+1306,Asus,X553SA-XX031T,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.2kg,8678000
+1307,Asus,ZenBook UX305CA-UBM1,Ultrabook,13.3,IPS Panel Full HD+ 1920x1200,Intel Core 5 120U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,1.2kg,17144000
+1308,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 3 100U,16GB,1TB SSD,Intel Iris Xe Graphics,Windows 11,2.3kg,10795000
+1309,Acer,Aspire ES1-531,Notebook,15.6,Full HD 1920x1080,Intel Processor N150,8GB,512GB SSD,Intel UHD Graphics,Linux,2.4kg,6797000
+1310,Dell,Inspiron 3552,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.20kg,8913000
+1311,Lenovo,IdeaPad Y700-15ISK,Notebook,15.6,IPS Panel Full HD+ 1920x1200,Intel Core Ultra 7 (Series 3),16GB,1TB SSD,NVIDIA GeForce RTX 5050,Windows 11,2.6kg,22199000
+1312,HP,Pavilion 15-AW003nv,Notebook,15.6,Full HD+ 1920x1200,AMD Ryzen 5 7535HS,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.04kg,13581000
+1313,Dell,Inspiron 3567,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 5050,Linux,2.3kg,19903000
+1314,HP,Stream 11-Y000na,Netbook,11.6,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.17kg,4915000
+1315,Asus,X556UJ-XO044T,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,8GB,512GB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.2kg,17787000
+1316,Lenovo,Yoga 500-14ISK,2 in 1 Convertible,14,IPS Panel Full HD+ / Touchscreen 1920x1200,Intel Core 7 150U,8GB,256GB SSD,Intel Iris Xe Graphics,Windows 11,1.8kg,15004000
+1317,Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3,OLED Panel 2.8K / Touchscreen 2880x1800,Intel Core Ultra 7 (Series 3),32GB,1TB SSD,Intel Arc Graphics,Windows 11,1.3kg,35253000
+1318,Lenovo,IdeaPad 100S-14IBR,Notebook,14,Full HD 1920x1080,Intel Processor N150,8GB,128GB SSD,Intel UHD Graphics,Windows 11,1.5kg,5386000
+1319,HP,15-AC110nv,Notebook,15.6,Full HD 1920x1080,Intel Core 7 150U,16GB,1TB SSD,NVIDIA GeForce RTX 3050,Windows 11,2.19kg,18866000
+1320,Asus,X553SA-XX031T,Notebook,15.6,Full HD 1920x1080,Intel Processor N355,8GB,512GB SSD,Intel UHD Graphics,Windows 11,2.2kg,8678000
