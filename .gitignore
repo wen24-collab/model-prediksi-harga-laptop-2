@@ -4,3 +4,14 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 .env
+# log server pratinjau lokal
+.serve_5500.log
+
+# ekspor desain UI (ukuran puluhan MB, hanya referensi kerja)
+UI/Home.png
+UI/Fitur.png
+UI/Prediksi.png
+UI/Tentang kami.png
+UI/Footer.png
+UI/Frame 1.png
+UI/Image.png
