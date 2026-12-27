@@ -18,3 +18,6 @@ UI/Image.png
 
 # foto mentah 5,5 MB; yang dipakai UI adalah UI/foto3_fixed.png
 UI/foto 3.png
+
+# berkas log server lokal
+*.log

@@ -18,10 +18,22 @@ import pandas as pd
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import JSONResponse
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse, JSONResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, ValidationInfo, field_validator
 
 app = FastAPI() #membuat sever API untuk model kita 
+
+# Halaman UI boleh dibuka lewat python -m http.server di port 5500, jadi
+# browser perlu izin lintas asal. Kalau UI disajikan dari FastAPI (rute "/" di bawah),
+# permintaan sudah satu asal dan aturan ini tidak dipakai.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://127.0.0.1:5500", "http://localhost:5500"],
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
+)
 
 BASE_DIR = Path(__file__).resolve().parent
 model = joblib.load(BASE_DIR / "model_prediksi_harga_laptop") # ini kita tulis diluar agar tidak terbaca berkali kali saat user mengeklik predik
@@ -93,7 +105,8 @@ class LaptopInput(BaseModel):
     OLED: int = Field(strict=True, ge=0, le=1, description="1 = panel OLED, 0 = bukan")
     Company: Kategori = Field(description="Merek laptop, contoh: Apple")
     Product: Kategori = Field(description="Nama produk, contoh: MacBook Pro")
-    TypeName: Kategori = Field(description="Jenis laptop, contoh: Ultrabook")
+    # TypeName tidak ditampilkan di UI; nilai default = kategori terbanyak di data latih (727 dari 1.303 baris).
+    TypeName: Kategori = Field(default="Notebook", description="Jenis laptop, contoh: Ultrabook")
     Cpu: Kategori = Field(description="Prosesor, contoh: Apple M5")
     Gpu: Kategori = Field(description="Kartu grafis, contoh: Apple M5 10-core GPU")
     OpSys: Kategori = Field(description="Sistem operasi, contoh: macOS")
@@ -151,3 +164,28 @@ def prediksi_harga(data: LaptopInput) -> PrediksiOutput:
             detail="Hasil prediksi tidak valid (negatif/tidak hingga). Periksa kembali input.",
         )
     return PrediksiOutput(harga_prediksi=int(round(harga)))
+
+
+# ===== Sajikan halaman UI dari server yang sama dengan API =====
+# Kalau http://127.0.0.1:8000 dibuka, fetch('/predict') otomatis menuju API ini
+# tanpa masalah lintas asal (CORS), dan gambar tim ikut layan dari folder UI/.
+
+@app.get("/", include_in_schema=False)
+def halaman_utama() -> FileResponse:
+    return FileResponse(BASE_DIR / "ui_draft.html")
+
+
+@app.get("/team_rofiq_fixed.png", include_in_schema=False)
+def foto_rofiq() -> FileResponse:
+    return FileResponse(BASE_DIR / "team_rofiq_fixed.png")
+
+
+app.mount("/UI", StaticFiles(directory=BASE_DIR / "UI"), name="aset-ui")
+
+
+if __name__ == "__main__":
+    # Jalankan: python API_APP.py  lalu buka  http://127.0.0.1:8001
+    # Port 8001 dipilih karena port 8000 sudah dipakai server API proyek klasifikasi.
+    import uvicorn
+
+    uvicorn.run(app, host="127.0.0.1", port=8001)

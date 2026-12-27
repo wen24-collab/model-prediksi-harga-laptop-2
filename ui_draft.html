@@ -1454,11 +1454,14 @@
             <div class="field">
               <label for="ram">RAM (GB)</label>
               <select id="ram" name="ram">
-                <option value="4">4</option>
                 <option value="8">8</option>
                 <option value="16" selected>16</option>
+                <option value="24">24</option>
                 <option value="32">32</option>
+                <option value="36">36</option>
+                <option value="48">48</option>
                 <option value="64">64</option>
+                <option value="96">96</option>
               </select>
             </div>
           </div>
@@ -1523,13 +1526,25 @@
             <div class="field">
               <label for="brand">Merek</label>
               <select id="brand" name="merek">
-                <option value="Apple" selected>Apple</option>
-                <option value="ASUS">ASUS</option>
                 <option value="Acer">Acer</option>
+                <option value="Apple" selected>Apple</option>
+                <option value="Asus">Asus</option>
+                <option value="Chuwi">Chuwi</option>
                 <option value="Dell">Dell</option>
+                <option value="Fujitsu">Fujitsu</option>
+                <option value="Google">Google</option>
                 <option value="HP">HP</option>
+                <option value="Huawei">Huawei</option>
+                <option value="LG">LG</option>
                 <option value="Lenovo">Lenovo</option>
+                <option value="Mediacom">Mediacom</option>
                 <option value="MSI">MSI</option>
+                <option value="Microsoft">Microsoft</option>
+                <option value="Razer">Razer</option>
+                <option value="Samsung">Samsung</option>
+                <option value="Toshiba">Toshiba</option>
+                <option value="Vero">Vero</option>
+                <option value="Xiaomi">Xiaomi</option>
               </select>
             </div>
             <div class="field">
@@ -1632,9 +1647,9 @@
           <div class="field" style="margin-bottom: 16px;">
             <label for="os">Sistem Operasi</label>
             <select id="os" name="os">
-              <option value="MacOS" selected>MacOS</option>
+              <option value="macOS" selected>macOS</option>
               <option value="Windows 11">Windows 11</option>
-              <option value="Windows 10">Windows 10</option>
+              <option value="Chrome OS">Chrome OS</option>
               <option value="Linux">Linux</option>
               <option value="No OS">No OS</option>
             </select>
@@ -1816,62 +1831,153 @@
       document.getElementById('product').value = 'MacBook Pro';
       document.getElementById('cpu').value = 'Apple M5';
       document.getElementById('gpu').value = 'Apple M5 10-core GPU';
-      document.getElementById('os').value = 'MacOS';
+      document.getElementById('os').value = 'macOS';
       updateSummary();
       document.getElementById('resultStatus').textContent = 'Contoh spesifikasi Apple MacBook Pro dimuat.';
     });
 
-    // Form submit -> POST /predict (fallback to demo estimate if API not running)
+    // ===== Sambungan ke API FastAPI =====
+    // Halaman bisa dibuka dari FastAPI (port 8001) maupun dari python -m http.server
+    // (port 5500). Jadi asal API dicari saat halaman dimuat, tidak ditulis kaku.
+    let API_ASAL = '';
+    const KANDIDAT_API = ['', 'http://127.0.0.1:8001', 'http://127.0.0.1:8000'];
+
+    async function cariAsalApi() {
+      for (const asal of KANDIDAT_API) {
+        try {
+          const res = await fetch(`${asal}/options`);
+          if (!res.ok) continue;
+          const data = await res.json();
+          if (data && Array.isArray(data.Company)) {
+            API_ASAL = asal;
+            return data;
+          }
+        } catch {
+          // asal ini tidak ada servernya, coba berikutnya
+        }
+      }
+      return null;
+    }
+
+    // Isi ulang dropdown dari kategori asli yang dikenal model (GET /options).
+    function isiUlang(idSelect, daftar, nilaiAktif) {
+      const select = document.getElementById(idSelect);
+      if (!select || !Array.isArray(daftar) || daftar.length === 0) return;
+      const sebelum = nilaiAktif || select.value;
+      select.innerHTML = '';
+      daftar.forEach((nilai) => {
+        const opsi = document.createElement('option');
+        opsi.value = nilai;
+        opsi.textContent = nilai;
+        select.appendChild(opsi);
+      });
+      select.value = daftar.includes(sebelum) ? sebelum : daftar[0];
+      select.dispatchEvent(new Event('change'));
+    }
+
+    async function muatOpsi() {
+      const statusEl = document.getElementById('resultStatus');
+      const opsi = await cariAsalApi();
+      if (!opsi) {
+        statusEl.textContent = 'API belum aktif: memakai daftar bawaan, harga nanti masih simulasi.';
+        return;
+      }
+      isiUlang('brand', opsi.Company, 'Apple');
+      isiUlang('os', opsi.OpSys, 'macOS');
+      const saran = document.getElementById('productSuggestions');
+      saran.innerHTML = '';
+      opsi.Product.forEach((nama) => {
+        const butir = document.createElement('option');
+        butir.value = nama;
+        saran.appendChild(butir);
+      });
+      statusEl.textContent =
+        `Terhubung ke model${API_ASAL ? ' di ' + API_ASAL : ''}: ${opsi.Company.length} merek, ` +
+        `${opsi.Cpu.length} CPU, ${opsi.Gpu.length} GPU, ${opsi.Product.length} produk dikenal.`;
+      updateSummary();
+    }
+    muatOpsi();
+
+    // Form submit -> POST /predict memakai nama field persis seperti LaptopInput
     document.getElementById('predictForm').addEventListener('submit', async (e) => {
       e.preventDefault();
       const statusEl = document.getElementById('resultStatus');
       const priceEl = document.getElementById('resultPrice');
       const hintEl = document.getElementById('codeHint');
 
+      // dropdown resolusi mengirim satu teks "2560 x 1664", model butuh dua angka
+      const [resW, resH] = dropdown.dataset.value.split(/[x×]/i).map((n) => Number(n.trim()));
+
       const payload = {
-        ukuran_layar: Number(document.getElementById('screenSize').value),
-        ram: Number(document.getElementById('ram').value),
-        penyimpanan: Number(document.getElementById('storage').value),
-        resolusi: dropdown.dataset.value,
-        layar_sentuh: getToggleValue('layar_sentuh'),
-        panel_ips: getToggleValue('panel_ips'),
-        panel_oled: getToggleValue('panel_oled'),
-        merek: document.getElementById('brand').value,
-        nama_produk: document.getElementById('product').value.trim(),
-        cpu: document.getElementById('cpu').value,
-        gpu: document.getElementById('gpu').value,
-        os: document.getElementById('os').value
+        Company: document.getElementById('brand').value,
+        Product: document.getElementById('product').value.trim(),
+        Cpu: document.getElementById('cpu').value,
+        Gpu: document.getElementById('gpu').value,
+        OpSys: document.getElementById('os').value,
+        Inches: Number(document.getElementById('screenSize').value),
+        ram_GB: Number(document.getElementById('ram').value),
+        Storage_GB: Number(document.getElementById('storage').value),
+        Res_W: resW,
+        Res_H: resH,
+        Touchscreen: getToggleValue('layar_sentuh'),
+        IPS: getToggleValue('panel_ips'),
+        OLED: getToggleValue('panel_oled')
       };
 
       updateSummary();
       statusEl.textContent = 'Memproses prediksi...';
 
+      let res;
       try {
-        const res = await fetch('/predict', {
+        res = await fetch(`${API_ASAL}/predict`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload)
         });
-        if (!res.ok) throw new Error('API belum tersedia');
-        const data = await res.json();
-        const price = Number(data.harga_prediksi);
-        priceEl.textContent = formatRupiah(price);
-        hintEl.textContent = `POST /predict ~ {"harga_prediksi": ${Math.round(price)}}`;
-        statusEl.textContent = 'Terhubung ke API FastAPI.';
       } catch {
-        // Fallback demo estimate for UI preview before backend integration
-        const base = 7500000;
+        // Server API tidak berjalan: tampilkan estimasi kasar supaya UI tetap bisa dicoba.
         const demoPrice =
-          base +
-          payload.ram * 420000 +
-          payload.penyimpanan * 14000 +
-          (payload.merek === 'Apple' ? 9500000 : 0) +
-          (payload.panel_oled ? 2200000 : 0) +
-          (payload.layar_sentuh ? 1200000 : 0);
+          7500000 +
+          payload.ram_GB * 420000 +
+          payload.Storage_GB * 14000 +
+          (payload.Company === 'Apple' ? 9500000 : 0) +
+          (payload.OLED ? 2200000 : 0) +
+          (payload.Touchscreen ? 1200000 : 0);
         priceEl.textContent = formatRupiah(demoPrice);
-        hintEl.textContent = `POST /predict ~ {"harga_prediksi": ${Math.round(demoPrice)}}`;
-        statusEl.textContent = 'Mode pratinjau UI (API /predict belum aktif).';
+        hintEl.textContent = `POST ${API_ASAL}/predict ~ {"harga_prediksi": ${Math.round(demoPrice)}}`;
+        statusEl.textContent = 'Mode pratinjau UI: API /predict tidak terjangkau, ini bukan hasil model.';
+        return;
       }
+
+      const data = await res.json().catch(() => ({}));
+
+      if (!res.ok) {
+        if (res.status === 404) {
+          priceEl.textContent = '—';
+          hintEl.textContent = `POST ${API_ASAL || ''}/predict -> 404`;
+          statusEl.textContent = 'Endpoint /predict tidak ditemukan. Jalankan API dulu: python API_APP.py';
+          return;
+        }
+        // API menolak input (mis. produk tidak dikenal) -> tampilkan alasannya, jangan sembunyikan
+        let pesan = 'Model menolak input ini.';
+        if (typeof data.detail === 'string') {
+          pesan = data.detail;
+        } else if (Array.isArray(data.detail)) {
+          pesan = data.detail
+            .map((galat) => String(galat.msg || '').replace(/^Value error,\s*/, ''))
+            .filter(Boolean)
+            .join(' | ');
+        }
+        priceEl.textContent = '—';
+        hintEl.textContent = `POST ${API_ASAL}/predict -> ${res.status}`;
+        statusEl.textContent = pesan;
+        return;
+      }
+
+      const harga = Number(data.harga_prediksi);
+      priceEl.textContent = formatRupiah(harga);
+      hintEl.textContent = `POST /predict ~ {"harga_prediksi": ${harga}}`;
+      statusEl.textContent = 'Harga dihitung langsung dari model kamu lewat FastAPI /predict.';
     });
 
     // Entrance: elemen muncul bertahap saat masuk viewport
