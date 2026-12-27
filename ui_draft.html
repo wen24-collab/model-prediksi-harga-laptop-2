@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prediksi Harga Laptop — Draft UI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #02050b;
+      --bg-elev: #070c18;
+      --bg-card: rgba(7, 12, 24, 0.86);
+      --border: rgba(147, 197, 253, 0.18);
+      --border-strong: rgba(59, 130, 246, 0.58);
+      --blue: #2563eb;
+      --blue-bright: #60a5fa;
+      --blue-soft: #7ea8ff;
+      --text: #f8fafc;
+      --muted: #8b95a7;
+      --muted-light: #cbd5e1;
+      --radius-card: 20px;
+      --radius-input: 12px;
+      --pill: 9999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      position: relative;
+    }
+
+    /* Subtle grid background */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 68% 58% at 50% 35%, #000 35%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 68% 58% at 50% 35%, #000 35%, transparent 100%);
+    }
+
+    /* Orbital glowing blue rings (inline SVG recreating the reference asset) */
+    .orb {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+      user-select: none;
+      overflow: visible;
+    }
+
+    .orb-left {
+      width: 680px;
+      height: 680px;
+      left: -320px;
+      top: 50%;
+      transform: translateY(-50%) rotate(-12deg);
+      opacity: 0.96;
+    }
+
+    .orb-right {
+      width: 680px;
+      height: 680px;
+      right: -320px;
+      top: 50%;
+      transform: translateY(-50%) rotate(168deg) scaleX(-1);
+      opacity: 0.96;
+    }
+
+    .orb-prediksi {
+      width: 620px;
+      height: 620px;
+      left: 62%;
+      top: 50%;
+      transform: translate(-50%, -50%) rotate(18deg);
+      opacity: 0.72;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 0 48px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: fixed;
+      top: 22px;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+
+    .nav-links {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 28px;
+      padding: 11px 28px;
+      border-radius: var(--pill);
+      background: rgba(5, 10, 22, 0.55);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(147, 197, 253, 0.12);
+    }
+
+    .nav-links a {
+      color: var(--muted-light);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 400;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #ffffff;
+    }
+
+    /* Floating callout pill with cursor pointer */
+    .callout {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: #e2e8f0;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(147, 197, 253, 0.28);
+      border-radius: 9999px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .callout.tail-br { border-bottom-right-radius: 4px; }
+    .callout.tail-tl { border-top-left-radius: 4px; }
+    .callout.tail-bl { border-bottom-left-radius: 4px; }
+
+    .cursor-icon {
+      width: 14px;
+      height: 14px;
+      opacity: 0.9;
+      flex-shrink: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 8px 8px 8px 24px;
+      border-radius: var(--pill);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      color: #ffffff;
+      background: linear-gradient(125deg, #60a5fa 0%, #2563eb 52%, #1d4ed8 100%);
+      box-shadow: 0 8px 28px rgba(37, 99, 235, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 10px 36px rgba(59, 130, 246, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    .btn-secondary {
+      color: #e2e8f0;
+      background: rgba(7, 12, 24, 0.72);
+      border-color: rgba(147, 197, 253, 0.28);
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(96, 165, 250, 0.55);
+      background: rgba(15, 23, 42, 0.85);
+    }
+
+    .btn-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: #0f172a;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* Section typography */
+    .micro-label {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--blue-bright);
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .text-dim {
+      color: #64748b;
+    }
+
+    .text-fade-in {
+      background: linear-gradient(90deg, #64748b 0%, #f8fafc 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .text-fade-out {
+      background: linear-gradient(90deg, #f8fafc 0%, #64748b 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Motion: navigasi halus + entrance */
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 110px;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      transition-delay: var(--reveal-delay, 0s);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    .hero-title .word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(0.4em);
+      filter: blur(8px);
+      animation: wordIn 0.62s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation-delay: var(--word-delay, 0s);
+    }
+
+    @keyframes wordIn {
+      to {
+        opacity: 1;
+        transform: none;
+        filter: blur(0);
+      }
+    }
+
+    /* Tentang: muncul lebih pelan, tiap foto dari arah berbeda */
+    .tentang .reveal {
+      transition-duration: 1.25s;
+    }
+
+    .tentang .member-slot.reveal.enter-left {
+      transform: translateX(-78px);
+    }
+
+    .tentang .member-slot.reveal.enter-up {
+      transform: translateY(78px);
+    }
+
+    .tentang .member-slot.reveal.enter-right {
+      transform: translateX(78px);
+    }
+
+    .tentang .member-slot.reveal.is-visible {
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal,
+      .hero-title .word {
+        opacity: 1;
+        transform: none;
+        filter: none;
+        transition: none;
+        animation: none;
+      }
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 150px 0 110px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      position: relative;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .hero-title {
+      font-size: clamp(3.4rem, 5.2vw, 5.1rem);
+      font-weight: 400;
+      line-height: 1.1;
+      letter-spacing: -0.028em;
+      margin-bottom: 24px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(0.98rem, 1.5vw, 1.12rem);
+      color: var(--muted);
+      max-width: 560px;
+      margin: 0 auto 36px;
+      line-height: 1.6;
+    }
+
+    .hero-actions {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 54px;
+    }
+
+    .stats-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 28px;
+    }
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .stat-value {
+      font-size: 1.65rem;
+      font-weight: 500;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+    }
+
+    .stat-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .stat-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    /* Tentang Kami Section */
+    .tentang {
+      position: relative;
+      padding: 110px 0 0;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .tentang::before,
+    .tentang::after {
+      content: "";
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      top: 42%;
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(18px);
+      z-index: 0;
+    }
+
+    .tentang::before {
+      left: -220px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.28), transparent 68%);
+    }
+
+    .tentang::after {
+      right: -220px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.28), transparent 68%);
+    }
+
+    .tentang-header {
+      position: relative;
+      max-width: 780px;
+      margin: 0 auto 64px;
+    }
+
+    .tentang-title {
+      font-size: clamp(2.1rem, 4.1vw, 3.25rem);
+      font-weight: 400;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+
+    .tentang-desc {
+      font-size: 0.98rem;
+      color: var(--muted-light);
+      line-height: 1.65;
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    .team-cluster {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 0;
+      min-height: 430px;
+      margin: 0 auto;
+      max-width: 980px;
+      padding-top: 24px;
+    }
+
+    .member-slot {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .member-silhouette {
+      position: relative;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      overflow: visible;
+    }
+
+    .member-silhouette.placeholder-arch {
+      border-radius: 50% 50% 0 0;
+      background: linear-gradient(180deg, rgba(59, 130, 246, 0.1) 0%, rgba(15, 23, 42, 0.72) 55%, rgba(2, 5, 11, 0) 100%);
+      border: 1px solid rgba(147, 197, 253, 0.12);
+      border-bottom: none;
+      mask-image: linear-gradient(to bottom, #000 58%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, #000 58%, transparent 100%);
+      opacity: 0.45;
+    }
+
+    .member-silhouette svg {
+      width: 100%;
+      height: 100%;
+      opacity: 0.82;
+    }
+
+    .member-silhouette img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: bottom center;
+      display: block;
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 0 28px rgba(37, 99, 235, 0.18));
+      mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%);
+    }
+
+    .member-side .member-silhouette {
+      width: 270px;
+      height: 365px;
+      margin: 0 -46px;
+      z-index: 1;
+    }
+
+    .member-center .member-silhouette {
+      width: 345px;
+      height: 435px;
+      z-index: 3;
+    }
+
+    .member-center::before {
+      content: "";
+      position: absolute;
+      width: 320px;
+      height: 320px;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: radial-gradient(circle, rgba(59, 130, 246, 0.22), transparent 68%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .member-pill {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      font-size: 0.8rem;
+      color: #f8fafc;
+      background: rgba(7, 12, 24, 0.82);
+      border: 1px solid rgba(147, 197, 253, 0.34);
+      border-radius: 9999px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+      white-space: nowrap;
+      z-index: 5;
+    }
+
+    .member-pill span {
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    /* Fitur Section */
+    .section {
+      position: relative;
+      padding: 120px 0;
+    }
+
+    .fitur-header {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: end;
+      margin-bottom: 52px;
+    }
+
+    .fitur-title {
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      font-weight: 400;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .fitur-desc {
+      color: var(--muted);
+      font-size: 0.96rem;
+      line-height: 1.65;
+      max-width: 440px;
+      justify-self: end;
+    }
+
+    .fitur-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .fitur-dot {
+      align-self: center;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 32px 26px;
+      backdrop-filter: blur(14px);
+      overflow: hidden;
+    }
+
+    .fitur-card {
+      min-height: 245px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 14px;
+      background:
+        radial-gradient(circle at 90% 95%, rgba(37, 99, 235, 0.22), transparent 55%),
+        var(--bg-card);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .fitur-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(96, 165, 250, 0.45);
+    }
+
+    .fitur-card.highlight {
+      border-color: rgba(96, 165, 250, 0.48);
+      background:
+        radial-gradient(circle at 50% 0%, rgba(126, 168, 255, 0.36) 0%, rgba(37, 99, 235, 0.18) 42%, transparent 72%),
+        var(--bg-card);
+      box-shadow: 0 20px 60px rgba(37, 99, 235, 0.2);
+    }
+
+    .fitur-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(37, 99, 235, 0.14);
+      border: 1px solid rgba(147, 197, 253, 0.22);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .fitur-card h3 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #ffffff;
+    }
+
+    .fitur-card p {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    /* Prediksi Section */
+    .prediksi-header {
+      position: relative;
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 54px;
+    }
+
+    .prediksi-title {
+      font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+      font-weight: 400;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .prediksi-subtitle {
+      font-size: 0.98rem;
+      color: var(--muted);
+      line-height: 1.6;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    .prediksi-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.62fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .form-card {
+      padding: 32px;
+      background:
+        radial-gradient(circle at 0% 0%, rgba(37, 99, 235, 0.12), transparent 45%),
+        var(--bg-card);
+    }
+
+    .form-card h3 {
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .form-card .form-sub {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .group-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      font-style: italic;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blue-bright);
+      margin: 22px 0 14px;
+      display: block;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .form-row-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      position: relative;
+    }
+
+    .field label {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #cbd5e1;
+    }
+
+    .field select {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 100%;
+      padding: 12px 38px 12px 14px;
+      border-radius: var(--radius-input);
+      border: 1px solid var(--border);
+      background-color: #040914;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+      color: #f8fafc;
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      cursor: pointer;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field select:focus {
+      border-color: var(--border-strong);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
+    }
+
+    .field input[type="text"] {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-input);
+      border: 1px solid var(--border);
+      background-color: #040914;
+      color: #f8fafc;
+      font-family: inherit;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field input[type="text"]::placeholder {
+      color: #64748b;
+    }
+
+    .field input[type="text"]:focus {
+      border-color: var(--border-strong);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
+    }
+
+    /* Custom Dropdown matching Frame 1.png */
+    .custom-select {
+      position: relative;
+    }
+
+    .custom-select-trigger {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-input);
+      border: 1px solid var(--border);
+      background: #010409;
+      color: #f8fafc;
+      font-family: inherit;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .custom-select.open .custom-select-trigger {
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+    }
+
+    .custom-select-chevron {
+      color: #94a3b8;
+      font-size: 0.72rem;
+      transition: transform 0.2s ease;
+    }
+
+    .custom-select.open .custom-select-chevron {
+      transform: rotate(180deg);
+      color: #60a5fa;
+    }
+
+    .custom-select-menu {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: calc(100% + 6px);
+      background: #010409;
+      border: 1px solid rgba(59, 130, 246, 0.55);
+      border-radius: 14px;
+      padding: 6px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85), 0 0 24px rgba(37, 99, 235, 0.22);
+      z-index: 40;
+      display: none;
+    }
+
+    .custom-select.open .custom-select-menu {
+      display: block;
+    }
+
+    .custom-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: 9px;
+      font-size: 0.88rem;
+      color: #e2e8f0;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .custom-option:hover {
+      background: rgba(59, 130, 246, 0.14);
+    }
+
+    .custom-option.selected {
+      background: linear-gradient(90deg, #60a5fa 0%, #2563eb 45%, #0b1224 100%);
+      color: #ffffff;
+      font-weight: 500;
+    }
+
+    .custom-option .tier {
+      font-size: 0.78rem;
+      color: #94a3b8;
+    }
+
+    .custom-option.selected .tier {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    /* Segmented YA / TIDAK toggles */
+    .toggle-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 4px;
+      border-radius: var(--radius-input);
+      border: 1px solid var(--border);
+      background: #040914;
+      gap: 4px;
+    }
+
+    .toggle-btn {
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .toggle-btn.active {
+      color: #ffffff;
+      background: linear-gradient(125deg, #60a5fa 0%, #2563eb 100%);
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.4);
+    }
+
+    .form-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(147, 197, 253, 0.12);
+    }
+
+    .form-footer-note {
+      margin-left: auto;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Right column stacked cards */
+    .right-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .mini-stats {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px 24px;
+    }
+
+    .mini-stats .stat-value {
+      font-size: 1.4rem;
+    }
+
+    .result-card {
+      text-align: center;
+      padding: 34px 24px;
+      border-color: rgba(96, 165, 250, 0.45);
+      background:
+        radial-gradient(circle at 50% 0%, rgba(126, 168, 255, 0.34) 0%, rgba(37, 99, 235, 0.16) 44%, transparent 74%),
+        var(--bg-card);
+      box-shadow: 0 24px 64px rgba(37, 99, 235, 0.18);
+    }
+
+    .result-badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: var(--pill);
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(147, 197, 253, 0.28);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #dbeafe;
+      margin-bottom: 16px;
+    }
+
+    .result-caption {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .result-price {
+      font-size: clamp(2rem, 3.2vw, 2.55rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .result-summary {
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+
+    .result-status {
+      margin-top: 10px;
+      font-size: 0.74rem;
+      color: var(--blue-bright);
+      min-height: 16px;
+    }
+
+    .how-card {
+      padding: 26px 24px;
+    }
+
+    .how-card h4 {
+      font-size: 1.08rem;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(37, 99, 235, 0.18);
+      border: 1px solid rgba(96, 165, 250, 0.36);
+      color: #93c5fd;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .step-title {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #f8fafc;
+      margin-bottom: 2px;
+    }
+
+    .step-desc {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .code-hint {
+      font-family: 'JetBrains Mono', monospace;
+      font-style: italic;
+      font-size: 0.72rem;
+      color: var(--muted);
+      background: rgba(2, 6, 23, 0.75);
+      border: 1px solid rgba(147, 197, 253, 0.12);
+      border-radius: 10px;
+      padding: 10px 12px;
+      word-break: break-all;
+    }
+
+    /* Footer */
+    .footer {
+      position: relative;
+      padding: 80px 0 42px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .footer::before {
+      content: "";
+      position: absolute;
+      width: 620px;
+      height: 260px;
+      left: 50%;
+      bottom: -80px;
+      transform: translateX(-50%);
+      background: radial-gradient(ellipse, rgba(37, 99, 235, 0.28), transparent 68%);
+      pointer-events: none;
+    }
+
+    .footer h4 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 18px;
+    }
+
+    .footer-links {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 28px;
+      margin-bottom: 34px;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    .footer-divider {
+      height: 1px;
+      width: 100%;
+      background: linear-gradient(90deg, transparent 0%, rgba(59, 130, 246, 0.85) 50%, transparent 100%);
+      margin-bottom: 24px;
+    }
+
+    .copyright {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .fitur-header {
+        grid-template-columns: 1fr;
+      }
+      .fitur-desc {
+        justify-self: start;
+      }
+      .fitur-grid {
+        grid-template-columns: 1fr;
+      }
+      .fitur-dot {
+        display: none;
+      }
+      .prediksi-grid {
+        grid-template-columns: 1fr;
+      }
+      .callout {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .form-row-2,
+      .form-row-3 {
+        grid-template-columns: 1fr;
+      }
+      .nav-links {
+        gap: 16px;
+        padding: 10px 18px;
+      }
+      .nav-links a {
+        font-size: 0.82rem;
+      }
+      .form-footer-note {
+        margin-left: 0;
+        width: 100%;
+      }
+      .member-side {
+        display: none;
+      }
+      .member-pill {
+        position: static;
+        margin-top: 12px;
+        transform: none;
+      }
+      .member-center {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#home" class="active">Home</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#fitur">Fitur</a>
+      <a href="#prediksi">Prediksi</a>
+      <a href="#footer">Footer</a>
+    </nav>
+  </header>
+
+  <!-- Reusable glowing orbital ring SVG symbol -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <radialGradient id="orbAmbient" cx="50%" cy="42%" r="50%">
+        <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.34" />
+        <stop offset="48%" stop-color="#1d4ed8" stop-opacity="0.16" />
+        <stop offset="100%" stop-color="#02050b" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="orbStrokeMain" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.95" />
+        <stop offset="28%" stop-color="#60a5fa" stop-opacity="0.88" />
+        <stop offset="68%" stop-color="#2563eb" stop-opacity="0.45" />
+        <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0.15" />
+      </linearGradient>
+      <linearGradient id="orbStrokeSoft" x1="15%" y1="0%" x2="85%" y2="100%">
+        <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.65" />
+        <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.35" />
+        <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.08" />
+      </linearGradient>
+      <radialGradient id="orbFlare" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+        <stop offset="35%" stop-color="#93c5fd" stop-opacity="0.65" />
+        <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
+      </radialGradient>
+      <filter id="orbGlowHeavy" x="-40%" y="-40%" width="180%" height="180%">
+        <feGaussianBlur stdDeviation="16" result="b1" />
+        <feMerge>
+          <feMergeNode in="b1" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+      <filter id="orbGlowSoft" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur stdDeviation="5" result="b2" />
+        <feMerge>
+          <feMergeNode in="b2" />
+          <feMergeNode in="SourceGraphic" />
+        </feMerge>
+      </filter>
+      <g id="orbRingArt">
+        <circle cx="300" cy="300" r="245" fill="url(#orbAmbient)" />
+        <!-- Wide hazy outer trail -->
+        <ellipse cx="300" cy="300" rx="198" ry="132" transform="rotate(-14 300 300)" fill="none" stroke="#2563eb" stroke-width="26" stroke-opacity="0.16" filter="url(#orbGlowHeavy)" />
+        <ellipse cx="300" cy="300" rx="172" ry="118" transform="rotate(18 300 300)" fill="none" stroke="#3b82f6" stroke-width="18" stroke-opacity="0.15" filter="url(#orbGlowHeavy)" />
+        <!-- Intersecting crisp glowing ellipses -->
+        <ellipse cx="292" cy="296" rx="178" ry="114" transform="rotate(-16 292 296)" fill="none" stroke="url(#orbStrokeMain)" stroke-width="3.2" filter="url(#orbGlowSoft)" />
+        <ellipse cx="312" cy="308" rx="184" ry="122" transform="rotate(20 312 308)" fill="none" stroke="url(#orbStrokeMain)" stroke-width="2.4" stroke-opacity="0.88" filter="url(#orbGlowSoft)" />
+        <ellipse cx="296" cy="306" rx="158" ry="142" transform="rotate(-38 296 306)" fill="none" stroke="url(#orbStrokeSoft)" stroke-width="2" />
+        <ellipse cx="308" cy="292" rx="196" ry="104" transform="rotate(6 308 292)" fill="none" stroke="url(#orbStrokeSoft)" stroke-width="1.6" />
+        <!-- Bright top-center intersection flare -->
+        <ellipse cx="295" cy="196" rx="74" ry="18" transform="rotate(-8 295 196)" fill="url(#orbFlare)" opacity="0.85" filter="url(#orbGlowSoft)" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <svg class="orb orb-left" viewBox="0 0 600 600" aria-hidden="true"><use href="#orbRingArt" /></svg>
+    <svg class="orb orb-right" viewBox="0 0 600 600" aria-hidden="true"><use href="#orbRingArt" /></svg>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="callout tail-br" style="left: -40px; top: -22px;">
+          Prediksi Harga
+          <svg class="cursor-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>
+        </div>
+        <div class="callout tail-tl" style="right: -30px; top: 96px;">
+          <svg class="cursor-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>
+          Machine learning
+        </div>
+
+        <h1 class="hero-title">
+          <span class="word" style="--word-delay: 0.05s"><span class="text-fade-in">Teknologi</span></span> <span class="word" style="--word-delay: 0.17s"><span class="text-fade-out">Cerdas</span></span><br />
+          <span class="word" style="--word-delay: 0.29s"><span class="text-fade-in">Prediksi</span></span> <span class="word" style="--word-delay: 0.41s">Harga</span> <span class="word" style="--word-delay: 0.53s"><span class="text-dim">Laptop</span></span>
+        </h1>
+        <p class="hero-subtitle">
+          Temukan estimasi harga laptop melalui teknologi machine learning yang canggih.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#prediksi" class="btn btn-primary">
+            Mulai Prediksi
+            <span class="btn-icon">↗</span>
+          </a>
+          <a href="#tentang" class="btn btn-secondary">
+            Tentang Kami
+            <span class="btn-icon">↗</span>
+          </a>
+        </div>
+
+        <div>
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="stat-value">3.719.289</span>
+              <span class="stat-label">Total Residu</span>
+            </div>
+            <span class="stat-dot" aria-hidden="true"></span>
+            <div class="stat-item">
+              <span class="stat-value">1.303</span>
+              <span class="stat-label">Data Latih</span>
+            </div>
+            <span class="stat-dot" aria-hidden="true"></span>
+            <div class="stat-item">
+              <span class="stat-value">13</span>
+              <span class="stat-label">Jumlah Fitur</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang Kami Section -->
+  <section id="tentang" class="tentang">
+    <div class="container">
+      <div class="tentang-header">
+        <div class="callout tail-br" style="left: -60px; top: 36px;">
+          Behind the Web
+          <svg class="cursor-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>
+        </div>
+        <div class="callout tail-tl" style="right: -52px; bottom: 8px;">
+          <svg class="cursor-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3z"/></svg>
+          Data Analisis
+        </div>
+        <span class="micro-label">/Tentang Kami/</span>
+        <h2 class="tentang-title">
+          <span class="text-dim">Sosok</span> di Balik Teknologi <span class="text-dim">Ini</span>
+        </h2>
+        <p class="tentang-desc">
+          Di balik platform ini, terdapat individu yang menggabungkan kreativitas desain, teknologi, dan pengolahan data untuk menciptakan solusi prediksi harga laptop berbasis Machine Learning yang informatif dan mudah digunakan.
+        </p>
+      </div>
+
+      <div class="team-cluster">
+        <!-- Left member -->
+        <div class="member-slot member-side enter-left">
+          <div class="member-pill" style="left: -104px; top: 14px;">
+            Attha <span>// Model Deployment</span>
+          </div>
+          <div class="member-silhouette" aria-label="Attha - Model Deployment">
+            <img src="UI/foto3_fixed.png" alt="Attha - Model Deployment" />
+          </div>
+        </div>
+
+        <!-- Center member -->
+        <div class="member-slot member-center enter-up">
+          <div class="member-pill" style="left: 50%; top: 6px; transform: translateX(-50%);">
+            Muflih <span>// UI Designer</span>
+          </div>
+          <div class="member-silhouette" aria-label="Muflih - UI Designer">
+            <img src="UI/foto1.png" alt="Muflih - UI Designer" />
+          </div>
+        </div>
+
+        <!-- Right member -->
+        <div class="member-slot member-side enter-right">
+          <div class="member-pill" style="right: -104px; top: 14px;">
+            Rofiq <span>// Model Development</span>
+          </div>
+          <div class="member-silhouette" aria-label="Rofiq - Model Development">
+            <img src="team_rofiq_fixed.png" alt="Rofiq - Model Development" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fitur Section -->
+  <section id="fitur" class="section">
+    <div class="container">
+      <div class="fitur-header">
+        <div class="callout tail-bl" style="left: 42%; top: -18px;">
+          Keunggulan
+        </div>
+        <div>
+          <span class="micro-label">/Fitur/</span>
+          <h2 class="fitur-title">
+            Keunggulan dan Kekurangan<br />
+            <span class="text-fade-in">Prediksi Harga Laptop</span>
+          </h2>
+        </div>
+        <p class="fitur-desc">
+          Manfaatkan teknologi Machine Learning untuk mendapatkan estimasi harga laptop yang lebih cerdas, praktis, dan berbasis data.
+        </p>
+      </div>
+
+      <div class="fitur-grid">
+        <article class="card fitur-card">
+          <div class="fitur-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+              <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+            </svg>
+          </div>
+          <h3>Kekurangan Model</h3>
+          <p>Hasil prediksi ini belum tentu benar. Hasil yang diberikan hanyalah hasil prediksi dari model.</p>
+        </article>
+
+        <span class="fitur-dot" aria-hidden="true"></span>
+
+        <article class="card fitur-card highlight">
+          <div class="fitur-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"/>
+              <path d="m7 14 4-4 4 4 5-6"/>
+            </svg>
+          </div>
+          <h3>Analisis Berbasis Data</h3>
+          <p>Mengolah spesifikasi laptop seperti prosesor, RAM, penyimpanan, dan GPU untuk menghasilkan estimasi harga.</p>
+        </article>
+
+        <span class="fitur-dot" aria-hidden="true"></span>
+
+        <article class="card fitur-card">
+          <div class="fitur-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="4"/>
+              <path d="m9 12 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3>Membantu Keputusan</h3>
+          <p>Membantu pengguna mempertimbangkan harga laptop agar lebih sesuai dengan spesifikasi dan anggaran.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prediksi Section -->
+  <section id="prediksi" class="section">
+    <div class="container">
+      <div class="prediksi-header">
+        <div class="callout tail-br" style="left: -50px; top: 8px;">
+          Machine Learning
+        </div>
+        <div class="callout tail-tl" style="right: -30px; bottom: -16px;">
+          Prediksi cepat
+        </div>
+        <span class="micro-label">/Prediction/</span>
+        <h2 class="prediksi-title">
+          <span class="text-dim">Temukan</span> Harga Wajar Laptop <span class="text-dim">Impianmu</span>
+        </h2>
+        <p class="prediksi-subtitle">
+          Isi spesifikasi laptop, model machine learning kami akan memperkirakan harga pasar dalam rupiah — cepat dan tanpa riset manual.
+        </p>
+      </div>
+
+      <div class="prediksi-grid">
+        <svg class="orb orb-prediksi" viewBox="0 0 600 600" aria-hidden="true"><use href="#orbRingArt" /></svg>
+
+        <!-- Left Form Card -->
+        <form id="predictForm" class="card form-card">
+          <h3>Spesifikasi Laptop</h3>
+          <p class="form-sub">Sesuaikan dengan data laptop yang ingin kamu perkirakan harganya.</p>
+
+          <span class="group-label">*Layar &amp; Memori</span>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="screenSize">Ukuran Layar (Inci)</label>
+              <select id="screenSize" name="ukuran_layar">
+                <option value="13.3" selected>13,3</option>
+                <option value="14">14,0</option>
+                <option value="15.6">15,6</option>
+                <option value="16">16,0</option>
+                <option value="17.3">17,3</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ram">RAM (GB)</label>
+              <select id="ram" name="ram">
+                <option value="4">4</option>
+                <option value="8">8</option>
+                <option value="16" selected>16</option>
+                <option value="32">32</option>
+                <option value="64">64</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="storage">Penyimpanan (GB)</label>
+              <select id="storage" name="penyimpanan">
+                <option value="128">128</option>
+                <option value="256" selected>256</option>
+                <option value="512">512</option>
+                <option value="1024">1024</option>
+                <option value="2048">2048</option>
+              </select>
+            </div>
+            <div class="field">
+              <label id="resolutionLabel">Tinggi Resolusi (px)</label>
+              <div class="custom-select" id="resolutionDropdown" data-value="2560 x 1664">
+                <button type="button" class="custom-select-trigger" aria-labelledby="resolutionLabel" aria-expanded="false">
+                  <span class="selected-text">2560 x 1664</span>
+                  <span class="custom-select-chevron">▼</span>
+                </button>
+                <div class="custom-select-menu" role="listbox">
+                  <div class="custom-option" data-value="1920 x 1200"><span>1920 x 1200</span><span class="tier">WUXGA</span></div>
+                  <div class="custom-option" data-value="1920 x 1080"><span>1920 x 1080</span><span class="tier">Full HD</span></div>
+                  <div class="custom-option" data-value="2560 x 1600"><span>2560 x 1600</span><span class="tier">QHD+</span></div>
+                  <div class="custom-option" data-value="3840 x 2160"><span>3840 x 2160</span><span class="tier">4K UHD</span></div>
+                  <div class="custom-option" data-value="2880 x 1800"><span>2880 x 1800</span><span class="tier">Retina</span></div>
+                  <div class="custom-option selected" data-value="2560 x 1664"><span>2560 x 1664</span><span class="tier">✓</span></div>
+                  <div class="custom-option" data-value="3456 x 2234"><span>3456 x 2234</span><span class="tier">Retina</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row-3">
+            <div class="field">
+              <label>Layar Sentuh</label>
+              <div class="toggle-group" data-name="layar_sentuh">
+                <button type="button" class="toggle-btn active" data-val="1">YA</button>
+                <button type="button" class="toggle-btn" data-val="0">TIDAK</button>
+              </div>
+            </div>
+            <div class="field">
+              <label>Panel IPS</label>
+              <div class="toggle-group" data-name="panel_ips">
+                <button type="button" class="toggle-btn" data-val="1">YA</button>
+                <button type="button" class="toggle-btn active" data-val="0">TIDAK</button>
+              </div>
+            </div>
+            <div class="field">
+              <label>Panel OLED</label>
+              <div class="toggle-group" data-name="panel_oled">
+                <button type="button" class="toggle-btn active" data-val="1">YA</button>
+                <button type="button" class="toggle-btn" data-val="0">TIDAK</button>
+              </div>
+            </div>
+          </div>
+
+          <span class="group-label">*Identitas &amp; Kategori</span>
+          <div class="form-row-2">
+            <div class="field">
+              <label for="brand">Merek</label>
+              <select id="brand" name="merek">
+                <option value="Apple" selected>Apple</option>
+                <option value="ASUS">ASUS</option>
+                <option value="Acer">Acer</option>
+                <option value="Dell">Dell</option>
+                <option value="HP">HP</option>
+                <option value="Lenovo">Lenovo</option>
+                <option value="MSI">MSI</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="product">Nama Produk</label>
+              <input type="text" id="product" name="nama_produk" list="productSuggestions" placeholder="Ketik sendiri, mis. Vivobook 14 M1502A" autocomplete="off" required />
+              <datalist id="productSuggestions">
+                <option value="MacBook Pro"></option>
+                <option value="MacBook Air"></option>
+                <option value="Vivobook 14"></option>
+                <option value="ROG Zephyrus G16"></option>
+                <option value="ThinkPad E14"></option>
+                <option value="Inspiron 15"></option>
+                <option value="HP 250 G10"></option>
+                <option value="Nitro V 15"></option>
+              </datalist>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="cpu">Processor (CPU)</label>
+              <select id="cpu" name="cpu">
+                <optgroup label="Intel Core">
+                  <option value="Intel Core 3 100U">Intel Core 3 100U</option>
+                  <option value="Intel Core 5 120U">Intel Core 5 120U</option>
+                  <option value="Intel Core 5 210H">Intel Core 5 210H</option>
+                  <option value="Intel Core 7 150U">Intel Core 7 150U</option>
+                </optgroup>
+                <optgroup label="Intel Core Ultra">
+                  <option value="Intel Core Ultra 5 (Series 3)">Intel Core Ultra 5 (Series 3)</option>
+                  <option value="Intel Core Ultra 7 (Series 3)">Intel Core Ultra 7 (Series 3)</option>
+                  <option value="Intel Core Ultra 7 255HX">Intel Core Ultra 7 255HX</option>
+                  <option value="Intel Core Ultra 9 275HX">Intel Core Ultra 9 275HX</option>
+                  <option value="Intel Core Ultra 9 285H">Intel Core Ultra 9 285H</option>
+                  <option value="Intel Core Ultra X7 (Series 3)">Intel Core Ultra X7 (Series 3)</option>
+                </optgroup>
+                <optgroup label="Intel Processor">
+                  <option value="Intel Processor N150">Intel Processor N150</option>
+                  <option value="Intel Processor N355">Intel Processor N355</option>
+                </optgroup>
+                <optgroup label="AMD Ryzen">
+                  <option value="AMD Ryzen 3 7320U">AMD Ryzen 3 7320U</option>
+                  <option value="AMD Ryzen 5 7520U">AMD Ryzen 5 7520U</option>
+                  <option value="AMD Ryzen 5 7535U">AMD Ryzen 5 7535U</option>
+                  <option value="AMD Ryzen 5 7535HS">AMD Ryzen 5 7535HS</option>
+                  <option value="AMD Ryzen 7 8845HS">AMD Ryzen 7 8845HS</option>
+                  <option value="AMD Ryzen 9 8945HS">AMD Ryzen 9 8945HS</option>
+                  <option value="AMD Ryzen AI 5 (400 Series)">AMD Ryzen AI 5 (400 Series)</option>
+                </optgroup>
+                <optgroup label="Apple">
+                  <option value="Apple M5" selected>Apple M5</option>
+                  <option value="Apple M5 Pro">Apple M5 Pro</option>
+                  <option value="Apple M5 Max">Apple M5 Max</option>
+                </optgroup>
+                <optgroup label="Lainnya">
+                  <option value="MediaTek Kompanio Ultra 910">MediaTek Kompanio Ultra 910</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="field">
+              <label for="gpu">Kartu Grafis (GPU)</label>
+              <select id="gpu" name="gpu">
+                <optgroup label="Intel">
+                  <option value="Intel UHD Graphics">Intel UHD Graphics</option>
+                  <option value="Intel Iris Xe Graphics">Intel Iris Xe Graphics</option>
+                  <option value="Intel Arc Graphics">Intel Arc Graphics</option>
+                </optgroup>
+                <optgroup label="NVIDIA GeForce RTX">
+                  <option value="NVIDIA GeForce RTX 3050">NVIDIA GeForce RTX 3050</option>
+                  <option value="NVIDIA GeForce RTX 5050">NVIDIA GeForce RTX 5050</option>
+                  <option value="NVIDIA GeForce RTX 5060">NVIDIA GeForce RTX 5060</option>
+                  <option value="NVIDIA GeForce RTX 5070">NVIDIA GeForce RTX 5070</option>
+                  <option value="NVIDIA GeForce RTX 5070 Ti">NVIDIA GeForce RTX 5070 Ti</option>
+                  <option value="NVIDIA GeForce RTX 5080">NVIDIA GeForce RTX 5080</option>
+                  <option value="NVIDIA GeForce RTX 5090">NVIDIA GeForce RTX 5090</option>
+                </optgroup>
+                <optgroup label="NVIDIA RTX PRO">
+                  <option value="NVIDIA RTX PRO 500 Blackwell">NVIDIA RTX PRO 500 Blackwell</option>
+                  <option value="NVIDIA RTX PRO 1000 Blackwell">NVIDIA RTX PRO 1000 Blackwell</option>
+                  <option value="NVIDIA RTX PRO 2000 Blackwell">NVIDIA RTX PRO 2000 Blackwell</option>
+                  <option value="NVIDIA RTX PRO 3000 Blackwell">NVIDIA RTX PRO 3000 Blackwell</option>
+                </optgroup>
+                <optgroup label="AMD Radeon">
+                  <option value="AMD Radeon 610M">AMD Radeon 610M</option>
+                  <option value="AMD Radeon 660M">AMD Radeon 660M</option>
+                  <option value="AMD Radeon Graphics">AMD Radeon Graphics</option>
+                </optgroup>
+                <optgroup label="Apple">
+                  <option value="Apple M5 10-core GPU" selected>Apple M5 10-core GPU</option>
+                  <option value="Apple M5 Pro 20-core GPU">Apple M5 Pro 20-core GPU</option>
+                  <option value="Apple M5 Max GPU">Apple M5 Max GPU</option>
+                </optgroup>
+                <optgroup label="Lainnya">
+                  <option value="ARM Immortalis-G715">ARM Immortalis-G715</option>
+                </optgroup>
+              </select>
+            </div>
+          </div>
+
+          <div class="field" style="margin-bottom: 16px;">
+            <label for="os">Sistem Operasi</label>
+            <select id="os" name="os">
+              <option value="MacOS" selected>MacOS</option>
+              <option value="Windows 11">Windows 11</option>
+              <option value="Windows 10">Windows 10</option>
+              <option value="Linux">Linux</option>
+              <option value="No OS">No OS</option>
+            </select>
+          </div>
+
+          <div class="form-footer">
+            <button type="button" id="sampleBtn" class="btn btn-secondary">
+              Isi Contoh
+              <span class="btn-icon">↗</span>
+            </button>
+            <button type="submit" id="predictBtn" class="btn btn-primary">
+              Prediksi Harga
+              <span class="btn-icon">→</span>
+            </button>
+            <span class="form-footer-note">Estimasi Harga Dalam Rupiah</span>
+          </div>
+        </form>
+
+        <!-- Right Column Stacked Cards -->
+        <aside class="right-stack">
+          <div class="card mini-stats">
+            <div class="stat-item">
+              <span class="stat-value">12</span>
+              <span class="stat-label">Fitur Diisi User</span>
+            </div>
+            <span class="stat-dot" aria-hidden="true"></span>
+            <div class="stat-item">
+              <span class="stat-value">1.303</span>
+              <span class="stat-label">Data Latih</span>
+            </div>
+            <span class="stat-dot" aria-hidden="true"></span>
+            <div class="stat-item">
+              <span class="stat-value">&lt;1 dtk</span>
+              <span class="stat-label">Waktu Prediksi</span>
+            </div>
+          </div>
+
+          <div class="card result-card">
+            <span class="result-badge">HASIL PREDIKSI</span>
+            <p class="result-caption">Estimasi harga pasar</p>
+            <div class="result-price" id="resultPrice">Rp 27.945.000</div>
+            <p class="result-summary" id="resultSummary">Apple MacBook Pro • 13,3 Inci • 16 GB / 256 GB</p>
+            <p class="result-status" id="resultStatus"></p>
+          </div>
+
+          <div class="card how-card">
+            <h4>Cara Kerja</h4>
+            <div class="step-list">
+              <div class="step-item">
+                <span class="step-num">1</span>
+                <div>
+                  <p class="step-title">Pilih Spesifikasi</p>
+                  <p class="step-desc">Jenis laptop tidak ditanyakan, API yang mengisi nilai default.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">2</span>
+                <div>
+                  <p class="step-title">Kirim ke API</p>
+                  <p class="step-desc">Frontend memanggil POST /predict dengan JSON.</p>
+                </div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">3</span>
+                <div>
+                  <p class="step-title">Dapatkan Estimasi</p>
+                  <p class="step-desc">Harga prediksi tampil langsung dalam Rupiah.</p>
+                </div>
+              </div>
+            </div>
+            <div class="code-hint" id="codeHint">POST /predict ~ {"harga_prediksi": 27945000}</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <h4>Links</h4>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#prediksi">Prediksi</a>
+      </div>
+      <div class="footer-divider" aria-hidden="true"></div>
+      <p class="copyright">Copyright 2026</p>
+    </div>
+  </footer>
+
+  <script>
+    // Custom dropdown (Frame 1.png)
+    const dropdown = document.getElementById('resolutionDropdown');
+    const trigger = dropdown.querySelector('.custom-select-trigger');
+    const selectedText = dropdown.querySelector('.selected-text');
+    const options = dropdown.querySelectorAll('.custom-option');
+
+    const originalTiers = {
+      '1920 x 1200': 'WUXGA',
+      '1920 x 1080': 'Full HD',
+      '2560 x 1600': 'QHD+',
+      '3840 x 2160': '4K UHD',
+      '2880 x 1800': 'Retina',
+      '2560 x 1664': 'Retina',
+      '3456 x 2234': 'Retina'
+    };
+
+    trigger.addEventListener('click', () => {
+      const isOpen = dropdown.classList.toggle('open');
+      trigger.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    options.forEach((opt) => {
+      opt.addEventListener('click', () => {
+        const val = opt.dataset.value;
+        dropdown.dataset.value = val;
+        selectedText.textContent = val;
+        options.forEach((o) => {
+          o.classList.remove('selected');
+          o.querySelector('.tier').textContent = originalTiers[o.dataset.value] || '';
+        });
+        opt.classList.add('selected');
+        opt.querySelector('.tier').textContent = '✓';
+        dropdown.classList.remove('open');
+        trigger.setAttribute('aria-expanded', 'false');
+        updateSummary();
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!dropdown.contains(e.target)) {
+        dropdown.classList.remove('open');
+        trigger.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Segmented toggles (YA / TIDAK)
+    document.querySelectorAll('.toggle-group').forEach((group) => {
+      group.querySelectorAll('.toggle-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          group.querySelectorAll('.toggle-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+        });
+      });
+    });
+
+    function getToggleValue(name) {
+      const active = document.querySelector(`.toggle-group[data-name="${name}"] .toggle-btn.active`);
+      return active ? Number(active.dataset.val) : 0;
+    }
+
+    function formatRupiah(num) {
+      return 'Rp ' + Math.round(num).toLocaleString('id-ID');
+    }
+
+    function updateSummary() {
+      const brand = document.getElementById('brand').value;
+      const product = document.getElementById('product').value.trim();
+      const screen = document.getElementById('screenSize').value.replace('.', ',');
+      const ram = document.getElementById('ram').value;
+      const storage = document.getElementById('storage').value;
+      document.getElementById('resultSummary').textContent =
+        `${brand}${product ? ' ' + product : ''} • ${screen} Inci • ${ram} GB / ${storage} GB`;
+    }
+
+    ['brand', 'screenSize', 'ram', 'storage'].forEach((id) => {
+      document.getElementById(id).addEventListener('change', updateSummary);
+    });
+    document.getElementById('product').addEventListener('input', updateSummary);
+
+    // Isi Contoh button
+    document.getElementById('sampleBtn').addEventListener('click', () => {
+      document.getElementById('screenSize').value = '13.3';
+      document.getElementById('ram').value = '16';
+      document.getElementById('storage').value = '256';
+      document.getElementById('brand').value = 'Apple';
+      document.getElementById('product').value = 'MacBook Pro';
+      document.getElementById('cpu').value = 'Apple M5';
+      document.getElementById('gpu').value = 'Apple M5 10-core GPU';
+      document.getElementById('os').value = 'MacOS';
+      updateSummary();
+      document.getElementById('resultStatus').textContent = 'Contoh spesifikasi Apple MacBook Pro dimuat.';
+    });
+
+    // Form submit -> POST /predict (fallback to demo estimate if API not running)
+    document.getElementById('predictForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const statusEl = document.getElementById('resultStatus');
+      const priceEl = document.getElementById('resultPrice');
+      const hintEl = document.getElementById('codeHint');
+
+      const payload = {
+        ukuran_layar: Number(document.getElementById('screenSize').value),
+        ram: Number(document.getElementById('ram').value),
+        penyimpanan: Number(document.getElementById('storage').value),
+        resolusi: dropdown.dataset.value,
+        layar_sentuh: getToggleValue('layar_sentuh'),
+        panel_ips: getToggleValue('panel_ips'),
+        panel_oled: getToggleValue('panel_oled'),
+        merek: document.getElementById('brand').value,
+        nama_produk: document.getElementById('product').value.trim(),
+        cpu: document.getElementById('cpu').value,
+        gpu: document.getElementById('gpu').value,
+        os: document.getElementById('os').value
+      };
+
+      updateSummary();
+      statusEl.textContent = 'Memproses prediksi...';
+
+      try {
+        const res = await fetch('/predict', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('API belum tersedia');
+        const data = await res.json();
+        const price = Number(data.harga_prediksi);
+        priceEl.textContent = formatRupiah(price);
+        hintEl.textContent = `POST /predict ~ {"harga_prediksi": ${Math.round(price)}}`;
+        statusEl.textContent = 'Terhubung ke API FastAPI.';
+      } catch {
+        // Fallback demo estimate for UI preview before backend integration
+        const base = 7500000;
+        const demoPrice =
+          base +
+          payload.ram * 420000 +
+          payload.penyimpanan * 14000 +
+          (payload.merek === 'Apple' ? 9500000 : 0) +
+          (payload.panel_oled ? 2200000 : 0) +
+          (payload.layar_sentuh ? 1200000 : 0);
+        priceEl.textContent = formatRupiah(demoPrice);
+        hintEl.textContent = `POST /predict ~ {"harga_prediksi": ${Math.round(demoPrice)}}`;
+        statusEl.textContent = 'Mode pratinjau UI (API /predict belum aktif).';
+      }
+    });
+
+    // Entrance: elemen muncul bertahap saat masuk viewport
+    const revealTargets = document.querySelectorAll([
+      '.hero-inner > .callout',
+      '.hero-subtitle',
+      '.hero-actions',
+      '.stats-row',
+      '.tentang-header',
+      '.team-cluster > .member-slot',
+      '.fitur-header',
+      '.fitur-grid > .card',
+      '.prediksi-header',
+      '.form-card',
+      '.right-stack > .card',
+      '.footer .container'
+    ].join(', '));
+
+    const perParent = new Map();
+    revealTargets.forEach((el) => {
+      const siblings = perParent.get(el.parentElement) || [];
+      siblings.push(el);
+      perParent.set(el.parentElement, siblings);
+    });
+
+    perParent.forEach((siblings) => {
+      siblings.forEach((el, i) => {
+        el.classList.add('reveal');
+        el.style.setProperty('--reveal-delay', `${(i * 0.12).toFixed(2)}s`);
+      });
+    });
+
+    const revealer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        revealer.unobserve(entry.target);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+
+    revealTargets.forEach((el) => revealer.observe(el));
+  </script>
+</body>
+</html>
