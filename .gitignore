@@ -21,3 +21,7 @@ UI/foto 3.png
 
 # berkas log server lokal
 *.log
+
+# keluaran klasifikasi_harga.py (dibuat ulang dengan menjalankan skripnya)
+model_klasifikasi_harga.joblib
+confusion_matrix.png
