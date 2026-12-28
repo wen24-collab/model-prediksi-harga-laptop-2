@@ -72,7 +72,7 @@ HIMPUNAN_KATEGORI: dict[str, set[str]] = {
 
 # Peta untuk pencocokan tanpa peduli huruf besar/kecil.
 # Satu kunci bisa punya lebih dari satu nilai kanonik
-# (contoh: "EliteBook 1040" dan "Elitebook 1040" dianggap beda oleh model).
+# kalau data latih memuat penulisan yang berbeda untuk nama yang sama.
 PETA_KATEGORI: dict[str, dict[str, list[str]]] = {}
 for _kolom, _daftar in KATEGORI.items():
     _peta: dict[str, list[str]] = {}
@@ -105,7 +105,7 @@ class LaptopInput(BaseModel):
     OLED: int = Field(strict=True, ge=0, le=1, description="1 = panel OLED, 0 = bukan")
     Company: Kategori = Field(description="Merek laptop, contoh: Apple")
     Product: Kategori = Field(description="Nama produk, contoh: MacBook Pro")
-    # TypeName tidak ditampilkan di UI; nilai default = kategori terbanyak di data latih (727 dari 1.303 baris).
+    # TypeName tidak ditampilkan di UI; nilai default = kategori terbanyak di data latih (706 dari 1.274 baris).
     TypeName: Kategori = Field(default="Notebook", description="Jenis laptop, contoh: Ultrabook")
     Cpu: Kategori = Field(description="Prosesor, contoh: Apple M5")
     Gpu: Kategori = Field(description="Kartu grafis, contoh: Apple M5 10-core GPU")

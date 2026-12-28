@@ -1,12 +1,12 @@
 Company,Product,TypeName,Inches,Cpu,Gpu,OpSys,Price_rupiah,ram_GB,bobot_laptop,Storage_GB,Res_W,Res_H,Touchscreen,IPS,OLED
 Apple,MacBook Pro,Ultrabook,13.3,Apple M5,Apple M5 10-core GPU,macOS,27945000,16,1.37,256,2560,1664,0,0,0
-Apple,Macbook Air,Ultrabook,13.3,Apple M5,Apple M5 10-core GPU,macOS,18751000,16,1.34,256,2560,1664,0,0,0
+Apple,MacBook Air,Ultrabook,13.3,Apple M5,Apple M5 10-core GPU,macOS,18751000,16,1.34,256,2560,1664,0,0,0
 HP,250 G6,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,No OS,13523000,16,1.86,512,1920,1200,0,0,0
 Apple,MacBook Pro,Ultrabook,15.4,Apple M5 Pro,Apple M5 Pro 20-core GPU,macOS,52929000,24,1.83,1000,3456,2234,0,0,0
 Apple,MacBook Pro,Ultrabook,13.3,Apple M5,Apple M5 10-core GPU,macOS,37621000,16,1.37,512,2560,1664,0,0,0
 Acer,Aspire 3,Notebook,15.6,AMD Ryzen 3 7320U,AMD Radeon 610M,Windows 11,9407000,8,2.1,512,1920,1080,0,0,0
 Apple,MacBook Pro,Ultrabook,15.4,Apple M5 Pro,Apple M5 Pro 20-core GPU,macOS,44638000,24,2.04,512,3456,2234,0,0,0
-Apple,Macbook Air,Ultrabook,13.3,Apple M5,Apple M5 10-core GPU,macOS,24169000,16,1.34,512,2560,1664,0,0,0
+Apple,MacBook Air,Ultrabook,13.3,Apple M5,Apple M5 10-core GPU,macOS,24169000,16,1.34,512,2560,1664,0,0,0
 Asus,ZenBook UX430UN,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,36917000,32,1.3,1000,1920,1200,0,0,0
 Acer,Swift 3,Ultrabook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18108000,16,1.6,512,1920,1200,0,1,0
 HP,250 G6,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,No OS,9264000,8,1.86,512,1920,1080,0,0,0
@@ -81,7 +81,7 @@ Acer,Aspire A515-51G-32MX,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 305
 HP,ProBook 470,Notebook,17.3,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,24125000,16,2.5,1000,1920,1200,0,0,0
 Dell,Latitude 5590,Ultrabook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,25779000,16,1.88,512,1920,1200,0,1,0
 Apple,"MacBook 12""",Ultrabook,12.0,Apple M5,Apple M5 10-core GPU,macOS,31497000,16,0.92,1000,2560,1664,0,0,0
-HP,ProBook 440,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,20225000,16,1.63,512,1920,1200,0,0,0
+HP,Probook 440,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,20225000,16,1.63,512,1920,1200,0,0,0
 Lenovo,IdeaPad 320-15AST,Notebook,15.6,AMD Ryzen 3 7320U,AMD Radeon 610M,Windows 11,9383000,8,2.2,256,1920,1200,0,0,0
 Acer,Aspire 3,Notebook,15.6,AMD Ryzen 3 7320U,AMD Radeon 610M,Windows 11,9289000,8,2.1,1000,1920,1080,0,0,0
 Dell,Inspiron 7577,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,33311000,32,2.65,1256,2560,1600,0,1,0
@@ -91,9 +91,9 @@ Asus,FX503VM-E4007T,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060
 Dell,XPS 13,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,38780000,16,1.21,512,1920,1200,0,1,0
 Asus,FX550IK-DM018T,Gaming,15.6,AMD Ryzen AI 5 (400 Series),NVIDIA GeForce RTX 5050,Windows 11,17261000,16,2.45,1000,2560,1600,0,0,0
 Acer,Aspire 5,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,Windows 11,17014000,16,2.2,1000,1920,1200,0,0,0
-HP,Probook 430,Notebook,13.3,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,28150000,32,1.49,1000,1920,1200,0,0,0
+HP,ProBook 430,Notebook,13.3,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,28150000,32,1.49,1000,1920,1200,0,0,0
 Dell,Inspiron 7577,Gaming,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,29509000,16,2.65,512,2560,1600,0,0,0
-Asus,Zenbook UX430UA,Ultrabook,14.0,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,24670000,16,1.25,512,1920,1200,0,0,0
+Asus,ZenBook UX430UA,Ultrabook,14.0,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,24670000,16,1.25,512,1920,1200,0,0,0
 Acer,Spin 5,2 in 1 Convertible,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,19919000,16,1.5,512,1920,1200,1,1,0
 Dell,Inspiron 3567,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,Linux,14814000,16,2.2,1000,1920,1200,0,0,0
 Dell,Inspiron 3567,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 3050,Linux,11976000,8,2.2,512,1920,1200,0,0,0
@@ -105,10 +105,10 @@ Dell,Inspiron 3576,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Linux
 HP,Envy 13-ad009n,Ultrabook,13.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,27632000,16,1.38,512,1920,1200,0,1,0
 Microsoft,Surface Laptop,Ultrabook,13.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,31513000,16,1.252,512,2560,1600,1,0,0
 HP,Pavilion 14-BK001nv,Notebook,14.0,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,16273000,16,1.58,512,1920,1200,0,1,0
-Lenovo,Ideapad 310-15ISK,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,9757000,8,1.85,1000,1920,1200,0,0,0
+Lenovo,IdeaPad 310-15ISK,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,9757000,8,1.85,1000,1920,1200,0,0,0
 Asus,UX430UQ-GV209R,Ultrabook,14.0,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,29459000,16,1.3,512,1920,1200,0,1,0
 MSI,GP62M 7REX,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,32077000,32,2.2,1512,2560,1600,0,0,0
-Lenovo,Thinkpad T470,Notebook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,34806000,16,1.58,512,1920,1200,0,1,0
+Lenovo,ThinkPad T470,Notebook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,34806000,16,1.58,512,1920,1200,0,1,0
 Asus,VivoBook S15,Ultrabook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,31163000,32,1.5,1000,1920,1200,0,0,0
 Dell,XPS 13,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,32431000,16,1.23,512,2880,1800,1,0,1
 Lenovo,ThinkPad Yoga,2 in 1 Convertible,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,32901000,16,1.37,512,1920,1200,1,1,0
@@ -122,7 +122,7 @@ Asus,VivoBook S15,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Window
 Acer,Spin 3,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,11265000,16,2.1,1000,1920,1200,1,1,0
 MSI,GS63VR 7RG,Gaming,15.6,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,55350000,32,1.8,2512,2560,1600,0,0,0
 Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,No OS,15532000,16,2.2,512,1920,1200,0,0,0
-HP,Probook 470,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,31385000,32,2.5,1000,1920,1200,0,0,0
+HP,ProBook 470,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,31385000,32,2.5,1000,1920,1200,0,0,0
 Acer,Aspire 3,Notebook,15.6,AMD Ryzen 3 7320U,AMD Radeon 610M,Windows 11,10606000,8,2.1,512,1920,1080,0,0,0
 HP,250 G6,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,No OS,6091000,8,1.86,512,1920,1080,0,0,0
 HP,Probook 440,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,19096000,16,1.63,1000,1920,1200,0,0,0
@@ -189,7 +189,7 @@ Dell,XPS 15,Notebook,15.6,Intel Core Ultra X7 (Series 3),NVIDIA GeForce RTX 5060
 Lenovo,Legion Y520-15IKBN,Gaming,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,No OS,19236000,16,2.4,512,2560,1600,0,1,0
 Acer,Swift 7,Ultrabook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,23259000,16,1.12,512,1920,1200,0,1,0
 Dell,Inspiron 5770,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,26792000,16,2.8,1000,1920,1200,0,0,0
-Lenovo,Thinkpad Yoga,2 in 1 Convertible,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,66413000,32,1.42,2000,2560,1600,1,0,0
+Lenovo,ThinkPad Yoga,2 in 1 Convertible,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,66413000,32,1.42,2000,2560,1600,1,0,0
 Vero,K147,Notebook,14.0,Intel Processor N150,Intel UHD Graphics,Windows 11,6115000,8,1.3,128,1920,1200,0,1,0
 Xiaomi,Mi Notebook,Ultrabook,13.3,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,No OS,24691000,16,1.3,512,1920,1200,0,1,0
 Lenovo,IdeaPad 320-17IKBR,Notebook,17.3,Intel Core 5 120U,NVIDIA GeForce RTX 3050,No OS,17236000,16,2.8,512,1920,1080,0,0,0
@@ -198,7 +198,7 @@ HP,ProBook 470,Notebook,17.3,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 1
 Razer,Blade Pro,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5090,Windows 11,150605000,64,3.49,2000,3840,2160,1,0,0
 HP,ProBook 430,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22553000,16,1.49,1000,1920,1200,0,0,0
 HP,Omen 17-W295,Gaming,17.3,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,34052000,32,3.35,1512,2560,1600,0,1,0
-HP,Probook 470,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,25805000,16,2.5,512,1920,1200,0,0,0
+HP,ProBook 470,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,25805000,16,2.5,512,1920,1200,0,0,0
 Dell,Inspiron 7577,Gaming,15.6,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,45559000,32,2.65,2000,3840,2160,0,1,0
 Lenovo,V110-15ISK,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,11594000,8,2.1,256,1920,1080,0,0,0
 Acer,Aspire E5-576G,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,Windows 11,18322000,16,2.23,1000,1920,1200,0,0,0
@@ -267,7 +267,7 @@ Dell,Inspiron 3567,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windo
 Dell,Inspiron 5579,2 in 1 Convertible,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18790000,16,2.67,512,1920,1200,1,0,0
 Asus,ZenBook Flip,2 in 1 Convertible,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,35253000,16,1.1,1000,1920,1200,1,0,0
 Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,No OS,10983000,8,2.2,1000,1920,1200,0,0,0
-HP,Probook 470,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,25138000,16,2.5,1000,1920,1200,0,0,0
+HP,ProBook 470,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,25138000,16,2.5,1000,1920,1200,0,0,0
 Lenovo,V330-15IKB,Notebook,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,20695000,16,2.05,512,1920,1200,0,0,0
 Apple,MacBook Pro,Ultrabook,13.3,Apple M5,Apple M5 10-core GPU,macOS,40861000,16,1.37,1000,2560,1664,0,0,0
 Asus,Rog Strix,Gaming,17.3,AMD Ryzen 7 8845HS,NVIDIA GeForce RTX 5060,Windows 11,38250000,32,3.2,1512,2560,1600,0,0,0
@@ -282,10 +282,10 @@ Lenovo,IdeaPad 320-17IKBR,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 505
 Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,21212000,16,2.8,1000,1920,1080,0,0,0
 Dell,Inspiron 3567,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 3050,Linux,10569000,8,2.25,1000,1920,1200,0,0,0
 Lenovo,Legion Y520-15IKBN,Gaming,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,Windows 11,20471000,16,2.5,512,2560,1600,0,1,0
-Lenovo,Ideapad 320-15IKBN,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,13617000,16,2.2,512,1920,1200,0,0,0
+Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,13617000,16,2.2,512,1920,1200,0,0,0
 Acer,Aspire A517-51G,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,23483000,16,3.0,512,1920,1200,0,1,0
 Acer,SP315-51,Notebook,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,15498000,24,2.15,1000,1920,1200,1,1,0
-Lenovo,Thinkpad T570,Notebook,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,25799000,16,1.95,512,1920,1200,0,1,0
+Lenovo,ThinkPad T570,Notebook,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,25799000,16,1.95,512,1920,1200,0,1,0
 Asus,VivoBook S15,Ultrabook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,24125000,16,1.7,512,1920,1200,0,0,0
 Lenovo,Legion Y520-15IKBN,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,29113000,32,2.5,1512,2560,1600,0,1,0
 Lenovo,IdeaPad 320-15IKB,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,No OS,16273000,16,2.2,1000,1920,1200,0,0,0
@@ -319,7 +319,7 @@ HP,Spectre x360,2 in 1 Convertible,13.3,Intel Core Ultra 7 (Series 3),Intel Arc 
 Lenovo,ThinkPad 13,Notebook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Chrome OS,10816000,8,1.45,128,1920,1080,0,0,0
 HP,ProBook 640,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,23047000,16,1.95,512,1920,1200,0,0,0
 Acer,TravelMate B,Notebook,11.6,Intel Processor N355,Intel UHD Graphics,Windows 11,11406000,8,1.4,256,1920,1080,0,0,0
-HP,Elitebook 840,Notebook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,30385000,16,1.48,512,1920,1200,0,0,0
+HP,EliteBook 840,Notebook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,30385000,16,1.48,512,1920,1200,0,0,0
 Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,14544000,8,2.79,1000,1920,1080,0,0,0
 Asus,ZenBook UX410UA-GV183T,Notebook,14.0,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,25728000,16,2.0,512,1920,1200,0,0,0
 HP,ProBook 450,Notebook,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,21213000,16,2.1,1000,1920,1080,0,1,0
@@ -327,7 +327,7 @@ Acer,Aspire 5,Notebook,15.6,AMD Ryzen AI 5 (400 Series),NVIDIA GeForce RTX 5050,
 Lenovo,IdeaPad 120S-14IAP,Notebook,14.0,Intel Processor N150,Intel UHD Graphics,Windows 11,6867000,8,1.44,128,1920,1080,0,0,0
 Acer,Aspire E5-575,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,12911000,16,2.23,1000,1920,1080,0,0,0
 Asus,VivoBook S15,Ultrabook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,25926000,16,1.7,512,1920,1200,0,0,0
-HP,Elitebook 820,Ultrabook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,31396000,16,1.26,512,1920,1200,0,0,0
+HP,EliteBook 820,Ultrabook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,31396000,16,1.26,512,1920,1200,0,0,0
 Dell,XPS 15,Notebook,15.6,Intel Core Ultra X7 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,65166000,64,2.06,2000,3840,2160,1,0,1
 MSI,GL72M 7REX,Gaming,17.3,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,29607000,16,2.7,1512,2560,1600,0,0,0
 Toshiba,Satellite Pro,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22177000,16,2.0,512,1920,1200,0,1,0
@@ -336,7 +336,7 @@ Lenovo,V310-15ISK,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows
 Asus,FX553VD-FY647T,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5050,Windows 11,24669000,16,2.5,512,2560,1600,0,0,0
 HP,EliteBook 840,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,29820000,16,1.48,512,1920,1200,0,0,0
 Dell,Inspiron 7570,Ultrabook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,25903000,16,1.9,1000,1920,1200,0,1,0
-HP,Elitebook 850,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,26904000,16,1.84,512,1920,1200,0,0,0
+HP,EliteBook 850,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,26904000,16,1.84,512,1920,1200,0,0,0
 Asus,X541NA,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,Linux,6467000,8,2.0,1000,1920,1080,0,0,0
 Dell,Inspiron 7570,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,28218000,16,2.0,512,1920,1200,0,0,0
 Dell,Inspiron 3552,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,Linux,6465000,8,2.2,512,1920,1080,0,0,0
@@ -350,9 +350,9 @@ Dell,Latitude 5590,Ultrabook,15.6,Intel Core Ultra 7 (Series 3),Intel Arc Graphi
 Asus,VivoBook Flip,2 in 1 Convertible,11.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8819000,8,1.5,128,1920,1080,1,0,0
 Dell,Inspiron 5570,Ultrabook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,16372000,16,1.9,1000,1920,1200,0,0,0
 Dell,XPS 15,Notebook,15.6,Intel Core Ultra X7 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,50064000,32,2.06,1000,3840,2160,1,0,1
-HP,Elitebook 850,Notebook,15.6,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,30667000,16,1.84,512,1920,1200,0,0,0
+HP,EliteBook 850,Notebook,15.6,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,30667000,16,1.84,512,1920,1200,0,0,0
 MSI,GP72MVR 7RFX,Gaming,17.3,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,34793000,16,2.7,1256,2560,1600,0,0,0
-HP,Zbook 15,Workstation,15.6,Intel Core Ultra 7 (Series 3),NVIDIA RTX PRO 500 Blackwell,Windows 11,42924000,16,2.6,512,2560,1600,0,0,0
+HP,ZBook 15,Workstation,15.6,Intel Core Ultra 7 (Series 3),NVIDIA RTX PRO 500 Blackwell,Windows 11,42924000,16,2.6,512,2560,1600,0,0,0
 Toshiba,Tecra A50-C-21G,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,34645000,32,2.4,1000,1920,1200,0,1,0
 Dell,Inspiron 5570,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,23975000,16,2.02,2000,1920,1200,0,0,0
 Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,No OS,7572000,8,2.2,1000,1920,1080,0,0,0
@@ -368,7 +368,7 @@ HP,15-AY023na,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,9
 Dell,Inspiron 5770,Notebook,17.3,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,26792000,16,2.8,1000,1920,1200,0,0,0
 Lenovo,Legion Y520-15IKBN,Gaming,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,No OS,19977000,16,2.4,1256,2560,1600,0,1,0
 Dell,Inspiron 5567,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,22199000,16,2.33,512,1920,1200,0,0,0
-HP,Elitebook 1040,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,41156000,16,1.36,512,1920,1200,0,1,0
+HP,EliteBook 1040,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,41156000,16,1.36,512,1920,1200,0,1,0
 Asus,ZenBook Flip,2 in 1 Convertible,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,27138000,24,2.26,2000,1920,1200,1,0,0
 Acer,Aspire 3,Notebook,15.6,AMD Ryzen 3 7320U,AMD Radeon 610M,Windows 11,10018000,8,2.1,256,1920,1080,0,0,0
 Asus,Rog Strix,Gaming,17.3,AMD Ryzen 9 8945HS,NVIDIA GeForce RTX 5070,Windows 11,54301000,32,3.25,1512,2560,1600,0,1,0
@@ -381,10 +381,10 @@ Asus,VivoBook E403NA,Notebook,14.0,Intel Processor N150,Intel UHD Graphics,Windo
 Acer,Aspire 7,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Linux,20891000,16,2.4,1000,1920,1200,0,0,0
 HP,Omen 17-w212nv,Gaming,17.3,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,29410000,16,3.35,1256,2560,1600,0,1,0
 Lenovo,V310-15ISK,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,No OS,9489000,8,1.85,256,1920,1200,0,0,0
-Asus,ROG Strix,Gaming,15.6,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5060,Windows 11,40868000,16,2.3,1256,2560,1600,0,1,0
+Asus,Rog Strix,Gaming,15.6,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5060,Windows 11,40868000,16,2.3,1256,2560,1600,0,1,0
 Lenovo,IdeaPad 720S-14IKB,Notebook,14.0,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,27138000,16,1.5,512,1920,1200,0,1,0
-Asus,Zenbook Flip,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,41130000,32,1.1,1000,1920,1200,1,0,0
-Lenovo,Thinkpad X1,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,53667000,16,1.13,1000,2560,1600,0,1,0
+Asus,ZenBook Flip,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,41130000,32,1.1,1000,1920,1200,1,0,0
+Lenovo,ThinkPad X1,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,53667000,16,1.13,1000,2560,1600,0,1,0
 Lenovo,Ideapad 510S-13IKB,Notebook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,12911000,8,1.5,256,1920,1200,0,1,0
 Dell,Precision 3510,Workstation,15.6,Intel Core Ultra 5 (Series 3),NVIDIA RTX PRO 2000 Blackwell,Windows 11,33805000,16,2.23,512,2560,1600,0,0,0
 Dell,Precision 5520,Workstation,15.6,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 1000 Blackwell,Windows 11,52720000,16,2.0,512,2560,1600,0,1,0
@@ -398,7 +398,7 @@ HP,15-BW004nv,Ultrabook,15.6,AMD Ryzen 5 7535HS,NVIDIA GeForce RTX 3050,Windows 
 Lenovo,ThinkPad E580,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5060,Windows 11,30362000,16,2.1,512,1920,1200,0,1,0
 Lenovo,ThinkPad L470,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22059000,16,1.9,512,1920,1200,0,1,0
 Dell,Precision M5520,Workstation,15.6,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 1000 Blackwell,Windows 11,66968000,16,1.78,512,3840,2160,1,0,0
-Lenovo,Thinkpad X1,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,61733000,32,1.13,2000,2560,1600,0,1,0
+Lenovo,ThinkPad X1,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,61733000,32,1.13,2000,2560,1600,0,1,0
 Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,Windows 11,7196000,8,2.2,1000,1920,1080,0,0,0
 Asus,FX753VD-GC461T,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5060,Windows 11,37756000,32,2.9,1512,2560,1600,0,0,0
 Lenovo,ThinkPad E580,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,28262000,16,2.1,1000,1920,1200,0,1,0
@@ -409,7 +409,7 @@ Toshiba,Portege Z30-C-16P,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc
 Dell,Latitude 7480,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,39509000,16,1.36,1000,1920,1200,0,0,0
 Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,9619000,8,2.2,512,1920,1200,0,0,0
 Lenovo,Lenovo IdeaPad,Notebook,11.6,Intel Processor N150,Intel UHD Graphics,Windows 11,7160000,8,1.15,128,1920,1080,0,0,0
-Lenovo,ThinkPad P51,Workstation,15.6,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 500 Blackwell,Windows 11,47535000,16,2.67,1000,2560,1600,0,0,0
+Lenovo,Thinkpad P51,Workstation,15.6,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 500 Blackwell,Windows 11,47535000,16,2.67,1000,2560,1600,0,0,0
 Lenovo,Thinkpad T470p,Ultrabook,14.0,Intel Core Ultra X7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,47979000,16,1.7,1000,2560,1600,0,1,0
 HP,15-BS028nv,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 3050,Windows 11,11581000,8,2.1,1000,1920,1200,0,0,0
 Acer,Aspire R7,2 in 1 Convertible,13.3,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,18556000,16,1.6,512,1920,1200,1,1,0
@@ -430,9 +430,9 @@ Dell,Latitude 5480,Ultrabook,14.0,Intel Core 7 150U,Intel Iris Xe Graphics,Linux
 HP,Omen 17-w207nv,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,49362000,24,3.35,1512,2560,1600,0,0,0
 Mediacom,FlexBook Edge,2 in 1 Convertible,11.6,Intel Processor N150,Intel UHD Graphics,Windows 11,7032000,8,1.16,128,1920,1200,1,1,0
 Samsung,Chromebook 3,Netbook,11.6,Intel Processor N150,Intel UHD Graphics,Chrome OS,6326000,8,1.15,128,1920,1080,0,0,0
-Lenovo,Thinkpad 13,Notebook,13.3,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,23753000,16,1.4,512,1920,1200,0,1,0
+Lenovo,ThinkPad 13,Notebook,13.3,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,23753000,16,1.4,512,1920,1200,0,1,0
 Lenovo,IdeaPad 320s-14IKB,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,14087000,8,1.7,256,1920,1200,0,1,0
-Lenovo,Thinkpad T570,Workstation,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,60375000,32,2.3,1000,3840,2160,0,1,0
+Lenovo,ThinkPad T570,Workstation,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,60375000,32,2.3,1000,3840,2160,0,1,0
 Lenovo,Thinkpad P51,Notebook,15.6,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 3000 Blackwell,Windows 11,60474000,32,2.5,1000,1920,1200,0,0,0
 Asus,Rog Strix,Gaming,17.3,AMD Ryzen 9 8945HS,NVIDIA GeForce RTX 5060,Windows 11,41855000,16,3.2,1512,2560,1600,0,0,0
 HP,15-ra044nv,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8161000,8,2.1,512,1920,1080,0,0,0
@@ -441,7 +441,7 @@ Lenovo,ThinkPad T470s,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Gra
 Asus,VivoBook Max,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Linux,13146000,8,2.0,512,1920,1200,0,0,0
 Lenovo,IdeaPad 320-15AST,Notebook,17.3,AMD Ryzen 3 7320U,AMD Radeon 610M,Windows 11,12206000,16,2.8,1000,1920,1080,0,0,0
 Dell,Inspiron 5570,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,18495000,8,2.2,512,1920,1200,0,0,0
-Lenovo,ThinkPad X270,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,33607000,16,1.36,512,1920,1200,0,1,0
+Lenovo,Thinkpad X270,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,33607000,16,1.36,512,1920,1200,0,1,0
 Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8208000,8,2.2,256,1920,1200,0,0,0
 HP,Omen 15-AX205na,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5050,Windows 11,27138000,16,2.2,1256,2560,1600,0,1,0
 Dell,Latitude 5480,Notebook,14.0,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,29113000,16,1.64,512,1920,1200,0,0,0
@@ -476,7 +476,7 @@ Dell,Latitude 7390,Ultrabook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphi
 Asus,ZenBook Pro,Notebook,15.6,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,30549000,24,2.06,1000,3840,2160,0,0,1
 Dell,Latitude E5470,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17403000,16,1.79,256,1920,1080,0,0,0
 Dell,Precision M5520,Workstation,15.6,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 1000 Blackwell,Windows 11,59462000,16,1.78,512,2560,1600,0,0,0
-Lenovo,Thinkpad T470,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,32078000,16,1.7,512,1920,1200,0,0,0
+Lenovo,ThinkPad T470,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,32078000,16,1.7,512,1920,1200,0,0,0
 Dell,Inspiron 3576,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,16668000,16,2.2,1000,1920,1200,0,0,0
 Toshiba,Portege X30-D-10J,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,39321000,16,1.05,512,1920,1200,0,1,0
 Dell,Inspiron 7570,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,31163000,16,2.16,1000,1920,1200,0,1,0
@@ -489,7 +489,7 @@ Dell,Precision 3520,Workstation,15.6,Intel Core Ultra X7 (Series 3),NVIDIA RTX P
 Dell,XPS 15,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,46893000,32,2.06,1000,1920,1200,0,0,0
 Lenovo,Thinkpad X270,Ultrabook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,42284000,32,1.36,1000,1920,1200,0,1,0
 Asus,Zenbook UX390UA,Ultrabook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,45859000,32,0.91,1000,1920,1200,0,0,0
-Lenovo,Thinkpad E570,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,24989000,16,2.3,512,1920,1200,0,1,0
+Lenovo,ThinkPad E570,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,24989000,16,2.3,512,1920,1200,0,1,0
 Toshiba,Portege X30-D-10L,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,65825000,64,1.05,1000,1920,1200,1,0,0
 Asus,VivoBook Pro,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,33336000,16,1.99,1256,2560,1600,0,0,0
 Acer,Aspire 5,Notebook,15.6,AMD Ryzen 5 7535U,NVIDIA GeForce RTX 5050,Windows 11,14297000,16,2.2,1000,1920,1080,0,0,0
@@ -517,12 +517,12 @@ Xiaomi,Mi Notebook,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RT
 Asus,VivoBook E12,Netbook,11.6,Intel Processor N150,Intel UHD Graphics,Windows 11,5762000,8,1.1,128,1920,1080,0,0,0
 HP,15-bs190od,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,12264000,8,2.04,1000,1920,1080,1,0,0
 Asus,ROG Zephyrus,Gaming,15.6,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5080,Windows 11,73290000,48,2.24,1000,2560,1600,0,0,0
-HP,Probook 450,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 11,21952000,16,2.04,512,1920,1200,0,0,0
+HP,ProBook 450,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 11,21952000,16,2.04,512,1920,1200,0,0,0
 Asus,FX753VE-GC155T,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5060,Windows 11,37139000,32,3.0,1512,2560,1600,0,0,0
 Lenovo,Legion Y720-15IKB,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,34546000,16,3.2,1512,2560,1600,0,1,0
-HP,Spectre X360,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,32901000,16,1.32,512,1920,1200,0,1,0
+HP,Spectre x360,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,32901000,16,1.32,512,1920,1200,0,1,0
 Dell,Latitude 5480,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,30096000,16,1.64,512,1920,1200,0,0,0
-HP,ProBook 440,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16204000,8,1.63,256,1920,1080,0,0,0
+HP,Probook 440,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16204000,8,1.63,256,1920,1080,0,0,0
 Dell,Inspiron 5770,Notebook,17.3,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Linux,21952000,16,2.8,1000,1920,1200,0,1,0
 Lenovo,ThinkPad L470,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,31513000,16,2.02,512,1920,1200,0,0,0
 Lenovo,IdeaPad 320-15IKB,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,19730000,8,2.2,1000,1920,1200,0,0,0
@@ -533,7 +533,7 @@ Dell,Alienware 17,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070 T
 Toshiba,Satellite Pro,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,20225000,16,2.0,512,1920,1200,0,1,0
 Asus,Zenbook UX510UW-FI095T,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,32077000,16,2.0,1000,3840,2160,0,0,1
 Mediacom,SmartBook Edge,Notebook,13.3,Intel Processor N355,Intel UHD Graphics,Windows 11,8678000,8,1.2,128,1920,1200,0,1,0
-Asus,ROG Strix,Gaming,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,40719000,16,2.3,1256,2560,1600,0,1,0
+Asus,Rog Strix,Gaming,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,40719000,16,2.3,1256,2560,1600,0,1,0
 Dell,Latitude 5580,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,33805000,16,1.93,512,1920,1200,0,0,0
 Dell,Inspiron 5570,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 11,19691000,16,2.2,512,1920,1200,0,0,0
 HP,250 G6,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,9383000,8,1.86,512,1920,1200,0,0,0
@@ -545,7 +545,7 @@ HP,Envy 13-AB020nr,Ultrabook,13.3,Intel Core 7 150U,Intel Iris Xe Graphics,Windo
 Acer,Aspire 7,Gaming,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,Linux,19705000,16,2.4,1000,2560,1600,0,0,0
 Asus,VivoBook X540YA-XX519T,Notebook,15.6,AMD Ryzen 3 7320U,AMD Radeon 610M,Windows 11,8208000,8,2.0,512,1920,1080,0,0,0
 HP,ProBook 450,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16592000,8,2.1,256,1920,1200,0,0,0
-Lenovo,ThinkPad E470,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18461000,8,1.87,512,1920,1200,0,0,0
+Lenovo,Thinkpad E470,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18461000,8,1.87,512,1920,1200,0,0,0
 Lenovo,V310-15ISK,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,No OS,10873000,8,2.15,1000,1920,1200,0,0,0
 HP,250 G6,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,9336000,8,1.86,512,1920,1200,0,0,0
 Lenovo,ThinkPad T570,Notebook,15.6,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,40662000,16,1.99,1000,1920,1200,0,1,0
@@ -566,13 +566,13 @@ Lenovo,Thinkpad P71,Notebook,17.3,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 
 Asus,FX553VD-DM627T,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,Windows 11,20718000,16,2.5,1000,1920,1200,0,0,0
 Dell,XPS 13,Ultrabook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,37604000,16,1.21,256,3840,2160,1,0,1
 Dell,Latitude 5580,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22553000,8,1.93,512,1920,1080,0,0,0
-Fujitsu,Lifebook A557,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17379000,16,2.2,1000,1920,1080,0,0,0
+Fujitsu,LifeBook A557,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17379000,16,2.2,1000,1920,1080,0,0,0
 Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8090000,8,2.2,512,1920,1200,0,0,0
 Lenovo,ThinkPad L470,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,23282000,8,2.02,512,1920,1080,0,0,0
 HP,ZBook 17,Workstation,17.3,Intel Core Ultra 5 (Series 3),NVIDIA RTX PRO 500 Blackwell,Windows 11,45954000,16,3.14,512,1920,1080,0,0,0
 HP,14-am079na,Notebook,14.0,Intel Processor N355,Intel UHD Graphics,Windows 11,9148000,16,1.94,2000,1920,1080,0,0,0
 HP,15-cd005nv,Notebook,15.6,AMD Ryzen 5 7535HS,NVIDIA GeForce RTX 3050,Windows 11,16026000,16,1.95,512,1920,1200,0,1,0
-Lenovo,Thinkpad E570,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,19520000,16,2.3,512,1920,1200,0,0,0
+Lenovo,ThinkPad E570,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,19520000,16,2.3,512,1920,1200,0,0,0
 Lenovo,V330-15IKB,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16109000,8,2.05,512,1920,1200,0,0,0
 Mediacom,SmartBook 141,Notebook,14.0,Intel Processor N150,Intel UHD Graphics,Windows 11,5856000,8,1.4,128,1920,1200,0,0,0
 Toshiba,Tecra X40-D-10H,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,43860000,32,1.24,1000,1920,1200,1,0,0
@@ -588,7 +588,7 @@ MSI,GT80S 6QE,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windo
 HP,Omen 17-AN010nv,Gaming,17.3,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,36991000,32,3.78,1512,2560,1600,0,1,0
 Lenovo,Thinkpad T460s,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,39345000,24,1.4,512,1920,1200,0,1,0
 Lenovo,Ideapad 320-15IKBR,Notebook,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,14322000,24,2.2,1000,1920,1080,1,0,0
-Asus,ROG Strix,Gaming,17.3,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5070,Windows 11,43707000,16,2.73,1256,2560,1600,0,1,0
+Asus,Rog Strix,Gaming,17.3,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5070,Windows 11,43707000,16,2.73,1256,2560,1600,0,1,0
 Asus,TP501UA-CJ131T,2 in 1 Convertible,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17379000,16,2.2,1000,1920,1080,1,0,0
 Lenovo,IdeaPad 320-15ABR,Notebook,15.6,AMD Ryzen AI 5 (400 Series),NVIDIA GeForce RTX 5050,Windows 11,23434000,24,2.2,1000,1920,1200,0,0,0
 Dell,Inspiron 3179,2 in 1 Convertible,11.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,14181000,8,1.39,256,1920,1080,1,0,0
@@ -629,15 +629,15 @@ Mediacom,SmartBook 140,Notebook,14.0,Intel Processor N150,Intel UHD Graphics,Win
 Lenovo,IdeaPad 320-15IKBN,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,No OS,11006000,8,2.2,256,1920,1200,0,0,0
 Asus,Q304UA-BHI5T11,2 in 1 Convertible,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,15028000,16,1.5,1000,1920,1200,1,0,0
 Dell,XPS 15,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,44942000,16,2.0,512,1920,1200,0,0,0
-Asus,ZenBook 3,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,44683000,32,1.1,1000,1920,1200,0,0,0
+Asus,Zenbook 3,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,44683000,32,1.1,1000,1920,1200,0,0,0
 Dell,Inspiron 7567,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,36522000,32,2.62,1512,2560,1600,0,0,0
 Lenovo,V330-15IKB,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,19496000,8,1.8,512,1920,1200,0,0,0
-Lenovo,Ideapad 320-15ISK,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,14297000,8,2.2,1000,1920,1200,0,0,0
+Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,14297000,8,2.2,1000,1920,1200,0,0,0
 Asus,X541NA-GO414T,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,9383000,16,2.0,1000,1920,1080,0,0,0
 Asus,VivoBook Pro,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,Windows 11,22388000,16,1.99,1000,1920,1200,0,0,0
 Dell,XPS 13,Ultrabook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,43954000,16,1.23,512,2880,1800,1,0,1
 Lenovo,IdeaPad 100S-14IBR,Notebook,14.0,Intel Processor N150,Intel UHD Graphics,Windows 11,5856000,8,1.42,128,1920,1080,0,0,0
-Lenovo,Thinkpad Yoga,2 in 1 Convertible,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,41330000,16,1.37,512,1920,1200,1,1,0
+Lenovo,ThinkPad Yoga,2 in 1 Convertible,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,41330000,16,1.37,512,1920,1200,1,1,0
 Dell,XPS 15,Notebook,15.6,Intel Core Ultra X7 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,59239000,32,2.06,2000,3840,2160,1,0,1
 Lenovo,Legion Y520-15IKBN,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5050,Windows 11,27385000,16,2.5,1256,2560,1600,0,1,0
 HP,17-AK091ND,Notebook,17.0,AMD Ryzen 5 7520U,AMD Radeon 610M,Windows 11,12250000,16,2.6,1000,1920,1080,0,0,0
@@ -660,7 +660,7 @@ Dell,Inspiron 5570,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windo
 Lenovo,IdeaPad Y700-15ISK,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,29533000,16,3.31,1256,2560,1600,0,1,0
 Dell,Alienware 17,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070 Ti,Windows 11,77719000,64,4.42,2000,3840,2160,0,1,0
 Dell,Latitude E7470,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,28903000,16,1.56,512,1920,1200,0,0,0
-Lenovo,Ideapad 320-15IAP,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,9854000,8,2.2,512,1920,1080,0,0,0
+Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,9854000,8,2.2,512,1920,1080,0,0,0
 Lenovo,IdeaPad 320-15ISK,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,12582000,8,2.2,512,1920,1200,0,0,0
 HP,15-ay047nv,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,13310000,16,2.04,1000,1920,1200,0,0,0
 MSI,GP72VR Leopard,Gaming,17.3,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,36713000,16,2.7,1256,2560,1600,0,0,0
@@ -690,7 +690,7 @@ Dell,Inspiron 3567,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windo
 HP,17-Y002nv,Notebook,17.3,AMD Ryzen 5 7535U,NVIDIA GeForce RTX 3050,Windows 11,14051000,16,2.65,2000,1920,1200,0,1,0
 Lenovo,V110-15ISK,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,7479000,8,2.1,512,1920,1080,0,0,0
 Acer,Chromebook 14,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Chrome OS,8819000,8,1.45,128,1920,1080,0,0,0
-Lenovo,IdeaPad 520s-14IKB,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16439000,8,1.7,512,1920,1200,0,0,0
+Lenovo,IdeaPad 520S-14IKB,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16439000,8,1.7,512,1920,1200,0,0,0
 HP,ZBook 17,Workstation,17.3,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 500 Blackwell,Windows 11,47115000,16,3.14,512,2560,1600,0,0,0
 Lenovo,ThinkPad X1,2 in 1 Convertible,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,60910000,16,1.42,512,2560,1600,1,0,0
 Toshiba,Satellite Pro,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22883000,16,1.5,512,1920,1200,0,1,0
@@ -743,16 +743,16 @@ Dell,Inspiron 7560,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windo
 Dell,Vostro 3568,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,15639000,16,2.0,512,1920,1080,0,0,0
 Toshiba,Tecra X40-D-10G,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,36099000,16,1.25,512,1920,1200,1,1,0
 Lenovo,Flex 5,2 in 1 Convertible,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,23494000,16,1.7,512,1920,1200,1,0,0
-Lenovo,Thinkpad P51s,Workstation,15.6,Intel Core Ultra 7 (Series 3),NVIDIA RTX PRO 1000 Blackwell,Windows 11,81463000,32,2.5,2000,3840,2160,0,1,0
+Lenovo,ThinkPad P51s,Workstation,15.6,Intel Core Ultra 7 (Series 3),NVIDIA RTX PRO 1000 Blackwell,Windows 11,81463000,32,2.5,2000,3840,2160,0,1,0
 Acer,Chromebook 14,Notebook,14.0,Intel Processor N355,Intel UHD Graphics,Chrome OS,7761000,8,1.68,128,1920,1080,0,0,0
 Samsung,Notebook 9,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,38780000,32,0.81,512,1920,1200,0,0,0
 HP,250 G6,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,12676000,16,1.86,512,1920,1200,0,0,0
 Dell,Latitude 5480,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,26497000,16,1.6,512,1920,1080,0,0,0
-HP,Zbook 17,Workstation,17.3,Intel Core Ultra 9 285H,NVIDIA RTX PRO 3000 Blackwell,Windows 11,108379000,32,3.0,512,2560,1600,0,1,0
+HP,ZBook 17,Workstation,17.3,Intel Core Ultra 9 285H,NVIDIA RTX PRO 3000 Blackwell,Windows 11,108379000,32,3.0,512,2560,1600,0,1,0
 Lenovo,N23,Netbook,11.6,Intel Processor N355,Intel UHD Graphics,Windows 11,11171000,8,1.4,256,1920,1080,1,0,0
 HP,EliteBook 850,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,44683000,16,1.84,512,1920,1200,0,0,0
 Asus,X550VX-XX015D,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,No OS,14297000,8,2.45,1000,1920,1080,0,0,0
-Lenovo,Thinkpad T460,Ultrabook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,25775000,8,1.7,512,1920,1200,0,0,0
+Lenovo,ThinkPad T460,Ultrabook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,25775000,8,1.7,512,1920,1200,0,0,0
 Asus,Pro P2540UA-XO0192R,Notebook,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,19988000,8,2.37,512,1920,1080,0,0,0
 Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,28197000,16,1.3,512,2880,1800,1,0,1
 HP,15-cb003na,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,27138000,16,2.2,1000,1920,1200,0,1,0
@@ -778,7 +778,7 @@ Asus,Q524UQ-BHI7T15,2 in 1 Convertible,15.6,Intel Core 7 150U,NVIDIA GeForce RTX
 Lenovo,Thinkpad P50,Notebook,15.6,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 2000 Blackwell,Windows 11,58523000,32,2.5,1000,3840,2160,0,0,1
 Acer,Swift 3,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,14957000,8,1.8,256,1920,1200,0,1,0
 Razer,Blade Pro,Gaming,14.0,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,71586000,32,1.95,1000,2560,1600,0,0,0
-Asus,Vivobook Max,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,13685000,16,2.0,256,1920,1200,0,0,0
+Asus,VivoBook Max,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,13685000,16,2.0,256,1920,1200,0,0,0
 Dell,Alienware 17,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070 Ti,Windows 11,88620000,64,4.42,3000,2560,1600,0,1,0
 Asus,Rog G752VS-BA171T,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,58029000,32,4.3,1512,2560,1600,0,1,0
 Toshiba,Tecra Z40-C-161,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,43559000,32,1.47,1000,1920,1200,0,1,0
@@ -814,14 +814,14 @@ MSI,GE72MVR 7RG,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Win
 Samsung,Notebook 9,Ultrabook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,35253000,16,0.81,512,1920,1200,0,0,0
 Dell,Vostro 5568,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,23730000,16,1.98,1000,1920,1200,0,0,0
 Dell,Vostro 3568,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 11,19503000,16,2.18,512,1920,1200,0,0,0
-Lenovo,Thinkpad T470s,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,43719000,16,1.32,512,1920,1200,0,0,0
+Lenovo,ThinkPad T470s,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,43719000,16,1.32,512,1920,1200,0,0,0
 Razer,Blade Stealth,Ultrabook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,42308000,32,1.29,1000,3840,2160,1,0,1
 HP,Chromebook 11,Netbook,11.6,Intel Processor N355,Intel UHD Graphics,Chrome OS,9054000,8,1.23,128,1920,1080,0,0,0
 Dell,Alienware 17,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,61857000,32,4.36,1256,2560,1600,0,1,0
 Dell,Latitude 3480,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17756000,8,1.76,512,1920,1080,0,0,0
 Lenovo,V110-15ISK,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,11521000,8,2.1,512,1920,1080,0,0,0
 Toshiba,Tecra X40-D-10Z,Ultrabook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,25634000,8,1.25,256,1920,1080,0,0,0
-Lenovo,Thinkpad X1,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,58770000,16,1.13,1000,1920,1200,0,1,0
+Lenovo,ThinkPad X1,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,58770000,16,1.13,1000,1920,1200,0,1,0
 MSI,GL62M 7RD,Gaming,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,29607000,16,2.4,512,2560,1600,0,0,0
 Lenovo,ThinkPad X1,Ultrabook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,44095000,16,1.13,512,1920,1200,0,1,0
 Toshiba,Satellite Pro,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,11735000,8,1.75,256,1920,1080,0,0,0
@@ -830,9 +830,9 @@ Dell,Latitude 3480,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Window
 Acer,Chromebook 11,Netbook,11.6,Intel Processor N355,Intel UHD Graphics,Chrome OS,8349000,8,1.35,128,1920,1080,0,1,0
 Acer,Swift 3,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,14557000,16,1.5,256,1920,1200,0,1,0
 Razer,Blade Pro,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5090,Windows 11,135789000,64,3.49,1000,3840,2160,1,0,0
-Lenovo,Thinkpad X1,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,49363000,32,1.1,1000,2560,1600,0,1,0
+Lenovo,ThinkPad X1,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,49363000,32,1.1,1000,2560,1600,0,1,0
 Asus,VivoBook Max,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Linux,12816000,8,2.1,1000,1920,1200,0,0,0
-Lenovo,Thinkpad T460,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,27892000,16,1.7,512,1920,1200,0,0,0
+Lenovo,ThinkPad T460,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,27892000,16,1.7,512,1920,1200,0,0,0
 Lenovo,ThinkPad T470s,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,38804000,16,1.32,512,1920,1200,0,1,0
 Dell,Alienware 15,Gaming,15.6,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070 Ti,Windows 11,68515000,32,3.21,1512,2560,1600,0,0,0
 Asus,Rog GL702VS-BA023T,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,59733000,32,2.9,1512,2560,1600,0,0,0
@@ -852,7 +852,7 @@ HP,EliteBook 840,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics
 HP,250 G6,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,No OS,7032000,8,1.86,256,1920,1080,0,0,0
 Asus,Rog GL502VM-DS74,Gaming,15.6,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,46893000,32,2.1,1256,2560,1600,0,0,0
 Dell,Inspiron 5767,Notebook,17.3,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Linux,21360000,16,2.83,1000,1920,1200,0,0,0
-Lenovo,ThinkPad T470p,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,46991000,16,1.96,512,1920,1200,0,1,0
+Lenovo,Thinkpad T470p,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,46991000,16,1.96,512,1920,1200,0,1,0
 Asus,K556UR-DM621T,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,19434000,16,2.3,512,1920,1200,0,1,0
 Dell,Latitude 5580,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22224000,16,1.9,256,1920,1200,0,0,0
 Asus,X541NA,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,10559000,8,2.0,1000,1920,1080,0,0,0
@@ -864,7 +864,7 @@ HP,EliteBook 850,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 
 Toshiba,Portege X30-D-10X,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,30220000,8,1.05,256,1920,1200,0,0,0
 Lenovo,Legion Y520-15IKBN,Gaming,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,No OS,25113000,16,2.5,1000,2560,1600,0,1,0
 Dell,XPS 13,Ultrabook,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,52679000,32,1.29,1000,2880,1800,1,0,1
-HP,Probook 450,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,21401000,8,2.07,512,1920,1200,0,0,0
+HP,ProBook 450,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,21401000,8,2.07,512,1920,1200,0,0,0
 Toshiba,Portégé Z30-C-188,Ultrabook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,25752000,16,1.2,512,1920,1080,0,0,0
 Lenovo,ThinkPad Yoga,2 in 1 Convertible,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,45859000,16,1.37,512,1920,1200,1,1,0
 Acer,TMX349-G2-M-50FS,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,21213000,16,1.56,512,1920,1200,0,1,0
@@ -872,7 +872,7 @@ Dell,Precision 3520,Workstation,15.6,Intel Core Ultra 7 (Series 3),NVIDIA RTX PR
 Lenovo,ThinkPad L570,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,24811000,8,2.38,512,1920,1080,0,0,0
 Lenovo,IdeaPad 110-15ISK,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 3050,No OS,11828000,8,2.2,1000,1920,1200,0,0,0
 Toshiba,Tecra A50-D-11D,Notebook,15.6,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,32642000,16,2.0,512,1920,1200,0,1,0
-Lenovo,Thinkpad 13,Notebook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17285000,8,1.44,512,1920,1200,0,1,0
+Lenovo,ThinkPad 13,Notebook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17285000,8,1.44,512,1920,1200,0,1,0
 Samsung,Notebook 9,Ultrabook,15.0,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,45658000,32,1.23,512,1920,1200,0,0,0
 Dell,Latitude 7280,Ultrabook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,39745000,16,1.6,512,1920,1200,0,0,0
 Asus,X541NA-GO121,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Linux,9383000,8,2.0,1000,1920,1080,0,0,0
@@ -880,7 +880,7 @@ Xiaomi,Mi Notebook,Ultrabook,13.3,Intel Core Ultra 5 (Series 3),NVIDIA GeForce R
 Dell,Vostro 5568,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 11,22533000,8,2.18,1000,1920,1200,0,0,0
 HP,ProBook 450,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,19731000,8,2.04,512,1920,1200,0,0,0
 HP,EliteBook x360,2 in 1 Convertible,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,39980000,8,1.28,512,1920,1200,1,0,0
-HP,Pavilion x360,2 in 1 Convertible,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16105000,8,2.3,512,1920,1080,1,0,0
+HP,Pavilion X360,2 in 1 Convertible,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16105000,8,2.3,512,1920,1080,1,0,0
 Asus,VivoBook L402NA,Notebook,14.1,Intel Processor N355,Intel UHD Graphics,Windows 11,8184000,8,1.65,128,1920,1080,0,0,0
 Lenovo,IdeaPad 510-15ISK,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,Windows 11,16520000,16,2.2,1000,1920,1200,0,1,0
 Dell,Inspiron 3552,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8678000,8,2.2,512,1920,1080,0,0,0
@@ -889,7 +889,7 @@ Dell,Vostro 3568,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 3050,Linux,1
 Asus,Rog GL753VD-GC082T,Gaming,17.3,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,33827000,24,2.2,1256,2560,1600,0,0,0
 Acer,Chromebook C731-C78G,Netbook,11.6,Intel Processor N150,Intel UHD Graphics,Chrome OS,6985000,8,1.25,128,1920,1080,0,1,0
 Lenovo,IdeaPad 110-17ACL,Notebook,17.3,AMD Ryzen 3 7320U,AMD Radeon 610M,Windows 11,8913000,8,2.8,512,1920,1080,0,0,0
-HP,Probook 640,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,29750000,8,1.95,256,1920,1200,0,0,0
+HP,ProBook 640,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,29750000,8,1.95,256,1920,1200,0,0,0
 HP,Envy x360,2 in 1 Convertible,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,32901000,32,1.42,512,2880,1800,1,0,1
 Samsung,Notebook 9,Ultrabook,15.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,39956000,16,1.17,512,1920,1200,0,0,0
 Lenovo,ThinkPad T470s,Ultrabook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,42308000,16,1.32,512,1920,1200,0,1,0
@@ -905,17 +905,17 @@ Dell,XPS 13,2 in 1 Convertible,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Grap
 Lenovo,ThinkPad X1,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,48187000,16,1.13,512,1920,1200,0,1,0
 Lenovo,ThinkPad T570,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,46165000,16,1.95,1000,1920,1200,0,1,0
 LG,Gram 15Z970,Ultrabook,15.6,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,49363000,32,1.08,1000,1920,1200,1,1,0
-HP,Elitebook 820,Netbook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,34876000,16,1.26,1000,1920,1200,0,0,0
+HP,EliteBook 820,Netbook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,34876000,16,1.26,1000,1920,1200,0,0,0
 Acer,Chromebook CB5-571-C1DZ,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Chrome OS,8443000,8,2.2,128,1920,1200,0,1,0
 Lenovo,IdeaPad Y700-15ISK,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,Windows 11,19483000,16,2.6,1000,1920,1200,0,1,0
 LG,Gram 14Z970,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,44660000,16,0.98,1000,1920,1200,1,1,0
 Dell,Latitude 5480,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,28339000,16,1.6,512,1920,1200,0,0,0
-HP,Elitebook Folio,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,72904000,16,1.09,512,3840,2160,1,0,1
+HP,EliteBook Folio,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,72904000,16,1.09,512,3840,2160,1,0,1
 Lenovo,IdeaPad 510-15IKB,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,19483000,16,2.2,512,1920,1200,0,0,0
 HP,ProBook 450,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,25162000,16,2.04,512,1920,1200,0,0,0
 Acer,Aspire E5-575,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,11735000,8,2.4,1000,1920,1200,0,0,0
 Lenovo,ThinkPad 13,Notebook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,20719000,8,1.44,256,1920,1200,0,0,0
-HP,Probook 430,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22577000,16,1.49,512,1920,1200,0,0,0
+HP,ProBook 430,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22577000,16,1.49,512,1920,1200,0,0,0
 MSI,GE72VR 6RF,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5060,Windows 11,39485000,32,2.7,1512,2560,1600,0,0,0
 Dell,Inspiron 7567,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,33311000,32,2.6,1256,2560,1600,0,0,0
 MSI,GL62M 7RD,Gaming,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,27654000,16,2.2,1256,2560,1600,0,0,0
@@ -926,7 +926,7 @@ Toshiba,Tecra Z50-C-140,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeFor
 Lenovo,ThinkPad Yoga,2 in 1 Convertible,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,42919000,16,1.37,1000,1920,1200,1,1,0
 Dell,Latitude 3580,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17165000,8,1.95,512,1920,1080,0,0,0
 Lenovo,Thinkpad X270,Ultrabook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,38804000,16,1.36,512,1920,1200,0,1,0
-HP,Probook 650,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,27398000,16,2.31,512,1920,1200,0,0,0
+HP,ProBook 650,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,27398000,16,2.31,512,1920,1200,0,0,0
 Dell,Vostro 3568,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16652000,8,2.18,1000,1920,1080,0,0,0
 HP,ProBook 640,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,27022000,8,1.95,512,1920,1080,0,0,0
 Lenovo,IdeaPad 320-15IAP,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,Windows 11,7267000,8,2.2,1000,1920,1080,0,0,0
@@ -953,14 +953,14 @@ HP,ZBook Studio,Workstation,15.6,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 1
 Dell,Latitude 7480,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,41744000,16,1.36,512,1920,1200,0,0,0
 Toshiba,Portege Z30-C-1CW,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,34336000,16,1.2,512,1920,1200,0,0,0
 Asus,Chromebook Flip,2 in 1 Convertible,12.5,Intel Core 5 120U,Intel Iris Xe Graphics,Chrome OS,27257000,16,1.2,128,1920,1200,0,0,0
-Lenovo,Thinkpad T460,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,35017000,16,1.7,512,1920,1200,0,1,0
+Lenovo,ThinkPad T460,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,35017000,16,1.7,512,1920,1200,0,1,0
 Dell,Alienware 17,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070 Ti,Windows 11,77883000,32,4.36,2000,3840,2160,0,1,0
 Dell,XPS 13,2 in 1 Convertible,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,44660000,16,1.24,512,1920,1200,1,0,0
 HP,ProBook x360,2 in 1 Convertible,11.6,Intel Processor N355,Intel UHD Graphics,Windows 11,18226000,8,1.45,512,1920,1080,1,0,0
 Dell,XPS 13,Ultrabook,13.3,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,29820000,16,1.3,512,2880,1800,0,0,1
 Acer,Chromebook C738T-C2EJ,2 in 1 Convertible,11.6,Intel Processor N355,Intel UHD Graphics,Chrome OS,9148000,8,1.25,128,1920,1080,1,1,0
 Toshiba,Portege Z30-C-16Z,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,36099000,16,1.2,512,1920,1200,0,0,0
-Lenovo,ThinkPad X270,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,41391000,16,1.36,512,1920,1200,0,1,0
+Lenovo,Thinkpad X270,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,41391000,16,1.36,512,1920,1200,0,1,0
 Acer,Aspire F5-573G-510L,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,24916000,24,2.4,1000,1920,1200,0,0,0
 Toshiba,Portege X20W-D-10V,Ultrabook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,42096000,16,1.1,1000,1920,1200,1,0,0
 HP,ProBook 450,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 11,20903000,16,2.04,1000,1920,1080,0,0,0
@@ -974,7 +974,7 @@ Dell,Latitude E7470,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graph
 Dell,Alienware 17,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070 Ti,Windows 11,69141000,64,4.42,1512,2560,1600,0,0,0
 Toshiba,Tecra A40-C-1DF,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,27751000,16,1.95,512,1920,1200,0,0,0
 Asus,Rog Strix,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,50619000,32,2.73,1512,2560,1600,0,0,0
-HP,Probook 450,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,24175000,16,2.04,1000,1920,1200,0,1,0
+HP,ProBook 450,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,24175000,16,2.04,1000,1920,1200,0,1,0
 Lenovo,ThinkPad T460,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,23565000,8,1.7,512,1920,1080,0,0,0
 Asus,Q534UX-BHI7T19,2 in 1 Convertible,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,44423000,32,2.3,2000,3840,2160,1,0,1
 HP,15-bs053od,Notebook,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,13617000,16,2.04,1000,1920,1080,0,0,0
@@ -985,7 +985,7 @@ Lenovo,IdeaPad 320-15ABR,Notebook,15.6,AMD Ryzen 5 7535U,NVIDIA GeForce RTX 3050
 Fujitsu,LifeBook A556,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,15263000,8,2.3,512,1920,1080,0,0,0
 Toshiba,Tecra A40-C-1KF,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,21519000,8,1.75,512,1920,1080,0,0,0
 Dell,Inspiron 3567,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,14791000,8,2.25,512,1920,1080,0,0,0
-HP,Probook 450,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18955000,16,2.04,1000,1920,1200,0,0,0
+HP,ProBook 450,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18955000,16,2.04,1000,1920,1200,0,0,0
 Lenovo,Legion Y520-15IKBN,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,29360000,16,2.5,1256,2560,1600,0,1,0
 Dell,Inspiron 5567,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,Windows 11,18495000,16,2.36,1000,1920,1080,0,0,0
 Dell,Latitude 5480,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,26316000,16,1.6,256,1920,1200,0,0,0
@@ -1007,13 +1007,13 @@ Toshiba,Portege Z30-C-16H,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc 
 HP,EliteBook 840,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,25869000,8,1.48,512,1920,1080,0,0,0
 HP,ProBook 640,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,28339000,8,1.95,512,1920,1200,0,0,0
 HP,EliteBook 1040,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,34077000,16,1.43,512,1920,1200,0,0,0
-HP,ProBook 440,Notebook,14.0,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,25910000,16,1.64,512,1920,1200,0,0,0
+HP,Probook 440,Notebook,14.0,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,25910000,16,1.64,512,1920,1200,0,0,0
 HP,Probook 440,Notebook,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,16086000,8,1.64,512,1920,1080,0,0,0
 Dell,Inspiron 7567,Gaming,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,Windows 11,23434000,16,2.65,1000,2560,1600,0,0,0
 HP,EliteBook 820,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,36193000,8,1.26,512,1920,1200,0,0,0
-HP,Elitebook 840,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,37393000,8,1.48,512,1920,1200,0,0,0
+HP,EliteBook 840,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,37393000,8,1.48,512,1920,1200,0,0,0
 HP,EliteBook 840,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,44382000,16,1.54,512,1920,1200,0,0,0
-HP,Probook 430,Notebook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18814000,8,1.49,512,1920,1080,0,0,0
+HP,ProBook 430,Notebook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18814000,8,1.49,512,1920,1080,0,0,0
 Toshiba,Portege A30-C-1CZ,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,28456000,16,1.5,512,1920,1080,0,0,0
 HP,ProBook 450,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18108000,8,2.04,512,1920,1080,0,0,0
 Lenovo,ThinkPad P70,Notebook,17.3,Intel Core Ultra X7 (Series 3),NVIDIA RTX PRO 3000 Blackwell,Windows 11,73290000,32,2.4,1000,3840,2160,0,0,1
@@ -1022,23 +1022,23 @@ HP,EliteBook 1040,Notebook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics
 Dell,Inspiron 5568,2 in 1 Convertible,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,18720000,8,2.08,1000,1920,1200,1,1,0
 Toshiba,Portégé Z30-C-16K,Ultrabook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,37393000,16,1.2,512,1920,1200,0,0,0
 HP,Spectre 13-V100nv,Notebook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,27022000,16,1.11,512,1920,1200,0,1,0
-HP,ProBook 440,Notebook,14.0,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,29272000,16,1.64,512,1920,1200,0,0,0
+HP,Probook 440,Notebook,14.0,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11,29272000,16,1.64,512,1920,1200,0,0,0
 Dell,Latitude E5570,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,24610000,16,2.09,512,1920,1200,0,0,0
-HP,Elitebook 820,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,36664000,8,1.26,512,1920,1080,0,0,0
+HP,EliteBook 820,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,36664000,8,1.26,512,1920,1080,0,0,0
 HP,ProBook 650,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,27962000,8,2.31,512,1920,1080,0,0,0
 HP,ProBook 640,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,24929000,8,1.95,512,1920,1080,0,0,0
 Dell,XPS 13,Ultrabook,13.3,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,38192000,16,1.29,512,2880,1800,1,0,1
-HP,Probook 470,Notebook,17.3,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,26669000,16,2.63,512,1920,1200,0,0,0
-HP,ProBook 440,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22883000,8,1.64,512,1920,1080,0,0,0
+HP,ProBook 470,Notebook,17.3,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,26669000,16,2.63,512,1920,1200,0,0,0
+HP,Probook 440,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22883000,8,1.64,512,1920,1080,0,0,0
 Acer,Aspire 3,Notebook,15.6,AMD Ryzen 3 7320U,AMD Radeon 610M,Windows 11,9619000,16,2.1,1000,1920,1080,0,0,0
 MSI,GL72M 7RDX,Gaming,17.3,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,29430000,16,2.7,1256,2560,1600,0,0,0
-HP,Probook 640,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,28103000,16,1.95,512,1920,1200,0,0,0
+HP,ProBook 640,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,28103000,16,1.95,512,1920,1200,0,0,0
 HP,EliteBook 850,Notebook,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,28903000,16,1.84,512,1920,1200,0,0,0
 HP,EliteBook 820,Ultrabook,12.5,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,31725000,16,1.26,512,1920,1200,0,0,0
 HP,ProBook 450,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17450000,8,2.04,512,1920,1080,0,0,0
 Toshiba,Tecra Z40-C-136,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,40568000,16,1.47,512,1920,1200,0,1,0
 Dell,Latitude E5570,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,24998000,16,2.09,512,1920,1200,0,0,0
-HP,ProBook 440,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,23765000,16,1.64,512,1920,1200,0,0,0
+HP,Probook 440,Notebook,14.0,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,23765000,16,1.64,512,1920,1200,0,0,0
 Lenovo,Yoga 500-15ISK,2 in 1 Convertible,15.6,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,19919000,8,1.8,512,1920,1200,1,1,0
 Vero,V142,Notebook,14.0,Intel Processor N150,Intel UHD Graphics,Windows 11,4957000,8,1.45,128,1920,1080,0,0,0
 Toshiba,Tecra A50-C-218,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,35188000,32,2.4,512,1920,1200,0,1,0
@@ -1078,7 +1078,7 @@ Lenovo,IdeaPad 300-17ISK,Notebook,17.3,Intel Core 5 120U,NVIDIA GeForce RTX 3050
 Lenovo,Ideapad 700-15ISK,Notebook,15.6,Intel Core 5 210H,NVIDIA GeForce RTX 5050,Windows 11,24125000,8,2.3,1000,1920,1200,0,1,0
 MSI,GT72VR Dominator,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070 Ti,Windows 11,61709000,32,3.78,1512,2560,1600,0,0,0
 Lenovo,V110-15ISK,Notebook,15.6,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,12699000,8,2.1,512,1920,1080,0,0,0
-HP,Probook 650,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22106000,8,2.31,512,1920,1200,0,0,0
+HP,ProBook 650,Notebook,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,22106000,8,2.31,512,1920,1200,0,0,0
 Lenovo,Yoga 900S-12ISK,Ultrabook,12.5,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,32901000,16,0.99,1000,2560,1600,1,1,0
 Lenovo,IdeaPad Y900-17ISK,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070 Ti,Windows 11,80007000,64,4.6,2000,2560,1600,0,1,0
 Lenovo,Yoga Book,2 in 1 Convertible,10.1,Intel Processor N355,Intel UHD Graphics,Windows 11,15199000,8,0.69,128,1920,1200,1,1,0
@@ -1093,7 +1093,7 @@ Dell,Inspiron 3552,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Linux,9
 HP,250 G6,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,No OS,8137000,8,1.86,1000,1920,1080,0,0,0
 Asus,Rog GL702VM-GC354T,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5060,Windows 11,39485000,16,2.7,1512,2560,1600,0,1,0
 Dell,Inspiron 5370,Ultrabook,13.3,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 11,20208000,8,1.4,512,1920,1200,0,1,0
-HP,Elitebook 820,Netbook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,37604000,8,2.4,256,1920,1080,0,0,0
+HP,EliteBook 820,Netbook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,37604000,8,2.4,256,1920,1080,0,0,0
 Acer,Aspire F5-573G,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 11,19730000,16,2.4,1000,1920,1200,0,0,0
 Dell,Inspiron 5567,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,15774000,16,2.36,1000,1920,1200,0,0,0
 MSI,GS70 Stealth,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5060,Windows 11,39485000,16,2.6,512,2560,1600,0,0,0
@@ -1156,7 +1156,7 @@ Dell,Inspiron 7567,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,
 Dell,XPS 15,Notebook,15.6,Intel Core Ultra 5 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,55577000,16,2.04,512,3840,2160,1,0,1
 HP,15-bw002nv,Notebook,15.6,AMD Ryzen 5 7535HS,NVIDIA GeForce RTX 3050,Windows 11,11825000,8,1.91,512,1920,1200,0,0,0
 MSI,GP72M 7REX,Gaming,17.3,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,36862000,32,2.7,1512,2560,1600,0,0,0
-Lenovo,ThinkPad T460s,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,54067000,24,1.4,1000,1920,1200,0,0,0
+Lenovo,Thinkpad T460s,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,54067000,24,1.4,1000,1920,1200,0,0,0
 Lenovo,B51-80,Notebook,15.6,Intel Core 5 120U,NVIDIA GeForce RTX 5050,Windows 11,19470000,16,2.5,1000,1920,1200,0,0,0
 HP,Spectre Pro,2 in 1 Convertible,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,47999000,16,1.48,1000,2560,1600,1,0,0
 Lenovo,ThinkPad T460,Ultrabook,14.0,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,35253000,16,1.7,512,1920,1200,0,0,0
@@ -1213,13 +1213,13 @@ Apple,"MacBook 12""",Ultrabook,12.0,Apple M5,Apple M5 10-core GPU,macOS,26679000
 Asus,FX502VM-AS73,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5060,Windows 11,43189000,32,2.2,1000,1920,1200,0,0,0
 MSI,GS73VR Stealth,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,48127000,32,2.43,1512,2560,1600,0,1,0
 Dell,Inspiron 7579,2 in 1 Convertible,15.6,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,23494000,16,2.191,512,1920,1200,1,1,0
-Asus,ROG Strix,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,48127000,32,2.9,1512,2560,1600,0,0,0
+Asus,Rog Strix,Gaming,17.3,Intel Core Ultra 9 275HX,NVIDIA GeForce RTX 5070,Windows 11,48127000,32,2.9,1512,2560,1600,0,0,0
 Acer,C740-C9QX,Netbook,11.6,Intel Core 3 100U,Intel Iris Xe Graphics,Chrome OS,4092000,8,1.3,128,1920,1080,0,0,0
 Acer,E5 774G,Notebook,17.3,Intel Core 5 120U,NVIDIA GeForce RTX 3050,Windows 11,14767000,8,3.3,1000,1920,1080,0,0,0
 Lenovo,IdeaPad 320-17IKB,Notebook,17.3,Intel Core 5 120U,Intel Iris Xe Graphics,No OS,12676000,16,2.8,1000,1920,1080,0,0,0
 Lenovo,IdeaPad Y700-15ISK,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,31410000,16,2.6,1256,2560,1600,0,1,0
 Acer,SP714-51,2 in 1 Convertible,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,27022000,16,1.2,512,1920,1200,1,1,0
-Lenovo,Thinkpad T560,Notebook,15.6,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,35958000,16,2.3,512,1920,1200,0,1,0
+Lenovo,ThinkPad T560,Notebook,15.6,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,35958000,16,2.3,512,1920,1200,0,1,0
 MSI,GP62MVR 6RF,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,36450000,16,2.2,1256,2560,1600,0,0,0
 HP,15-bw009nv,Notebook,15.6,AMD Ryzen 5 7535U,NVIDIA GeForce RTX 3050,Windows 11,13063000,16,2.1,1000,1920,1200,0,0,0
 Dell,Latitude E7270,Ultrabook,12.5,Intel Core Ultra 5 (Series 3),Intel Arc Graphics,Windows 11,40294000,16,1.26,512,1920,1200,1,0,0
@@ -1261,35 +1261,6 @@ Lenovo,B51-80,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Windows 11
 MSI,GE62 Apache,Gaming,15.6,Intel Core Ultra 7 255HX,NVIDIA GeForce RTX 5060,Windows 11,30348000,16,2.4,1256,2560,1600,0,0,0
 Lenovo,Yoga 500-14IBD,2 in 1 Convertible,14.0,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,19590000,8,1.8,256,1920,1200,1,0,0
 Asus,ZenBook UX305CA-UBM1,Ultrabook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17144000,16,1.2,1000,1920,1200,0,1,0
-Dell,Inspiron 3567,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,10795000,16,2.3,1000,1920,1080,0,0,0
-Acer,Aspire ES1-531,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,Linux,6797000,8,2.4,512,1920,1080,0,0,0
-Dell,Inspiron 3552,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8913000,8,2.2,512,1920,1080,0,0,0
-Lenovo,IdeaPad Y700-15ISK,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,22199000,16,2.6,1000,1920,1200,0,1,0
-HP,Pavilion 15-AW003nv,Notebook,15.6,AMD Ryzen 5 7535HS,NVIDIA GeForce RTX 3050,Windows 11,13581000,16,2.04,1000,1920,1200,0,0,0
-Dell,Inspiron 3567,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Linux,19903000,16,2.3,1000,1920,1080,0,0,0
-HP,Stream 11-Y000na,Netbook,11.6,Intel Processor N150,Intel UHD Graphics,Windows 11,4915000,8,1.17,128,1920,1080,0,0,0
-Asus,X556UJ-XO044T,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,Windows 11,17787000,8,2.2,512,1920,1080,0,0,0
-Lenovo,Yoga 500-14ISK,2 in 1 Convertible,14.0,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,15004000,8,1.8,256,1920,1200,1,1,0
-Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,35253000,32,1.3,1000,2880,1800,1,0,1
-Lenovo,IdeaPad 100S-14IBR,Notebook,14.0,Intel Processor N150,Intel UHD Graphics,Windows 11,5386000,8,1.5,128,1920,1080,0,0,0
-HP,15-AC110nv,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,Windows 11,18866000,16,2.19,1000,1920,1080,0,0,0
-Asus,X553SA-XX031T,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8678000,8,2.2,512,1920,1080,0,0,0
-Asus,ZenBook UX305CA-UBM1,Ultrabook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17144000,16,1.2,1000,1920,1200,0,1,0
-Dell,Inspiron 3567,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,10795000,16,2.3,1000,1920,1080,0,0,0
-Acer,Aspire ES1-531,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,Linux,6797000,8,2.4,512,1920,1080,0,0,0
-Dell,Inspiron 3552,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8913000,8,2.2,512,1920,1080,0,0,0
-Lenovo,IdeaPad Y700-15ISK,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,22199000,16,2.6,1000,1920,1200,0,1,0
-HP,Pavilion 15-AW003nv,Notebook,15.6,AMD Ryzen 5 7535HS,NVIDIA GeForce RTX 3050,Windows 11,13581000,16,2.04,1000,1920,1200,0,0,0
-Dell,Inspiron 3567,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 5050,Linux,19903000,16,2.3,1000,1920,1080,0,0,0
-HP,Stream 11-Y000na,Netbook,11.6,Intel Processor N150,Intel UHD Graphics,Windows 11,4915000,8,1.17,128,1920,1080,0,0,0
-Asus,X556UJ-XO044T,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,Windows 11,17787000,8,2.2,512,1920,1080,0,0,0
-Lenovo,Yoga 500-14ISK,2 in 1 Convertible,14.0,Intel Core 7 150U,Intel Iris Xe Graphics,Windows 11,15004000,8,1.8,256,1920,1200,1,1,0
-Lenovo,Yoga 900-13ISK,2 in 1 Convertible,13.3,Intel Core Ultra 7 (Series 3),Intel Arc Graphics,Windows 11,35253000,32,1.3,1000,2880,1800,1,0,1
-Lenovo,IdeaPad 100S-14IBR,Notebook,14.0,Intel Processor N150,Intel UHD Graphics,Windows 11,5386000,8,1.5,128,1920,1080,0,0,0
-HP,15-AC110nv,Notebook,15.6,Intel Core 7 150U,NVIDIA GeForce RTX 3050,Windows 11,18866000,16,2.19,1000,1920,1080,0,0,0
-Asus,X553SA-XX031T,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8678000,8,2.2,512,1920,1080,0,0,0
-Asus,ZenBook UX305CA-UBM1,Ultrabook,13.3,Intel Core 5 120U,Intel Iris Xe Graphics,Windows 11,17144000,16,1.2,1000,1920,1200,0,1,0
-Dell,Inspiron 3567,Notebook,15.6,Intel Core 3 100U,Intel Iris Xe Graphics,Windows 11,10795000,16,2.3,1000,1920,1080,0,0,0
 Acer,Aspire ES1-531,Notebook,15.6,Intel Processor N150,Intel UHD Graphics,Linux,6797000,8,2.4,512,1920,1080,0,0,0
 Dell,Inspiron 3552,Notebook,15.6,Intel Processor N355,Intel UHD Graphics,Windows 11,8913000,8,2.2,512,1920,1080,0,0,0
 Lenovo,IdeaPad Y700-15ISK,Notebook,15.6,Intel Core Ultra 7 (Series 3),NVIDIA GeForce RTX 5050,Windows 11,22199000,16,2.6,1000,1920,1200,0,1,0
